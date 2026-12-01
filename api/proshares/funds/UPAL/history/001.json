@@ -2,7 +2,7 @@
  "ticker": "UPAL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 155,
+ "totalRows": 156,
  "headers": [
   "Date",
   "NAV",
@@ -939,6 +939,12 @@
    "NAV": "10.1549",
    "Shares Outstanding": "40000",
    "Total Net Assets": "406206.1549"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "NAV": "10.0479",
+   "Shares Outstanding": "40000",
+   "Total Net Assets": "401926.0479"
   }
  ]
 }
