@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/BETH-psdlyhld.csv, as of Nov 30 2026)",
   "historySource": "official ProShares NAV history file (ByFund/BETH-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-01T04:59:27Z",
+  "catalogReadAt": "2026-12-01T17:29:55Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -47,13 +47,13 @@
   "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$31.44",
-  "value": 31.44,
+  "display": "$31.39",
+  "value": 31.39,
   "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
+  "display": "-0.16%",
+  "value": -0.159,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },

@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/OILK-psdlyhld.csv, as of Nov 30 2026)",
   "historySource": "official ProShares NAV history file (ByFund/OILK-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-01T04:59:27Z",
+  "catalogReadAt": "2026-12-01T17:29:55Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -47,13 +47,13 @@
   "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$49.24",
-  "value": 49.24,
+  "display": "$45.39",
+  "value": 45.39,
   "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.20%",
-  "value": 0.2035,
+  "display": "-7.63%",
+  "value": -7.6313,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
