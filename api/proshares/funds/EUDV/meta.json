@@ -13,11 +13,11 @@
   "performanceFile": "https://accounts.profunds.com/etfdata/etf_performance.csv",
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=EUDV&year=2026",
-  "exchangeSource": "—",
+  "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
   "holdingsSource": "official ProShares daily holdings download (ByFund/EUDV-psdlyhld.csv, as of Dec 01 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EUDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-02T12:38:32Z",
+  "catalogReadAt": "2026-12-02T22:48:44Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -778,51 +778,51 @@
     "rows": [
      {
       "Country": "United Kingdom",
-      "Weight": 26.039844000000002
+      "Weight": 25.457465000000003
      },
      {
       "Country": "Switzerland",
-      "Weight": 22.885641
+      "Weight": 22.373805
      },
      {
       "Country": "Belgium",
-      "Weight": 9.580698
+      "Weight": 9.366426
      },
      {
       "Country": "Germany",
-      "Weight": 8.984514
+      "Weight": 8.783576
      },
      {
       "Country": "France",
-      "Weight": 7.190934
+      "Weight": 7.0301089999999995
      },
      {
       "Country": "Italy",
-      "Weight": 4.683073
+      "Weight": 6.814829
      },
      {
       "Country": "Denmark",
-      "Weight": 4.596836
+      "Weight": 4.494028
      },
      {
       "Country": "Spain",
-      "Weight": 4.587032
+      "Weight": 4.484444
      },
      {
       "Country": "Netherlands",
-      "Weight": 4.549234
+      "Weight": 4.447491
      },
      {
       "Country": "Ireland",
-      "Weight": 2.35237
+      "Weight": 2.299759
      },
      {
       "Country": "Sweden",
-      "Weight": 2.28079
+      "Weight": 2.229781
      },
      {
       "Country": "Norway",
-      "Weight": 2.2690330000000003
+      "Weight": 2.218286
      }
     ]
    },
@@ -831,27 +831,27 @@
     "rows": [
      {
       "Currency": "EUR",
-      "Weight": 41.92785535674688
+      "Weight": 43.22663472696171
      },
      {
       "Currency": "GBP",
-      "Weight": 26.039844098065018
+      "Weight": 25.457464843330424
      },
      {
       "Currency": "CHF",
-      "Weight": 22.885640687558
+      "Weight": 22.373804966977243
      },
      {
       "Currency": "DKK",
-      "Weight": 4.596836236691538
+      "Weight": 4.494028322343835
      },
      {
       "Currency": "SEK",
-      "Weight": 2.280790378455334
+      "Weight": 2.2297806644260034
      },
      {
       "Currency": "NOK",
-      "Weight": 2.2690332424832307
+      "Weight": 2.218286475960785
      }
     ]
    },
@@ -868,7 +868,7 @@
      },
      {
       "Sector": "Financials",
-      "Weight": 13.70194342594742
+      "Weight": 15.92019157070818
      },
      {
       "Sector": "Information Technology",
