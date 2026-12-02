@@ -2,7 +2,7 @@
  "ticker": "VIXY",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4001,
+ "totalRows": 4002,
  "headers": [
   "Date",
   "NAV",
@@ -15,6 +15,12 @@
    "NAV": "20.20359917",
    "Shares Outstanding": "4316250",
    "Total Net Assets": "87203825.32471085"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "18.68804831",
+   "Shares Outstanding": "4366250",
+   "Total Net Assets": "81596728.30963412"
   }
  ]
 }

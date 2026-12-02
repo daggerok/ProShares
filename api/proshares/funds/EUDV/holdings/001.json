@@ -2,475 +2,375 @@
  "ticker": "EUDV",
  "page": 1,
  "pageSize": 250,
- "totalRows": 51,
+ "totalRows": 45,
  "headers": [
   "Name",
   "Ticker",
   "Identifier",
   "Weight",
   "Market Value",
-  "Shares Held",
-  "Exposure Value"
+  "Shares Held"
  ],
  "rows": [
   {
-   "Name": "EUROPEAN EURO CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "EUR/USD",
-   "Weight": "-2.7546672522",
-   "Market Value": "—",
-   "Shares Held": "-216000",
-   "Exposure Value": "-234964.8"
-  },
-  {
-   "Name": "UNITED KINGDOM POUND CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "GBP/USD",
-   "Weight": "2.2074722694",
-   "Market Value": "—",
-   "Shares Held": "144500",
-   "Exposure Value": "188290.72"
-  },
-  {
-   "Name": "SWEDEN KRONA CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "SEK/USD",
-   "Weight": "0.3346340011",
-   "Market Value": "—",
-   "Shares Held": "294000",
-   "Exposure Value": "28543.27"
-  },
-  {
-   "Name": "DENMARK KRONE CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "DKK/USD",
-   "Weight": "0.1749086526",
-   "Market Value": "—",
-   "Shares Held": "102500",
-   "Exposure Value": "14919.18"
-  },
-  {
-   "Name": "NORWAY KRONE CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "NOK/USD",
-   "Weight": "0.1120942371",
-   "Market Value": "—",
-   "Shares Held": "94000",
-   "Exposure Value": "9561.3"
-  },
-  {
-   "Name": "SWITZERLAND FRANC CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "CHF/USD",
-   "Weight": "-0.0278292382",
-   "Market Value": "—",
-   "Shares Held": "-2000",
-   "Exposure Value": "-2373.75"
-  },
-  {
    "Name": "SANOFI",
-   "Ticker": "-",
+   "Ticker": "SAN",
    "Identifier": "5671735",
-   "Weight": "2.5245626249",
-   "Market Value": "215337.57",
-   "Shares Held": "2021",
-   "Exposure Value": "—"
+   "Weight": "2.5829302475",
+   "Market Value": "220750.8",
+   "Shares Held": "2021"
   },
   {
    "Name": "LONDON STOCK EXCHANGE GROUP",
-   "Ticker": "-",
+   "Ticker": "LSEG",
    "Identifier": "B0SWJX3",
-   "Weight": "2.4338550768",
-   "Market Value": "207600.49",
-   "Shares Held": "1513",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LOTUS BAKERIES",
-   "Ticker": "-",
-   "Identifier": "4224992",
-   "Weight": "2.3608519068",
-   "Market Value": "201373.54",
-   "Shares Held": "13",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HALMA PLC",
-   "Ticker": "-",
-   "Identifier": "0405207",
-   "Weight": "2.3393988614",
-   "Market Value": "199543.66",
-   "Shares Held": "4268",
-   "Exposure Value": "—"
+   "Weight": "2.4310898354",
+   "Market Value": "207773.72",
+   "Shares Held": "1513"
   },
   {
    "Name": "BAE SYSTEMS PLC",
-   "Ticker": "-",
+   "Ticker": "BA/",
    "Identifier": "0263494",
-   "Weight": "2.3387787926",
-   "Market Value": "199490.77",
-   "Shares Held": "7953",
-   "Exposure Value": "—"
+   "Weight": "2.3642155272",
+   "Market Value": "202058.29",
+   "Shares Held": "7953"
   },
   {
-   "Name": "FINANCIERE DE TUBIZE",
-   "Ticker": "-",
-   "Identifier": "B0BN7W8",
-   "Weight": "2.3130482219",
-   "Market Value": "197296.03",
-   "Shares Held": "747",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "UCB SA",
-   "Ticker": "-",
-   "Identifier": "5596991",
-   "Weight": "2.3072518854",
-   "Market Value": "196801.62",
-   "Shares Held": "611",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SOFINA",
-   "Ticker": "-",
-   "Identifier": "4820301",
-   "Weight": "2.3047077156",
-   "Market Value": "196584.61",
-   "Shares Held": "651",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RELX PLC",
-   "Ticker": "-",
-   "Identifier": "B2B0DG9",
-   "Weight": "2.2989090344",
-   "Market Value": "196090",
-   "Shares Held": "4905",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SPIRAX GROUP PLC",
-   "Ticker": "-",
-   "Identifier": "BWFGQN1",
-   "Weight": "2.2988723391",
-   "Market Value": "196086.87",
-   "Shares Held": "1948",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "IBERDROLA SA",
-   "Ticker": "-",
-   "Identifier": "B288C92",
-   "Weight": "2.2963606441",
-   "Market Value": "195872.63",
-   "Shares Held": "7659",
-   "Exposure Value": "—"
+   "Name": "LOTUS BAKERIES",
+   "Ticker": "LOTB",
+   "Identifier": "4224992",
+   "Weight": "2.3555536450",
+   "Market Value": "201318",
+   "Shares Held": "13"
   },
   {
    "Name": "NOVO NORDISK A/S-B",
-   "Ticker": "-",
+   "Ticker": "NOVOB",
    "Identifier": "BP6KMJ1",
-   "Weight": "2.2954844115",
-   "Market Value": "195797.89",
-   "Shares Held": "4800",
-   "Exposure Value": "—"
+   "Weight": "2.3242131908",
+   "Market Value": "198639.48",
+   "Shares Held": "4800"
   },
   {
-   "Name": "SIKA AG-REG",
-   "Ticker": "-",
-   "Identifier": "BF2DSG3",
-   "Weight": "2.2954404474",
-   "Market Value": "195794.14",
-   "Shares Held": "851",
-   "Exposure Value": "—"
+   "Name": "HALMA PLC",
+   "Ticker": "HLMA",
+   "Identifier": "0405207",
+   "Weight": "2.3215109232",
+   "Market Value": "198408.53",
+   "Shares Held": "4268"
   },
   {
-   "Name": "WOLTERS KLUWER",
-   "Ticker": "-",
-   "Identifier": "5671519",
-   "Weight": "2.2822660069",
-   "Market Value": "194670.4",
-   "Shares Held": "2035",
-   "Exposure Value": "—"
+   "Name": "UCB SA",
+   "Ticker": "UCB",
+   "Identifier": "5596991",
+   "Weight": "2.3199556713",
+   "Market Value": "198275.61",
+   "Shares Held": "611"
   },
   {
-   "Name": "PARTNERS GROUP HOLDING AG",
-   "Ticker": "-",
-   "Identifier": "B119QG0",
-   "Weight": "2.2820162912",
-   "Market Value": "194649.1",
-   "Shares Held": "252",
-   "Exposure Value": "—"
+   "Name": "FINANCIERE DE TUBIZE",
+   "Ticker": "TUB",
+   "Identifier": "B0BN7W8",
+   "Weight": "2.3116593178",
+   "Market Value": "197566.56",
+   "Shares Held": "747"
   },
   {
-   "Name": "UNITED UTILITIES GROUP PLC",
-   "Ticker": "-",
-   "Identifier": "B39J2M4",
-   "Weight": "2.2799812836",
-   "Market Value": "194475.52",
-   "Shares Held": "9440",
-   "Exposure Value": "—"
+   "Name": "SOFINA",
+   "Ticker": "SOF",
+   "Identifier": "4820301",
+   "Weight": "2.3028488371",
+   "Market Value": "196813.57",
+   "Shares Held": "651"
   },
   {
-   "Name": "KERRY GROUP PLC-A",
-   "Ticker": "-",
-   "Identifier": "4519579",
-   "Weight": "2.2774364104",
-   "Market Value": "194258.45",
-   "Shares Held": "1704",
-   "Exposure Value": "—"
+   "Name": "SPIRAX GROUP PLC",
+   "Ticker": "SPX",
+   "Identifier": "BWFGQN1",
+   "Weight": "2.3015060693",
+   "Market Value": "196698.81",
+   "Shares Held": "1948"
+  },
+  {
+   "Name": "RELX PLC",
+   "Ticker": "REL",
+   "Identifier": "B2B0DG9",
+   "Weight": "2.2963617567",
+   "Market Value": "196259.15",
+   "Shares Held": "4905"
   },
   {
    "Name": "SWISS LIFE HOLDING AG-REG",
-   "Ticker": "-",
+   "Ticker": "SLHN",
    "Identifier": "7437805",
-   "Weight": "2.2731332100",
-   "Market Value": "193891.4",
-   "Shares Held": "168",
-   "Exposure Value": "—"
+   "Weight": "2.2873474506",
+   "Market Value": "195488.74",
+   "Shares Held": "168"
   },
   {
    "Name": "BUNZL PLC",
-   "Ticker": "-",
+   "Ticker": "BNZL",
    "Identifier": "B0744B3",
-   "Weight": "2.2719635321",
-   "Market Value": "193791.63",
-   "Shares Held": "5062",
-   "Exposure Value": "—"
+   "Weight": "2.2857497253",
+   "Market Value": "195352.19",
+   "Shares Held": "5062"
   },
   {
-   "Name": "SAGE GROUP PLC/THE",
-   "Ticker": "-",
-   "Identifier": "B8C3BL0",
-   "Weight": "2.2694069351",
-   "Market Value": "193573.56",
-   "Shares Held": "12929",
-   "Exposure Value": "—"
+   "Name": "KERRY GROUP PLC-A",
+   "Ticker": "KYGA",
+   "Identifier": "4519579",
+   "Weight": "2.2809984380",
+   "Market Value": "194946.12",
+   "Shares Held": "1704"
   },
   {
-   "Name": "SEGRO PLC",
-   "Ticker": "-",
-   "Identifier": "B5ZN1N8",
-   "Weight": "2.2653035074",
-   "Market Value": "193223.55",
-   "Shares Held": "16118",
-   "Exposure Value": "—"
+   "Name": "UNITED UTILITIES GROUP PLC",
+   "Ticker": "UU/",
+   "Identifier": "B39J2M4",
+   "Weight": "2.2809866203",
+   "Market Value": "194945.11",
+   "Shares Held": "9440"
   },
   {
-   "Name": "NESTLE SA-REG",
-   "Ticker": "-",
-   "Identifier": "7123870",
-   "Weight": "2.2627064635",
-   "Market Value": "193002.03",
-   "Shares Held": "1873",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SYMRISE AG",
-   "Ticker": "-",
-   "Identifier": "B1JB4K8",
-   "Weight": "2.2551124081",
-   "Market Value": "192354.28",
-   "Shares Held": "1814",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AIR LIQUIDE SA",
-   "Ticker": "-",
-   "Identifier": "B1YXBJ7",
-   "Weight": "2.2535387299",
-   "Market Value": "192220.05",
-   "Shares Held": "919",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GEBERIT AG-REG",
-   "Ticker": "-",
-   "Identifier": "B1WGG93",
-   "Weight": "2.2508837707",
-   "Market Value": "191993.59",
-   "Shares Held": "279",
-   "Exposure Value": "—"
+   "Name": "IBERDROLA SA",
+   "Ticker": "IBE",
+   "Identifier": "B288C92",
+   "Weight": "2.2804868851",
+   "Market Value": "194902.4",
+   "Shares Held": "7659"
   },
   {
    "Name": "ENEL SPA",
-   "Ticker": "-",
+   "Ticker": "ENEL",
    "Identifier": "7144569",
-   "Weight": "2.2480717134",
-   "Market Value": "191753.73",
-   "Shares Held": "18233",
-   "Exposure Value": "—"
+   "Weight": "2.2803794730",
+   "Market Value": "194893.22",
+   "Shares Held": "18233"
   },
   {
-   "Name": "ROCHE HOLDING AG",
-   "Ticker": "-",
-   "Identifier": "BTMJD19",
-   "Weight": "2.2469292345",
-   "Market Value": "191656.28",
-   "Shares Held": "400",
-   "Exposure Value": "—"
+   "Name": "WOLTERS KLUWER",
+   "Ticker": "WKL",
+   "Identifier": "5671519",
+   "Weight": "2.2755905095",
+   "Market Value": "194483.93",
+   "Shares Held": "2035"
+  },
+  {
+   "Name": "PARTNERS GROUP HOLDING AG",
+   "Ticker": "PGHN",
+   "Identifier": "B119QG0",
+   "Weight": "2.2706210049",
+   "Market Value": "194059.21",
+   "Shares Held": "252"
+  },
+  {
+   "Name": "SEGRO PLC",
+   "Ticker": "SGRO",
+   "Identifier": "B5ZN1N8",
+   "Weight": "2.2645144299",
+   "Market Value": "193537.31",
+   "Shares Held": "16118"
+  },
+  {
+   "Name": "SYMRISE AG",
+   "Ticker": "SY1",
+   "Identifier": "B1JB4K8",
+   "Weight": "2.2629775481",
+   "Market Value": "193405.96",
+   "Shares Held": "1814"
   },
   {
    "Name": "SNAM SPA",
-   "Ticker": "-",
+   "Ticker": "SRG",
    "Identifier": "7251470",
-   "Weight": "2.2459014138",
-   "Market Value": "191568.61",
-   "Shares Held": "28738",
-   "Exposure Value": "—"
+   "Weight": "2.2606076963",
+   "Market Value": "193203.42",
+   "Shares Held": "28738"
   },
   {
-   "Name": "TELENOR ASA",
-   "Ticker": "-",
-   "Identifier": "4732495",
-   "Weight": "2.2423758494",
-   "Market Value": "191267.89",
-   "Shares Held": "13960",
-   "Exposure Value": "—"
+   "Name": "SAGE GROUP PLC/THE",
+   "Ticker": "SGE",
+   "Identifier": "B8C3BL0",
+   "Weight": "2.2558084362",
+   "Market Value": "192793.25",
+   "Shares Held": "12929"
+  },
+  {
+   "Name": "SIKA AG-REG",
+   "Ticker": "SIKA",
+   "Identifier": "BF2DSG3",
+   "Weight": "2.2535197870",
+   "Market Value": "192597.65",
+   "Shares Held": "851"
+  },
+  {
+   "Name": "AIR LIQUIDE SA",
+   "Ticker": "AI",
+   "Identifier": "B1YXBJ7",
+   "Weight": "2.2456748449",
+   "Market Value": "191927.18",
+   "Shares Held": "919"
+  },
+  {
+   "Name": "ROCHE HOLDING AG",
+   "Ticker": "ROP",
+   "Identifier": "BTMJD19",
+   "Weight": "2.2429205093",
+   "Market Value": "191691.78",
+   "Shares Held": "400"
+  },
+  {
+   "Name": "NESTLE SA-REG",
+   "Ticker": "NESN",
+   "Identifier": "7123870",
+   "Weight": "2.2408733617",
+   "Market Value": "191516.82",
+   "Shares Held": "1873"
+  },
+  {
+   "Name": "GEBERIT AG-REG",
+   "Ticker": "GEBN",
+   "Identifier": "B1WGG93",
+   "Weight": "2.2307214003",
+   "Market Value": "190649.18",
+   "Shares Held": "279"
+  },
+  {
+   "Name": "SEVERN TRENT PLC",
+   "Ticker": "SVT",
+   "Identifier": "B1FH8J7",
+   "Weight": "2.2272852672",
+   "Market Value": "190355.51",
+   "Shares Held": "4430"
+  },
+  {
+   "Name": "LEGAL & GENERAL GROUP PLC",
+   "Ticker": "LGEN",
+   "Identifier": "0560399",
+   "Weight": "2.2207609787",
+   "Market Value": "189797.91",
+   "Shares Held": "48574"
+  },
+  {
+   "Name": "GIVAUDAN-REG",
+   "Ticker": "GIVN",
+   "Identifier": "5980613",
+   "Weight": "2.2197445423",
+   "Market Value": "189711.04",
+   "Shares Held": "39"
   },
   {
    "Name": "POSTE ITALIANE SPA COMMON STOCK EUR 1",
    "Ticker": "-",
    "Identifier": "BYYN701",
-   "Weight": "2.2406279564",
-   "Market Value": "191118.8",
-   "Shares Held": "7177",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LEGAL & GENERAL GROUP PLC",
-   "Ticker": "-",
-   "Identifier": "0560399",
-   "Weight": "2.2231721217",
-   "Market Value": "189629.87",
-   "Shares Held": "48574",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SEVERN TRENT PLC",
-   "Ticker": "-",
-   "Identifier": "B1FH8J7",
-   "Weight": "2.2211082737",
-   "Market Value": "189453.83",
-   "Shares Held": "4430",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GIVAUDAN-REG",
-   "Ticker": "-",
-   "Identifier": "5980613",
-   "Weight": "2.2200601710",
-   "Market Value": "189364.43",
-   "Shares Held": "39",
-   "Exposure Value": "—"
+   "Weight": "2.2182481448",
+   "Market Value": "189583.15",
+   "Shares Held": "7177"
   },
   {
    "Name": "LIFCO AB-B SHS",
-   "Ticker": "-",
+   "Ticker": "LIFCOB",
    "Identifier": "BL6K7K9",
-   "Weight": "2.2169243038",
-   "Market Value": "189096.95",
-   "Shares Held": "6815",
-   "Exposure Value": "—"
+   "Weight": "2.2115907027",
+   "Market Value": "189014.17",
+   "Shares Held": "6815"
   },
   {
-   "Name": "COLOPLAST-B",
-   "Ticker": "-",
-   "Identifier": "B8FMRX8",
-   "Weight": "2.2119066585",
-   "Market Value": "188668.96",
-   "Shares Held": "2594",
-   "Exposure Value": "—"
+   "Name": "TELENOR ASA",
+   "Ticker": "TEL",
+   "Identifier": "4732495",
+   "Weight": "2.2001902808",
+   "Market Value": "188039.83",
+   "Shares Held": "13960"
+  },
+  {
+   "Name": "DEUTSCHE BOERSE AG",
+   "Ticker": "DB1",
+   "Identifier": "7021963",
+   "Weight": "2.1892753193",
+   "Market Value": "187106.98",
+   "Shares Held": "538"
+  },
+  {
+   "Name": "LOGITECH INTERNATIONAL-REG",
+   "Ticker": "LOGN",
+   "Identifier": "B18ZRK2",
+   "Weight": "2.1746637681",
+   "Market Value": "185858.2",
+   "Shares Held": "1903"
   },
   {
    "Name": "SAP SE",
    "Ticker": "-",
    "Identifier": "4846288",
-   "Weight": "2.2054126420",
-   "Market Value": "188115.04",
-   "Shares Held": "899",
-   "Exposure Value": "—"
+   "Weight": "2.1709498613",
+   "Market Value": "185540.79",
+   "Shares Held": "899"
   },
   {
-   "Name": "DEUTSCHE BOERSE AG",
-   "Ticker": "-",
-   "Identifier": "7021963",
-   "Weight": "2.1880245705",
-   "Market Value": "186631.89",
-   "Shares Held": "538",
-   "Exposure Value": "—"
+   "Name": "ACS ACTIVIDADES CONS Y SERV",
+   "Ticker": "ACS",
+   "Identifier": "B01FLQ6",
+   "Weight": "2.1673740223",
+   "Market Value": "185235.18",
+   "Shares Held": "1976"
   },
   {
-   "Name": "LOGITECH INTERNATIONAL-REG",
-   "Ticker": "-",
-   "Identifier": "B18ZRK2",
-   "Weight": "2.1845570386",
-   "Market Value": "186336.12",
-   "Shares Held": "1903",
-   "Exposure Value": "—"
+   "Name": "NOVARTIS AG-REG",
+   "Ticker": "NOVN",
+   "Identifier": "7103065",
+   "Weight": "2.1584904126",
+   "Market Value": "184475.94",
+   "Shares Held": "1226"
+  },
+  {
+   "Name": "SCHNEIDER ELECTRIC SE",
+   "Ticker": "SU",
+   "Identifier": "4834108",
+   "Weight": "2.1441544118",
+   "Market Value": "183250.71",
+   "Shares Held": "732"
   },
   {
    "Name": "ASML HOLDING NV",
    "Ticker": "-",
    "Identifier": "B929F46",
-   "Weight": "2.1506299293",
-   "Market Value": "183442.24",
-   "Shares Held": "138",
-   "Exposure Value": "—"
+   "Weight": "2.1356187797",
+   "Market Value": "182521.21",
+   "Shares Held": "138"
   },
   {
-   "Name": "NOVARTIS AG-REG",
-   "Ticker": "-",
-   "Identifier": "7103065",
-   "Weight": "2.1450359446",
-   "Market Value": "182965.09",
-   "Shares Held": "1226",
-   "Exposure Value": "—"
+   "Name": "COLOPLAST-B",
+   "Ticker": "COLOB",
+   "Identifier": "B8FMRX8",
+   "Weight": "2.1331540355",
+   "Market Value": "182310.56",
+   "Shares Held": "2594"
   },
   {
    "Name": "CHOCOLADEFABRIKEN LINDT-PC",
-   "Ticker": "-",
+   "Ticker": "LISP",
    "Identifier": "5962280",
-   "Weight": "2.1282376948",
-   "Market Value": "181532.25",
-   "Shares Held": "19",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ACS ACTIVIDADES CONS Y SERV",
-   "Ticker": "-",
-   "Identifier": "B01FLQ6",
-   "Weight": "2.1117687648",
-   "Market Value": "180127.5",
-   "Shares Held": "1976",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SCHNEIDER ELECTRIC SE",
-   "Ticker": "-",
-   "Identifier": "4834108",
-   "Weight": "2.1037010702",
-   "Market Value": "179439.35",
-   "Shares Held": "732",
-   "Exposure Value": "—"
+   "Weight": "2.1123831394",
+   "Market Value": "180535.37",
+   "Shares Held": "19"
   },
   {
    "Name": "NEMETSCHEK SE",
-   "Ticker": "-",
+   "Ticker": "NEM",
    "Identifier": "5633962",
-   "Weight": "2.0817983020",
-   "Market Value": "177571.11",
-   "Shares Held": "3037",
-   "Exposure Value": "—"
+   "Weight": "2.0887196058",
+   "Market Value": "178512.96",
+   "Shares Held": "3037"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "64184.77",
-   "Shares Held": "64184.77",
-   "Exposure Value": "—"
+   "Market Value": "69720.3",
+   "Shares Held": "69720.3"
   }
  ]
 }

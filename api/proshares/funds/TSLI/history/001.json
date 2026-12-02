@@ -2,7 +2,7 @@
  "ticker": "TSLI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 310,
+ "totalRows": 311,
  "headers": [
   "Date",
   "NAV",
@@ -1869,6 +1869,12 @@
    "NAV": "21.1272",
    "Shares Outstanding": "190000",
    "Total Net Assets": "4014189.1272"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "22.2175",
+   "Shares Outstanding": "160000",
+   "Total Net Assets": "3554822.2175"
   }
  ]
 }
