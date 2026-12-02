@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Nov 30 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EFAD-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-01T06:21:37Z",
+  "catalogReadAt": "2026-12-02T01:38:43Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -804,7 +804,7 @@
      },
      {
       "Country": "United Kingdom",
-      "Weight": 14.935693
+      "Weight": 16.424512
      },
      {
       "Country": "Switzerland",
@@ -831,12 +831,12 @@
       "Weight": 4.237661
      },
      {
-      "Country": "Other",
-      "Weight": 2.964405
-     },
-     {
       "Country": "Denmark",
       "Weight": 2.959844
+     },
+     {
+      "Country": "Italy",
+      "Weight": 2.946805
      },
      {
       "Country": "Spain",
@@ -849,10 +849,6 @@
      {
       "Country": "Ireland",
       "Weight": 1.492618
-     },
-     {
-      "Country": "Italy",
-      "Weight": 1.47122
      },
      {
       "Country": "Norway",
@@ -872,16 +868,16 @@
     "label": "Fund Currency Weighting",
     "rows": [
      {
+      "Currency": "EUR",
+      "Weight": 26.454561913318603
+     },
+     {
       "Currency": "JPY",
       "Weight": 25.05988612114986
      },
      {
-      "Currency": "EUR",
-      "Weight": 24.978976198595273
-     },
-     {
       "Currency": "GBP",
-      "Weight": 14.93569276052489
+      "Weight": 16.424511707333693
      },
      {
       "Currency": "CHF",
@@ -894,10 +890,6 @@
      {
       "Currency": "HKD",
       "Weight": 4.23766091814821
-     },
-     {
-      "Currency": "Other",
-      "Weight": 2.9644046615321322
      },
      {
       "Currency": "DKK",
@@ -937,16 +929,16 @@
       "Weight": 12.119249336527284
      },
      {
+      "Sector": "Utilities",
+      "Weight": 9.33576036634884
+     },
+     {
       "Sector": "Consumer Staples",
       "Weight": 7.986312852762725
      },
      {
       "Sector": "Materials",
       "Weight": 6.790789068241457
-     },
-     {
-      "Sector": "Utilities",
-      "Weight": 6.639676691239679
      },
      {
       "Sector": "Real Estate",

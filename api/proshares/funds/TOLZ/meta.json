@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/TOLZ-psdlyhld.csv, as of Nov 30 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TOLZ-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-01T04:59:27Z",
+  "catalogReadAt": "2026-12-02T01:38:43Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -685,7 +685,7 @@
      },
      {
       "Country": "Canada",
-      "Weight": 14.987907
+      "Weight": 15.728474
      },
      {
       "Country": "United Kingdom",
@@ -732,10 +732,6 @@
       "Weight": 0.861837
      },
      {
-      "Country": "Other",
-      "Weight": 0.740567
-     },
-     {
       "Country": "New Zealand",
       "Weight": 0.582089
      },
@@ -770,7 +766,7 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 51.54158340682342
+      "Weight": 52.28215042477966
      },
      {
       "Currency": "EUR",
@@ -797,10 +793,6 @@
       "Weight": 1.09226127996116
      },
      {
-      "Currency": "Other",
-      "Weight": 0.7405670179562401
-     },
-     {
       "Currency": "NZD",
       "Weight": 0.582088693014638
      },
@@ -822,12 +814,12 @@
       "Weight": 21.71967766846156
      },
      {
-      "Sector": "Communications",
-      "Weight": 8.541362184654416
+      "Sector": "Master Limited Partnerships",
+      "Weight": 8.635827518331109
      },
      {
-      "Sector": "Master Limited Partnerships",
-      "Weight": 7.89997614612966
+      "Sector": "Communications",
+      "Weight": 8.541362184654416
      },
      {
       "Sector": "Diversified",

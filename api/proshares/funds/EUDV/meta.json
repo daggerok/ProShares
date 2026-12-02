@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/EUDV-psdlyhld.csv, as of Nov 30 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EUDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-01T06:21:37Z",
+  "catalogReadAt": "2026-12-02T01:38:43Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -779,7 +779,7 @@
     "rows": [
      {
       "Country": "United Kingdom",
-      "Weight": 23.729905000000002
+      "Weight": 26.019544
      },
      {
       "Country": "Switzerland",
@@ -802,8 +802,8 @@
       "Weight": 4.646465
      },
      {
-      "Country": "Other",
-      "Weight": 4.604838
+      "Country": "Italy",
+      "Weight": 4.632633
      },
      {
       "Country": "Netherlands",
@@ -816,10 +816,6 @@
      {
       "Country": "Ireland",
       "Weight": 2.347706
-     },
-     {
-      "Country": "Italy",
-      "Weight": 2.317435
      },
      {
       "Country": "Norway",
@@ -836,11 +832,11 @@
     "rows": [
      {
       "Currency": "EUR",
-      "Weight": 39.44518275157129
+      "Weight": 41.760380673751094
      },
      {
       "Currency": "GBP",
-      "Weight": 23.729904529618683
+      "Weight": 26.019544327939535
      },
      {
       "Currency": "CHF",
@@ -849,10 +845,6 @@
      {
       "Currency": "DKK",
       "Weight": 4.646465056394241
-     },
-     {
-      "Currency": "Other",
-      "Weight": 4.604837720500666
      },
      {
       "Currency": "NOK",
@@ -884,16 +876,16 @@
       "Weight": 13.231203708406989
      },
      {
+      "Sector": "Utilities",
+      "Weight": 11.291423328677276
+     },
+     {
       "Sector": "Consumer Staples",
       "Weight": 9.029232475448612
      },
      {
       "Sector": "Materials",
       "Weight": 9.024151756348974
-     },
-     {
-      "Sector": "Utilities",
-      "Weight": 6.82441364111634
      },
      {
       "Sector": "Real Estate",

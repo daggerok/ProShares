@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Nov 30 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EMDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-01T04:59:27Z",
+  "catalogReadAt": "2026-12-02T01:38:43Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -749,19 +749,19 @@
     "rows": [
      {
       "Country": "China",
-      "Weight": 37.258987999999995
+      "Weight": 43.105475999999996
      },
      {
       "Country": "India",
       "Weight": 25.431915
      },
      {
-      "Country": "Other",
-      "Weight": 9.033913
-     },
-     {
       "Country": "Brazil",
       "Weight": 6.868804000000001
+     },
+     {
+      "Country": "Taiwan",
+      "Weight": 6.325149
      },
      {
       "Country": "South Africa",
@@ -770,10 +770,6 @@
      {
       "Country": "South Korea",
       "Weight": 6.0538549999999995
-     },
-     {
-      "Country": "Taiwan",
-      "Weight": 3.137725
      },
      {
       "Country": "Mexico",
@@ -794,7 +790,7 @@
     "rows": [
      {
       "Currency": "CNY",
-      "Weight": 22.57820842663569
+      "Weight": 28.42469659926851
      },
      {
       "Currency": "INR",
@@ -805,12 +801,12 @@
       "Weight": 14.680779712706235
      },
      {
-      "Currency": "Other",
-      "Weight": 9.03391293521048
-     },
-     {
       "Currency": "BRL",
       "Weight": 6.868804044299972
+     },
+     {
+      "Currency": "TWD",
+      "Weight": 6.325149340180013
      },
      {
       "Currency": "ZAR",
@@ -819,10 +815,6 @@
      {
       "Currency": "KRW",
       "Weight": 6.053854555742441
-     },
-     {
-      "Currency": "TWD",
-      "Weight": 3.137724577602352
      },
      {
       "Currency": "USD",
@@ -843,11 +835,11 @@
     "rows": [
      {
       "Sector": "Information Technology",
-      "Weight": 15.920563934990762
+      "Weight": 18.377500612126767
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 14.091792900223938
+      "Weight": 16.444502799065816
      },
      {
       "Sector": "Financials",
@@ -855,7 +847,7 @@
      },
      {
       "Sector": "Industrials",
-      "Weight": 7.552951215498665
+      "Weight": 9.706842191579693
      },
      {
       "Sector": "Consumer Discretionary",

@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/MRGR-psdlyhld.csv, as of Nov 30 2026)",
   "historySource": "official ProShares NAV history file (ByFund/MRGR-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-01T06:21:37Z",
+  "catalogReadAt": "2026-12-02T01:38:43Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -685,15 +685,15 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 56.315973
+      "Weight": 66.492689
      },
      {
       "Country": "United Kingdom",
       "Weight": 15.856676
      },
      {
-      "Country": "Other",
-      "Weight": 15.403288000000002
+      "Country": "Canada",
+      "Weight": 7.690618000000001
      },
      {
       "Country": "Australia",
@@ -702,10 +702,6 @@
      {
       "Country": "Norway",
       "Weight": 2.553235
-     },
-     {
-      "Country": "Canada",
-      "Weight": 2.4640459999999997
      },
      {
       "Country": "Germany",
@@ -718,11 +714,7 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 58.97814728558174
-     },
-     {
-      "Currency": "Other",
-      "Weight": 15.403287977937968
+      "Weight": 71.7405233840125
      },
      {
       "Currency": "GBP",
@@ -733,16 +725,16 @@
       "Weight": 5.267670471141036
      },
      {
+      "Currency": "CAD",
+      "Weight": 5.104958239826518
+     },
+     {
       "Currency": "AUD",
       "Weight": 5.0107616279948095
      },
      {
       "Currency": "NOK",
       "Weight": 2.553235186596627
-     },
-     {
-      "Currency": "CAD",
-      "Weight": 2.4640463603193186
      }
     ]
    }
