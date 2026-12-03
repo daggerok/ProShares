@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=PEX&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/PEX-psdlyhld.csv, as of Dec 01 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/PEX-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/PEX-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-02T22:48:44Z",
+  "catalogReadAt": "2026-12-03T16:49:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a gross and a net expense ratio for this fund; the feed headline is the net ratio"
  },
  "nav": {
-  "display": "$23.26",
-  "value": 23.26,
-  "asOfDate": "Dec 01 2026"
+  "display": "$23.36",
+  "value": 23.36,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$23.18",
-  "value": 23.18,
-  "asOfDate": "Dec 01 2026"
+  "display": "$23.27",
+  "value": 23.27,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "-0.34%",
-  "value": -0.3439,
+  "display": "-0.39%",
+  "value": -0.3853,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$10.70 M",
-  "value": 10698841.2583,
-  "asOfDate": "Dec 01 2026",
+  "display": "$10.75 M",
+  "value": 10746129.3611,
+  "asOfDate": "Dec 02 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 5.54,
   "yield12MText": "5.54%",
-  "indicatedYield": 4.2159,
-  "indicatedYieldText": "4.22%",
+  "indicatedYield": 4.1978,
+  "indicatedYieldText": "4.20%",
   "secYield": 6.84,
   "secYieldText": "6.84%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -85,43 +85,43 @@
  "returns": {
   "derivedFrom": "official ProShares performance file (etf_performance.csv); cumulative tenors derived as (1 + annualized)^n − 1; market-price basis kept alongside",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "inceptionDate": "Feb 28 2013",
-   "mo1": 2.17,
-   "mo3": 1.89,
-   "mo6": 2.31,
-   "ytd": -5.59,
-   "yr1": -6.33,
-   "yr3": 8.11,
-   "yr5": -0.43,
-   "yr10": 5.09,
-   "sinceInception": 5.47,
-   "mo1Text": "2.17%",
-   "ytdText": "-5.59%",
-   "yr1Text": "-6.33%",
-   "yr3Text": "8.11%",
-   "yr5Text": "-0.43%",
-   "yr10Text": "5.09%",
-   "sinceInceptionText": "5.47%",
+   "mo1": 1,
+   "mo3": -3.16,
+   "mo6": 6.21,
+   "ytd": -4.64,
+   "yr1": -3.05,
+   "yr3": 4.78,
+   "yr5": 0.67,
+   "yr10": 4.91,
+   "sinceInception": 5.52,
+   "mo1Text": "1.00%",
+   "ytdText": "-4.64%",
+   "yr1Text": "-3.05%",
+   "yr3Text": "4.78%",
+   "yr5Text": "0.67%",
+   "yr10Text": "4.91%",
+   "sinceInceptionText": "5.52%",
    "marketPrice": {
-    "asOfDate": "Oct 31 2026",
+    "asOfDate": "Nov 30 2026",
     "inceptionDate": "Feb 28 2013",
-    "mo1": 2.22,
-    "mo3": 1.16,
-    "mo6": 1.78,
-    "ytd": -5.74,
-    "yr1": -6.68,
-    "yr3": 8.07,
-    "yr5": -0.65,
-    "yr10": 4.98,
-    "sinceInception": 5.44,
-    "mo1Text": "2.22%",
-    "ytdText": "-5.74%",
-    "yr1Text": "-6.68%",
-    "yr3Text": "8.07%",
-    "yr5Text": "-0.65%",
-    "yr10Text": "4.98%",
-    "sinceInceptionText": "5.44%"
+    "mo1": 1.26,
+    "mo3": -2.97,
+    "mo6": 6.22,
+    "ytd": -4.55,
+    "yr1": -2.96,
+    "yr3": 4.77,
+    "yr5": 0.54,
+    "yr10": 4.85,
+    "sinceInception": 5.5,
+    "mo1Text": "1.26%",
+    "ytdText": "-4.55%",
+    "yr1Text": "-2.96%",
+    "yr3Text": "4.77%",
+    "yr5Text": "0.54%",
+    "yr10Text": "4.85%",
+    "sinceInceptionText": "5.50%"
    }
   },
   "quarterEnd": {
@@ -546,8 +546,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 31,
-  "asOfDate": "Dec 01 2026",
-  "asOf": "2026-12-01",
+  "asOfDate": "Dec 02 2026",
+  "asOf": "2026-12-02",
   "headers": [
    "Name",
    "Ticker",
@@ -556,7 +556,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/PEX-psdlyhld.csv, as of Dec 01 2026)",
+  "source": "official ProShares daily holdings download (ByFund/PEX-psdlyhld.csv, as of Dec 02 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -564,9 +564,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 3463,
-  "asOf": "Dec 01 2026",
-  "asOfDate": "Dec 01 2026",
+  "totalRows": 3464,
+  "asOf": "Dec 02 2026",
+  "asOfDate": "Dec 02 2026",
   "headers": [
    "Date",
    "NAV",
@@ -663,31 +663,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 45.186285
+      "Weight": 45.199897
      },
      {
       "Country": "United Kingdom",
-      "Weight": 21.169881
+      "Weight": 21.067501
      },
      {
       "Country": "Belgium",
-      "Weight": 10.686191
+      "Weight": 10.629329
      },
      {
       "Country": "Canada",
-      "Weight": 8.815065
+      "Weight": 8.876627
      },
      {
       "Country": "France",
-      "Weight": 7.544438
+      "Weight": 7.567316
      },
      {
       "Country": "Sweden",
-      "Weight": 4.223078999999999
+      "Weight": 4.245775
      },
      {
       "Country": "Switzerland",
-      "Weight": 2.3750609999999996
+      "Weight": 2.4135549999999997
      }
     ]
    },
@@ -696,27 +696,27 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 45.18628541994257
+      "Weight": 45.19989670137623
      },
      {
       "Currency": "GBP",
-      "Weight": 20.507721536497694
+      "Weight": 20.40330840118595
      },
      {
       "Currency": "EUR",
-      "Weight": 18.892788714001146
+      "Weight": 18.86083754947726
      },
      {
       "Currency": "CAD",
-      "Weight": 8.8150648109559
+      "Weight": 8.876627098941968
      },
      {
       "Currency": "SEK",
-      "Weight": 4.223078859863546
+      "Weight": 4.2457750479271406
      },
      {
       "Currency": "CHF",
-      "Weight": 2.375060658739147
+      "Weight": 2.4135552010914525
      }
     ]
    }

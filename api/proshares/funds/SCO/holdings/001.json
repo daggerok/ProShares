@@ -2,7 +2,7 @@
  "ticker": "SCO",
  "page": 1,
  "pageSize": 250,
- "totalRows": 5,
+ "totalRows": 6,
  "headers": [
   "Name",
   "Ticker",
@@ -17,28 +17,19 @@
    "Name": "WTI CRUDE FUTURE Jun27",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-68.9518009819",
+   "Weight": "-69.1154009668",
    "Market Value": "—",
-   "Shares Held": "-6258",
-   "Exposure Value": "-502079340"
+   "Shares Held": "-6208",
+   "Exposure Value": "-500613120"
   },
   {
    "Name": "WTI CRUDE FUTURE DEC27",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-66.5286737427",
+   "Weight": "-66.5051107416",
    "Market Value": "—",
-   "Shares Held": "-6542",
-   "Exposure Value": "-484435100"
-  },
-  {
-   "Name": "WTI CRUDE FUTURE FEB27",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "-64.4937085187",
-   "Market Value": "—",
-   "Shares Held": "-5510",
-   "Exposure Value": "-469617300"
+   "Shares Held": "-6492",
+   "Exposure Value": "-481706400"
   },
   {
    "Name": "PROSHARES GENIUS MNY MKT ETF",
@@ -47,15 +38,33 @@
    "Weight": "—",
    "Market Value": "—",
    "Shares Held": "2550000",
-   "Exposure Value": "255153000"
+   "Exposure Value": "255178500"
+  },
+  {
+   "Name": "WTI CRUDE FUTURE FEB27",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "-32.1647618667",
+   "Market Value": "—",
+   "Shares Held": "-2715",
+   "Exposure Value": "-232974150"
+  },
+  {
+   "Name": "WTI CRUDE FUTURE MAR27",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "-32.1398459068",
+   "Market Value": "—",
+   "Shares Held": "-2753",
+   "Exposure Value": "-232793680"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "728159863.63",
-   "Shares Held": "728159863.63",
+   "Market Value": "724314860.36",
+   "Shares Held": "724314860.36",
    "Exposure Value": "—"
   }
  ]

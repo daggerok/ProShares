@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=PAWZ&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 01 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/PAWZ-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-02T22:48:44Z",
+  "catalogReadAt": "2026-12-03T16:49:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$53.62",
-  "value": 53.62,
-  "asOfDate": "Dec 01 2026"
+  "display": "$54.28",
+  "value": 54.28,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$53.37",
-  "value": 53.37,
-  "asOfDate": "Dec 01 2026"
+  "display": "$54.22",
+  "value": 54.22,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "-0.47%",
-  "value": -0.4662,
+  "display": "-0.11%",
+  "value": -0.1105,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$33.51 M",
-  "value": 33512241.1195,
-  "asOfDate": "Dec 01 2026",
+  "display": "$33.93 M",
+  "value": 33925179.2802,
+  "asOfDate": "Dec 02 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": 0.69,
   "yield12MText": "0.69%",
-  "indicatedYield": 0.4207,
+  "indicatedYield": 0.4155,
   "indicatedYieldText": "0.42%",
   "secYield": 0.72,
   "secYieldText": "0.72%",
@@ -85,43 +85,43 @@
  "returns": {
   "derivedFrom": "official ProShares performance file (etf_performance.csv); cumulative tenors derived as (1 + annualized)^n − 1; market-price basis kept alongside",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "inceptionDate": "Nov 06 2018",
-   "mo1": 11.05,
-   "mo3": 3.51,
-   "mo6": 0.63,
-   "ytd": -4.07,
-   "yr1": -2.62,
-   "yr3": 7.89,
-   "yr5": -8.44,
+   "mo1": 2.73,
+   "mo3": 2.79,
+   "mo6": 12.09,
+   "ytd": -1.46,
+   "yr1": -3.18,
+   "yr3": 5.14,
+   "yr5": -6.21,
    "yr10": null,
-   "sinceInception": 3.88,
-   "mo1Text": "11.05%",
-   "ytdText": "-4.07%",
-   "yr1Text": "-2.62%",
-   "yr3Text": "7.89%",
-   "yr5Text": "-8.44%",
+   "sinceInception": 4.19,
+   "mo1Text": "2.73%",
+   "ytdText": "-1.46%",
+   "yr1Text": "-3.18%",
+   "yr3Text": "5.14%",
+   "yr5Text": "-6.21%",
    "yr10Text": "—",
-   "sinceInceptionText": "3.88%",
+   "sinceInceptionText": "4.19%",
    "marketPrice": {
-    "asOfDate": "Oct 31 2026",
+    "asOfDate": "Nov 30 2026",
     "inceptionDate": "Nov 06 2018",
-    "mo1": 10.77,
-    "mo3": 3.38,
-    "mo6": 0.49,
-    "ytd": -4.26,
-    "yr1": -3.03,
-    "yr3": 7.75,
-    "yr5": -8.54,
+    "mo1": 3.25,
+    "mo3": 3.15,
+    "mo6": 12.42,
+    "ytd": -1.15,
+    "yr1": -3.09,
+    "yr3": 5.33,
+    "yr5": -6.19,
     "yr10": null,
-    "sinceInception": 3.84,
-    "mo1Text": "10.77%",
-    "ytdText": "-4.26%",
-    "yr1Text": "-3.03%",
-    "yr3Text": "7.75%",
-    "yr5Text": "-8.54%",
+    "sinceInception": 4.21,
+    "mo1Text": "3.25%",
+    "ytdText": "-1.15%",
+    "yr1Text": "-3.09%",
+    "yr3Text": "5.33%",
+    "yr5Text": "-6.19%",
     "yr10Text": "—",
-    "sinceInceptionText": "3.84%"
+    "sinceInceptionText": "4.21%"
    }
   },
   "quarterEnd": {
@@ -455,19 +455,18 @@
  },
  "holdings": {
   "pageSize": 250,
-  "totalRows": 32,
-  "asOfDate": "Dec 01 2026",
-  "asOf": "2026-12-01",
+  "totalRows": 28,
+  "asOfDate": "Dec 02 2026",
+  "asOf": "2026-12-02",
   "headers": [
    "Name",
    "Ticker",
    "Identifier",
    "Weight",
    "Market Value",
-   "Shares Held",
-   "Exposure Value"
+   "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 01 2026)",
+  "source": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 02 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -475,9 +474,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 2028,
-  "asOf": "Dec 01 2026",
-  "asOfDate": "Dec 01 2026",
+  "totalRows": 2029,
+  "asOf": "Dec 02 2026",
+  "asOfDate": "Dec 02 2026",
   "headers": [
    "Date",
    "NAV",
@@ -517,43 +516,43 @@
     "rows": [
      {
       "Company": "IDEXX LABORATORIES INC",
-      "Weight": 10.451138
-     },
-     {
-      "Company": "ZOETIS INC",
-      "Weight": 9.777972
+      "Weight": 10.485035
      },
      {
       "Company": "FRESHPET INC",
-      "Weight": 9.774929
+      "Weight": 10.091369
+     },
+     {
+      "Company": "ZOETIS INC",
+      "Weight": 9.531826
      },
      {
       "Company": "CHEWY INC - CLASS A",
-      "Weight": 8.941970000000001
+      "Weight": 9.005936
      },
      {
       "Company": "VIRBAC SA",
-      "Weight": 7.557802
+      "Weight": 7.514925
      },
      {
       "Company": "TRUPANION INC",
-      "Weight": 5.079009
+      "Weight": 5.047916
      },
      {
       "Company": "PETS AT HOME GROUP PLC",
-      "Weight": 4.712251
-     },
-     {
-      "Company": "CVS GROUP PLC",
-      "Weight": 4.570734
+      "Weight": 4.6921
      },
      {
       "Company": "PET VALU HOLDINGS LTD",
-      "Weight": 4.567953999999999
+      "Weight": 4.628410000000001
+     },
+     {
+      "Company": "CVS GROUP PLC",
+      "Weight": 4.5539950000000005
      },
      {
       "Company": "NESTLE SA-REG",
-      "Weight": 4.55398
+      "Weight": 4.540277000000001
      }
     ]
    },
@@ -562,35 +561,35 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 65.325216
+      "Weight": 65.444511
      },
      {
       "Country": "United Kingdom",
-      "Weight": 9.344158
+      "Weight": 9.310813
      },
      {
       "Country": "France",
-      "Weight": 7.6076060000000005
+      "Weight": 7.567527
      },
      {
       "Country": "Canada",
-      "Weight": 4.598056
+      "Weight": 4.660807
      },
      {
       "Country": "Switzerland",
-      "Weight": 4.583989
+      "Weight": 4.572057
      },
      {
       "Country": "Sweden",
-      "Weight": 4.232966
+      "Weight": 4.17924
      },
      {
       "Country": "Japan",
-      "Weight": 2.370468
+      "Weight": 2.3401330000000002
      },
      {
       "Country": "Thailand",
-      "Weight": 1.93754
+      "Weight": 1.924911
      }
     ]
    },
@@ -599,35 +598,35 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 65.32521608790252
+      "Weight": 65.4445112414842
      },
      {
       "Currency": "GBP",
-      "Weight": 9.344157530723328
+      "Weight": 9.310813343875719
      },
      {
       "Currency": "EUR",
-      "Weight": 7.607606424889678
+      "Weight": 7.5675267277683975
      },
      {
       "Currency": "CAD",
-      "Weight": 4.598055746501981
+      "Weight": 4.660806875042275
      },
      {
       "Currency": "CHF",
-      "Weight": 4.583989391978858
+      "Weight": 4.572057304845332
      },
      {
       "Currency": "SEK",
-      "Weight": 4.23296647214664
+      "Weight": 4.179240178199276
      },
      {
       "Currency": "JPY",
-      "Weight": 2.370468476534051
+      "Weight": 2.340133269129906
      },
      {
       "Currency": "THB",
-      "Weight": 1.9375398693229444
+      "Weight": 1.9249110596549026
      }
     ]
    },
@@ -636,27 +635,27 @@
     "rows": [
      {
       "Sector": "Pharmaceuticals, Biotechnology",
-      "Weight": 22.307026388524754
+      "Weight": 22.014545978634096
      },
      {
       "Sector": "Health Care Equipment & Servic",
-      "Weight": 21.79894122259668
+      "Weight": 21.763364908152806
      },
      {
       "Sector": "Consumer Discretionary Distrib",
-      "Weight": 21.21794157038063
+      "Weight": 21.315095702189225
      },
      {
       "Sector": "Food, Beverage & Tobacco",
-      "Weight": 17.608047851699812
+      "Weight": 17.89504865752338
      },
      {
       "Sector": "Household & Personal Products",
-      "Weight": 9.270334237939476
+      "Weight": 9.233265752035905
      },
      {
       "Sector": "Insurance",
-      "Weight": 7.1430466717316605
+      "Weight": 7.083587315856063
      }
     ]
    }

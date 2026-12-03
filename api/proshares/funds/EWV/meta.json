@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=EWV&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/EWV-psdlyhld.csv, as of Dec 01 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/EWV-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EWV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-02T22:48:44Z",
+  "catalogReadAt": "2026-12-03T16:49:26Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -42,33 +42,33 @@
   "note": "ProShares publishes a gross and a net expense ratio for this fund; the feed headline is the net ratio"
  },
  "nav": {
-  "display": "$17.87",
-  "value": 17.87,
-  "asOfDate": "Dec 01 2026"
+  "display": "$17.75",
+  "value": 17.75,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$17.83",
-  "value": 17.83,
-  "asOfDate": "Dec 01 2026"
+  "display": "$17.71",
+  "value": 17.71,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "-0.22%",
-  "value": -0.2238,
+  "display": "-0.23%",
+  "value": -0.2254,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$3.39 M",
-  "value": 3394147.4316,
-  "asOfDate": "Dec 01 2026",
+  "display": "$3.37 M",
+  "value": 3370520.5128,
+  "asOfDate": "Dec 02 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
   "dividendYield": null,
   "dividendYieldText": "—",
   "dividendYieldKind": "official ProShares 12-Month Yield (sum of the last 12 months of dividends / the last month's NAV plus capital-gain distributions)",
-  "effectiveYield": 4.8395,
-  "effectiveYieldText": "4.84%",
+  "effectiveYield": 4.8722,
+  "effectiveYieldText": "4.87%",
   "effectiveYieldBasis": "indicated yield computed by the updater from the latest official distribution (ProShares publishes no 12-Month Yield for this fund)",
   "effectiveYieldBasisCode": "indicated",
   "effectiveYieldComputed": true,
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": null,
   "yield12MText": "—",
-  "indicatedYield": 4.8395,
-  "indicatedYieldText": "4.84%",
+  "indicatedYield": 4.8722,
+  "indicatedYieldText": "4.87%",
   "secYield": null,
   "secYieldText": "—",
   "secYieldKind": "not published on this fund page (data limitation)"
@@ -85,43 +85,43 @@
  "returns": {
   "derivedFrom": "official ProShares performance file (etf_performance.csv); cumulative tenors derived as (1 + annualized)^n − 1; market-price basis kept alongside",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "inceptionDate": "Nov 08 2007",
-   "mo1": 10.35,
-   "mo3": -1,
-   "mo6": -10.56,
-   "ytd": -28.76,
-   "yr1": -28.83,
-   "yr3": -31.09,
-   "yr5": -17.62,
-   "yr10": -18.78,
-   "sinceInception": -18.43,
-   "mo1Text": "10.35%",
-   "ytdText": "-28.76%",
-   "yr1Text": "-28.83%",
-   "yr3Text": "-31.09%",
-   "yr5Text": "-17.62%",
-   "yr10Text": "-18.78%",
-   "sinceInceptionText": "-18.43%",
+   "mo1": 4.26,
+   "mo3": 11.13,
+   "mo6": 1.37,
+   "ytd": -25.73,
+   "yr1": -26.63,
+   "yr3": -27.32,
+   "yr5": -17.82,
+   "yr10": -18.62,
+   "sinceInception": -18.18,
+   "mo1Text": "4.26%",
+   "ytdText": "-25.73%",
+   "yr1Text": "-26.63%",
+   "yr3Text": "-27.32%",
+   "yr5Text": "-17.82%",
+   "yr10Text": "-18.62%",
+   "sinceInceptionText": "-18.18%",
    "marketPrice": {
-    "asOfDate": "Oct 31 2026",
+    "asOfDate": "Nov 30 2026",
     "inceptionDate": "Nov 08 2007",
-    "mo1": 10.32,
-    "mo3": -0.24,
-    "mo6": -10.2,
-    "ytd": -28.67,
-    "yr1": -28.59,
-    "yr3": -31.06,
-    "yr5": -17.58,
-    "yr10": -18.77,
-    "sinceInception": -18.43,
-    "mo1Text": "10.32%",
-    "ytdText": "-28.67%",
-    "yr1Text": "-28.59%",
-    "yr3Text": "-31.06%",
-    "yr5Text": "-17.58%",
-    "yr10Text": "-18.77%",
-    "sinceInceptionText": "-18.43%"
+    "mo1": 3.88,
+    "mo3": 10.91,
+    "mo6": 1.13,
+    "ytd": -25.9,
+    "yr1": -26.85,
+    "yr3": -27.37,
+    "yr5": -17.87,
+    "yr10": -18.61,
+    "sinceInception": -18.2,
+    "mo1Text": "3.88%",
+    "ytdText": "-25.90%",
+    "yr1Text": "-26.85%",
+    "yr3Text": "-27.37%",
+    "yr5Text": "-17.87%",
+    "yr10Text": "-18.61%",
+    "sinceInceptionText": "-18.20%"
    }
   },
   "quarterEnd": {
@@ -330,8 +330,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 4,
-  "asOfDate": "Dec 01 2026",
-  "asOf": "2026-12-01",
+  "asOfDate": "Dec 02 2026",
+  "asOf": "2026-12-02",
   "headers": [
    "Name",
    "Ticker",
@@ -341,7 +341,7 @@
    "Shares Held",
    "Exposure Value"
   ],
-  "source": "official ProShares daily holdings download (ByFund/EWV-psdlyhld.csv, as of Dec 01 2026)",
+  "source": "official ProShares daily holdings download (ByFund/EWV-psdlyhld.csv, as of Dec 02 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -349,9 +349,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 4798,
-  "asOf": "Dec 01 2026",
-  "asOfDate": "Dec 01 2026",
+  "totalRows": 4799,
+  "asOf": "Dec 02 2026",
+  "asOfDate": "Dec 02 2026",
   "headers": [
    "Date",
    "NAV",

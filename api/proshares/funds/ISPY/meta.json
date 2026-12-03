@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=ISPY&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/ISPY-psdlyhld.csv, as of Dec 01 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/ISPY-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/ISPY-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-02T22:48:44Z",
+  "catalogReadAt": "2026-12-03T16:49:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,32 +42,32 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$45.63",
-  "value": 45.63,
-  "asOfDate": "Dec 01 2026"
+  "display": "$45.62",
+  "value": 45.62,
+  "asOfDate": "Dec 02 2026"
  },
  "marketPrice": {
-  "display": "$45.60",
-  "value": 45.6,
-  "asOfDate": "Dec 01 2026"
+  "display": "$45.68",
+  "value": 45.68,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
-  "display": "-0.07%",
-  "value": -0.0657,
+  "display": "0.13%",
+  "value": 0.1315,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
   "display": "$1.09 B",
-  "value": 1086859005.628,
-  "asOfDate": "Dec 01 2026",
+  "value": 1086613659.6177,
+  "asOfDate": "Dec 02 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
   "dividendYield": null,
   "dividendYieldText": "—",
   "dividendYieldKind": "official ProShares 12-Month Yield (sum of the last 12 months of dividends / the last month's NAV plus capital-gain distributions)",
-  "effectiveYield": 5.6718,
+  "effectiveYield": 5.6731,
   "effectiveYieldText": "5.67%",
   "effectiveYieldBasis": "indicated yield computed by the updater from the latest official distribution (ProShares publishes no 12-Month Yield for this fund)",
   "effectiveYieldBasisCode": "indicated",
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": null,
   "yield12MText": "—",
-  "indicatedYield": 5.6718,
+  "indicatedYield": 5.6731,
   "indicatedYieldText": "5.67%",
   "secYield": 0.8,
   "secYieldText": "0.80%",
@@ -85,43 +85,43 @@
  "returns": {
   "derivedFrom": "official ProShares performance file (etf_performance.csv); cumulative tenors derived as (1 + annualized)^n − 1; market-price basis kept alongside",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "inceptionDate": "Dec 20 2023",
-   "mo1": -0.62,
-   "mo3": 0.14,
-   "mo6": 4.16,
-   "ytd": 8.8,
-   "yr1": 8.52,
+   "mo1": -3.31,
+   "mo3": -4.83,
+   "mo6": -4.31,
+   "ytd": 5.2,
+   "yr1": 5.37,
    "yr3": null,
    "yr5": null,
    "yr10": null,
-   "sinceInception": 15.34,
-   "mo1Text": "-0.62%",
-   "ytdText": "8.80%",
-   "yr1Text": "8.52%",
+   "sinceInception": 13.58,
+   "mo1Text": "-3.31%",
+   "ytdText": "5.20%",
+   "yr1Text": "5.37%",
    "yr3Text": "—",
    "yr5Text": "—",
    "yr10Text": "—",
-   "sinceInceptionText": "15.34%",
+   "sinceInceptionText": "13.58%",
    "marketPrice": {
-    "asOfDate": "Oct 31 2026",
+    "asOfDate": "Nov 30 2026",
     "inceptionDate": "Dec 20 2023",
-    "mo1": -0.58,
-    "mo3": 0.06,
-    "mo6": 4.29,
-    "ytd": 8.7,
-    "yr1": 8.39,
+    "mo1": -3.19,
+    "mo3": -4.85,
+    "mo6": -4.25,
+    "ytd": 5.23,
+    "yr1": 5.42,
     "yr3": null,
     "yr5": null,
     "yr10": null,
-    "sinceInception": 15.35,
-    "mo1Text": "-0.58%",
-    "ytdText": "8.70%",
-    "yr1Text": "8.39%",
+    "sinceInception": 13.64,
+    "mo1Text": "-3.19%",
+    "ytdText": "5.23%",
+    "yr1Text": "5.42%",
     "yr3Text": "—",
     "yr5Text": "—",
     "yr10Text": "—",
-    "sinceInceptionText": "15.35%"
+    "sinceInceptionText": "13.64%"
    }
   },
   "quarterEnd": {
@@ -501,8 +501,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 512,
-  "asOfDate": "Dec 01 2026",
-  "asOf": "2026-12-01",
+  "asOfDate": "Dec 02 2026",
+  "asOf": "2026-12-02",
   "headers": [
    "Name",
    "Ticker",
@@ -512,7 +512,7 @@
    "Shares Held",
    "Exposure Value"
   ],
-  "source": "official ProShares daily holdings download (ByFund/ISPY-psdlyhld.csv, as of Dec 01 2026)",
+  "source": "official ProShares daily holdings download (ByFund/ISPY-psdlyhld.csv, as of Dec 02 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json",
@@ -522,9 +522,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 742,
-  "asOf": "Dec 01 2026",
-  "asOfDate": "Dec 01 2026",
+  "totalRows": 743,
+  "asOf": "Dec 02 2026",
+  "asOfDate": "Dec 02 2026",
   "headers": [
    "Date",
    "NAV",
@@ -544,10 +544,10 @@
   },
   "characteristicsAsOf": "Oct 30 2026",
   "index": {
-   "Expiration Date 12/02/": "2026",
-   "Strike Price": "7,515",
-   "Moneyness": "101.5%",
-   "FIGI BBG026NRG0H": "3",
+   "Expiration Date 12/03/": "2026",
+   "Strike Price": "7,510",
+   "Moneyness": "101.47%",
+   "FIGI BBG026F3K": "311",
    "Total Number of Holdings": "503",
    "Price/Earnings Ratio": "24.77",
    "Price/Book Ratio": "5.59",
