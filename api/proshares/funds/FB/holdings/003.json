@@ -2,7 +2,7 @@
  "ticker": "FB",
  "page": 3,
  "pageSize": 250,
- "totalRows": 504,
+ "totalRows": 505,
  "headers": [
   "Name",
   "Ticker",
@@ -14,11 +14,20 @@
  ],
  "rows": [
   {
+   "Name": "MGM RESORTS INTERNATIONAL",
+   "Ticker": "MGM",
+   "Identifier": "2547419",
+   "Weight": "0.0059071021",
+   "Market Value": "234.22",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
    "Name": "BROWN-FORMAN CORP-CLASS B",
    "Ticker": "BF/B",
    "Identifier": "2146838",
-   "Weight": "0.0051391312",
-   "Market Value": "203.77",
+   "Weight": "0.0052274146",
+   "Market Value": "207.27",
    "Shares Held": "7",
    "Exposure Value": "—"
   },
@@ -26,8 +35,8 @@
    "Name": "NEWS CORP - CLASS B",
    "Ticker": "NWS",
    "Identifier": "BBGVT51",
-   "Weight": "0.0043565467",
-   "Market Value": "172.74",
+   "Weight": "0.0043747158",
+   "Market Value": "173.46",
    "Shares Held": "6",
    "Exposure Value": "—"
   },
@@ -35,8 +44,8 @@
    "Name": "SKYDANCE CORP",
    "Ticker": "SKYD",
    "Identifier": "BSNMNQ5",
-   "Weight": "0.0040541559",
-   "Market Value": "160.75",
+   "Weight": "0.0040226402",
+   "Market Value": "159.5",
    "Shares Held": "25",
    "Exposure Value": "—"
   },
@@ -45,8 +54,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "739132.02",
-   "Shares Held": "739132.02",
+   "Market Value": "736265.27",
+   "Shares Held": "736265.27",
    "Exposure Value": "—"
   }
  ]

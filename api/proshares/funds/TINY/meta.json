@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/TINY-psdlyhld.csv, as of Dec 03 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TINY-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-04T02:02:47Z",
+  "catalogReadAt": "2026-12-04T22:09:10Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -355,43 +355,43 @@
     "rows": [
      {
       "Company": "NLIGHT INC",
-      "Weight": 5.200816
-     },
-     {
-      "Company": "BRUKER CORP",
-      "Weight": 5.146684
+      "Weight": 5.314392
      },
      {
       "Company": "AXCELIS TECHNOLOGIES INC",
-      "Weight": 5.0104049999999996
-     },
-     {
-      "Company": "JEOL LTD",
-      "Weight": 4.898374
-     },
-     {
-      "Company": "VEECO INSTRUMENTS INC",
-      "Weight": 4.836534
-     },
-     {
-      "Company": "QNITY ELECTRONICS INC",
-      "Weight": 4.789053
+      "Weight": 5.086965999999999
      },
      {
       "Company": "ENTEGRIS INC",
-      "Weight": 4.746347
+      "Weight": 5.083659
      },
      {
-      "Company": "CABOT CORP",
-      "Weight": 4.675228
+      "Company": "BRUKER CORP",
+      "Weight": 4.949699
      },
      {
-      "Company": "JGC HOLDINGS CORP",
-      "Weight": 4.639896
+      "Company": "VEECO INSTRUMENTS INC",
+      "Weight": 4.891838
+     },
+     {
+      "Company": "JEOL LTD",
+      "Weight": 4.880222
+     },
+     {
+      "Company": "QNITY ELECTRONICS INC",
+      "Weight": 4.794366
      },
      {
       "Company": "ONTO INNOVATION INC",
-      "Weight": 4.606594
+      "Weight": 4.63164
+     },
+     {
+      "Company": "CABOT CORP",
+      "Weight": 4.607698
+     },
+     {
+      "Company": "JGC HOLDINGS CORP",
+      "Weight": 4.602594
      }
     ]
    },
@@ -400,31 +400,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 56.839037999999995
+      "Weight": 57.237565999999994
      },
      {
       "Country": "Japan",
-      "Weight": 19.19197
+      "Weight": 19.2156
      },
      {
       "Country": "South Korea",
-      "Weight": 8.729125
+      "Weight": 8.795577
      },
      {
       "Country": "United Kingdom",
-      "Weight": 4.257578
+      "Weight": 4.158442
      },
      {
       "Country": "Netherlands",
-      "Weight": 3.970184
+      "Weight": 3.994353
      },
      {
       "Country": "France",
-      "Weight": 3.6971030000000003
+      "Weight": 3.5324269999999998
      },
      {
       "Country": "Hong Kong",
-      "Weight": 3.315003
+      "Weight": 3.066035
      }
     ]
    },
@@ -433,27 +433,27 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 56.83903774915387
+      "Weight": 57.23756559474826
      },
      {
       "Currency": "JPY",
-      "Weight": 19.19196960435694
+      "Weight": 19.21560016554453
      },
      {
       "Currency": "KRW",
-      "Weight": 8.729125106752134
+      "Weight": 8.79557708557138
      },
      {
       "Currency": "EUR",
-      "Weight": 7.6672872873637
+      "Weight": 7.526780504869507
      },
      {
       "Currency": "GBP",
-      "Weight": 4.257577749599476
+      "Weight": 4.158441547174149
      },
      {
       "Currency": "HKD",
-      "Weight": 3.3150025027738836
+      "Weight": 3.0660351020921635
      }
     ]
    },
@@ -462,31 +462,31 @@
     "rows": [
      {
       "Sector": "Semiconductors & Semiconductor",
-      "Weight": 51.275262258856756
+      "Weight": 51.83858896345876
      },
      {
       "Sector": "Technology Hardware & Equipment",
-      "Weight": 16.628571352067905
+      "Weight": 16.61496565295572
      },
      {
       "Sector": "Pharmaceuticals, Biotechnology",
-      "Weight": 11.907893353555043
+      "Weight": 11.376004149484782
      },
      {
       "Sector": "Materials",
-      "Weight": 10.051672324562587
+      "Weight": 10.050694824948662
      },
      {
       "Sector": "Capital Goods",
-      "Weight": 4.639896191741942
+      "Weight": 4.602593945341249
      },
      {
       "Sector": "Consumer Durables & Apparel",
-      "Weight": 4.511000331570496
+      "Weight": 4.522722932041475
      },
      {
       "Sector": "Software & Services",
-      "Weight": 0.5927431959020609
+      "Weight": 0.6164700815503086
      }
     ]
    }

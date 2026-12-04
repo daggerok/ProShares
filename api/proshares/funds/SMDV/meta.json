@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/SMDV-psdlyhld.csv, as of Dec 03 2026)",
   "historySource": "official ProShares NAV history file (ByFund/SMDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-04T02:02:47Z",
+  "catalogReadAt": "2026-12-04T22:09:10Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -630,15 +630,15 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 97.060753
+      "Weight": 97.088526
      },
      {
       "Country": "Bermuda",
-      "Weight": 1.49347
+      "Weight": 1.464695
      },
      {
       "Country": "Ireland",
-      "Weight": 1.445777
+      "Weight": 1.446778
      }
     ]
    },
@@ -656,39 +656,39 @@
     "rows": [
      {
       "Sector": "Financials",
-      "Weight": 28.026164326192248
+      "Weight": 27.520351830297745
      },
      {
       "Sector": "Industrials",
-      "Weight": 26.047894982226094
+      "Weight": 26.180933237665155
      },
      {
       "Sector": "Utilities",
-      "Weight": 14.967635339789986
+      "Weight": 15.033113552148231
      },
      {
       "Sector": "Materials",
-      "Weight": 11.123295545258257
+      "Weight": 11.259732221341688
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 6.9926427887679985
+      "Weight": 7.078953590683581
      },
      {
       "Sector": "Real Estate",
-      "Weight": 4.42875620235953
+      "Weight": 4.447447629257228
      },
      {
       "Sector": "Health Care",
-      "Weight": 3.816001607807342
+      "Weight": 3.835519527210856
      },
      {
       "Sector": "Information Technology",
-      "Weight": 3.0427394981801883
+      "Weight": 3.0977177168265357
      },
      {
       "Sector": "Communication Services",
-      "Weight": 1.2962576682826747
+      "Weight": 1.28097071876322
      }
     ]
    }

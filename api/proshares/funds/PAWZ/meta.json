@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=PAWZ&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 02 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 03 2026)",
   "historySource": "official ProShares NAV history file (ByFund/PAWZ-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-04T02:02:47Z",
+  "catalogReadAt": "2026-12-04T22:09:10Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -456,8 +456,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 28,
-  "asOfDate": "Dec 02 2026",
-  "asOf": "2026-12-02",
+  "asOfDate": "Dec 03 2026",
+  "asOf": "2026-12-03",
   "headers": [
    "Name",
    "Ticker",
@@ -466,7 +466,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 02 2026)",
+  "source": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 03 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -516,43 +516,43 @@
     "rows": [
      {
       "Company": "IDEXX LABORATORIES INC",
-      "Weight": 10.485035
+      "Weight": 10.291714
      },
      {
       "Company": "FRESHPET INC",
-      "Weight": 10.091369
+      "Weight": 10.260977
      },
      {
       "Company": "ZOETIS INC",
-      "Weight": 9.531826
+      "Weight": 9.544348
      },
      {
       "Company": "CHEWY INC - CLASS A",
-      "Weight": 9.005936
+      "Weight": 9.234842
      },
      {
       "Company": "VIRBAC SA",
-      "Weight": 7.514925
+      "Weight": 7.523885
      },
      {
       "Company": "TRUPANION INC",
-      "Weight": 5.047916
-     },
-     {
-      "Company": "PETS AT HOME GROUP PLC",
-      "Weight": 4.6921
+      "Weight": 5.008629
      },
      {
       "Company": "PET VALU HOLDINGS LTD",
-      "Weight": 4.628410000000001
+      "Weight": 4.625838
+     },
+     {
+      "Company": "PETS AT HOME GROUP PLC",
+      "Weight": 4.625172
      },
      {
       "Company": "CVS GROUP PLC",
-      "Weight": 4.5539950000000005
+      "Weight": 4.514721
      },
      {
       "Company": "NESTLE SA-REG",
-      "Weight": 4.540277000000001
+      "Weight": 4.480025
      }
     ]
    },
@@ -561,35 +561,35 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 65.444511
+      "Weight": 65.65888
      },
      {
       "Country": "United Kingdom",
-      "Weight": 9.310813
+      "Weight": 9.203184
      },
      {
       "Country": "France",
-      "Weight": 7.567527
+      "Weight": 7.575985999999999
      },
      {
       "Country": "Canada",
-      "Weight": 4.660807
+      "Weight": 4.657871
      },
      {
       "Country": "Switzerland",
-      "Weight": 4.572057
+      "Weight": 4.511048
      },
      {
       "Country": "Sweden",
-      "Weight": 4.17924
+      "Weight": 4.108136
      },
      {
       "Country": "Japan",
-      "Weight": 2.3401330000000002
+      "Weight": 2.332983
      },
      {
       "Country": "Thailand",
-      "Weight": 1.924911
+      "Weight": 1.951912
      }
     ]
    },
@@ -598,35 +598,35 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 65.4445112414842
+      "Weight": 65.65887964970719
      },
      {
       "Currency": "GBP",
-      "Weight": 9.310813343875719
+      "Weight": 9.203184408106265
      },
      {
       "Currency": "EUR",
-      "Weight": 7.5675267277683975
+      "Weight": 7.575985564024576
      },
      {
       "Currency": "CAD",
-      "Weight": 4.660806875042275
+      "Weight": 4.657870583542183
      },
      {
       "Currency": "CHF",
-      "Weight": 4.572057304845332
+      "Weight": 4.511047875448459
      },
      {
       "Currency": "SEK",
-      "Weight": 4.179240178199276
+      "Weight": 4.108136240196047
      },
      {
       "Currency": "JPY",
-      "Weight": 2.340133269129906
+      "Weight": 2.332983359368144
      },
      {
       "Currency": "THB",
-      "Weight": 1.9249110596549026
+      "Weight": 1.951912319607137
      }
     ]
    },
@@ -635,27 +635,27 @@
     "rows": [
      {
       "Sector": "Pharmaceuticals, Biotechnology",
-      "Weight": 22.014545978634096
-     },
-     {
-      "Sector": "Health Care Equipment & Servic",
-      "Weight": 21.763364908152806
+      "Weight": 22.01454143715662
      },
      {
       "Sector": "Consumer Discretionary Distrib",
-      "Weight": 21.315095702189225
+      "Weight": 21.540262071336354
+     },
+     {
+      "Sector": "Health Care Equipment & Servic",
+      "Weight": 21.46876494836319
      },
      {
       "Sector": "Food, Beverage & Tobacco",
-      "Weight": 17.89504865752338
+      "Weight": 18.015630590649256
      },
      {
       "Sector": "Household & Personal Products",
-      "Weight": 9.233265752035905
+      "Weight": 9.230008949422682
      },
      {
       "Sector": "Insurance",
-      "Weight": 7.083587315856063
+      "Weight": 7.043078816937398
      }
     ]
    }

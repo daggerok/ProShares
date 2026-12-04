@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=EMDV&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 02 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 03 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EMDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-04T02:02:47Z",
+  "catalogReadAt": "2026-12-04T22:09:10Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -555,8 +555,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 44,
-  "asOfDate": "Dec 02 2026",
-  "asOf": "2026-12-02",
+  "asOfDate": "Dec 03 2026",
+  "asOf": "2026-12-03",
   "headers": [
    "Name",
    "Ticker",
@@ -565,7 +565,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 02 2026)",
+  "source": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 03 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -748,35 +748,35 @@
     "rows": [
      {
       "Country": "China",
-      "Weight": 43.543717
+      "Weight": 43.365755
      },
      {
       "Country": "India",
-      "Weight": 26.946101
+      "Weight": 26.810274
      },
      {
       "Country": "South Korea",
-      "Weight": 7.773828000000001
+      "Weight": 7.957332
      },
      {
       "Country": "Taiwan",
-      "Weight": 7.438414
+      "Weight": 7.685435999999999
      },
      {
       "Country": "South Africa",
-      "Weight": 4.8925
+      "Weight": 4.81621
      },
      {
       "Country": "Brazil",
-      "Weight": 4.819911
+      "Weight": 4.768232
      },
      {
       "Country": "Thailand",
-      "Weight": 2.29825
+      "Weight": 2.3232220000000003
      },
      {
       "Country": "Mexico",
-      "Weight": 2.287279
+      "Weight": 2.273538
      },
      {
       "Country": "Russian Federation",
@@ -789,43 +789,43 @@
     "rows": [
      {
       "Currency": "CNY",
-      "Weight": 27.3288792115774
+      "Weight": 27.301739511678637
      },
      {
       "Currency": "INR",
-      "Weight": 24.509967778551403
+      "Weight": 24.37440486378759
      },
      {
       "Currency": "HKD",
-      "Weight": 16.214838173781747
+      "Weight": 16.064015059123516
      },
      {
       "Currency": "KRW",
-      "Weight": 7.773828368686436
+      "Weight": 7.957332445266019
      },
      {
       "Currency": "TWD",
-      "Weight": 7.438413843658768
+      "Weight": 7.685435868480986
      },
      {
       "Currency": "ZAR",
-      "Weight": 4.892500158024949
+      "Weight": 4.8162096967945836
      },
      {
       "Currency": "BRL",
-      "Weight": 4.819910755941373
+      "Weight": 4.768232487277704
      },
      {
       "Currency": "USD",
-      "Weight": 2.436133014062299
+      "Weight": 2.435869541203179
      },
      {
       "Currency": "THB",
-      "Weight": 2.298249981222318
+      "Weight": 2.3232220773943766
      },
      {
       "Currency": "MXN",
-      "Weight": 2.287278714493307
+      "Weight": 2.2735384489934134
      }
     ]
    },
@@ -834,39 +834,39 @@
     "rows": [
      {
       "Sector": "Information Technology",
-      "Weight": 23.495098474928355
+      "Weight": 23.665914780948448
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 19.083567501928528
+      "Weight": 18.92077204386347
      },
      {
       "Sector": "Financials",
-      "Weight": 18.884512387830227
+      "Weight": 18.814399166363486
      },
      {
       "Sector": "Industrials",
-      "Weight": 17.363991252817364
+      "Weight": 17.455442601812717
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 7.060181345041529
+      "Weight": 7.029750358793291
      },
      {
       "Sector": "Utilities",
-      "Weight": 4.609121012069917
+      "Weight": 4.608663167077931
      },
      {
       "Sector": "Communication Services",
-      "Weight": 4.5209574322912465
+      "Weight": 4.467117452131104
      },
      {
       "Sector": "Materials",
-      "Weight": 2.488904074128297
+      "Weight": 2.48553803229534
      },
      {
       "Sector": "Health Care",
-      "Weight": 2.3817625830211786
+      "Weight": 2.3694113450134715
      }
     ]
    }

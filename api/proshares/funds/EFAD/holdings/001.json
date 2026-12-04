@@ -2,615 +2,709 @@
  "ticker": "EFAD",
  "page": 1,
  "pageSize": 250,
- "totalRows": 75,
+ "totalRows": 77,
  "headers": [
   "Name",
   "Ticker",
   "Identifier",
   "Weight",
   "Market Value",
-  "Shares Held"
+  "Shares Held",
+  "Exposure Value"
  ],
  "rows": [
+  {
+   "Name": "JAPAN YEN CURRENCY CONTRACT - USD",
+   "Ticker": "-",
+   "Identifier": "JPY/USD",
+   "Weight": "-0.0903610851",
+   "Market Value": "—",
+   "Shares Held": "-9625900",
+   "Exposure Value": "-59897.95"
+  },
+  {
+   "Name": "UNITED KINGDOM POUND CURRENCY CONTRACT - USD",
+   "Ticker": "-",
+   "Identifier": "GBP/USD",
+   "Weight": "-0.0086141651",
+   "Market Value": "—",
+   "Shares Held": "-4400",
+   "Exposure Value": "-5710.1"
+  },
   {
    "Name": "SANOFI",
    "Ticker": "-",
    "Identifier": "5671735",
-   "Weight": "1.5600447337",
-   "Market Value": "1031753.62",
-   "Shares Held": "9429"
-  },
-  {
-   "Name": "LONDON STOCK EXCHANGE GROUP",
-   "Ticker": "-",
-   "Identifier": "B0SWJX3",
-   "Weight": "1.4509536944",
-   "Market Value": "959605",
-   "Shares Held": "6911"
+   "Weight": "1.5465705006",
+   "Market Value": "1025180.28",
+   "Shares Held": "9429",
+   "Exposure Value": "—"
   },
   {
    "Name": "HITACHI LTD",
    "Ticker": "-",
    "Identifier": "6429104",
-   "Weight": "1.4462614502",
-   "Market Value": "956501.73",
-   "Shares Held": "27742"
-  },
-  {
-   "Name": "COMPUTERSHARE LTD",
-   "Ticker": "-",
-   "Identifier": "6180412",
-   "Weight": "1.4324908736",
-   "Market Value": "947394.4",
-   "Shares Held": "28435"
+   "Weight": "1.5021147497",
+   "Market Value": "995711.75",
+   "Shares Held": "27742",
+   "Exposure Value": "—"
   },
   {
    "Name": "MURATA MANUFACTURING CO LTD",
    "Ticker": "-",
    "Identifier": "6610403",
-   "Weight": "1.4308504698",
-   "Market Value": "946309.5",
-   "Shares Held": "26865"
+   "Weight": "1.4909440930",
+   "Market Value": "988307.02",
+   "Shares Held": "26865",
+   "Exposure Value": "—"
   },
   {
    "Name": "PRO MEDICUS LTD",
    "Ticker": "-",
    "Identifier": "6292782",
-   "Weight": "1.4262515028",
-   "Market Value": "943267.92",
-   "Shares Held": "6746"
-  },
-  {
-   "Name": "NIPPON SANSO HOLDINGS CORP",
-   "Ticker": "-",
-   "Identifier": "6640541",
-   "Weight": "1.4202957742",
-   "Market Value": "939329.03",
-   "Shares Held": "23608"
+   "Weight": "1.4514354866",
+   "Market Value": "962117.82",
+   "Shares Held": "6746",
+   "Exposure Value": "—"
   },
   {
    "Name": "BAE SYSTEMS PLC",
    "Ticker": "-",
    "Identifier": "0263494",
-   "Weight": "1.3991874564",
-   "Market Value": "925368.8",
-   "Shares Held": "35682"
+   "Weight": "1.4397520169",
+   "Market Value": "954373.16",
+   "Shares Held": "35682",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "COMPUTERSHARE LTD",
+   "Ticker": "-",
+   "Identifier": "6180412",
+   "Weight": "1.4267315799",
+   "Market Value": "945742.26",
+   "Shares Held": "28435",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NIPPON SANSO HOLDINGS CORP",
+   "Ticker": "-",
+   "Identifier": "6640541",
+   "Weight": "1.4256497291",
+   "Market Value": "945025.13",
+   "Shares Held": "23608",
+   "Exposure Value": "—"
   },
   {
    "Name": "FUJITSU LIMITED",
    "Ticker": "-",
    "Identifier": "6356945",
-   "Weight": "1.3918367570",
-   "Market Value": "920507.33",
-   "Shares Held": "40637"
-  },
-  {
-   "Name": "LOTUS BAKERIES",
-   "Ticker": "-",
-   "Identifier": "4224992",
-   "Weight": "1.3880221567",
-   "Market Value": "917984.5",
-   "Shares Held": "58"
-  },
-  {
-   "Name": "FINANCIERE DE TUBIZE",
-   "Ticker": "-",
-   "Identifier": "B0BN7W8",
-   "Weight": "1.3878527638",
-   "Market Value": "917872.47",
-   "Shares Held": "3426"
-  },
-  {
-   "Name": "NOVO NORDISK A/S-B",
-   "Ticker": "-",
-   "Identifier": "BP6KMJ1",
-   "Weight": "1.3864803375",
-   "Market Value": "916964.8",
-   "Shares Held": "22270"
-  },
-  {
-   "Name": "UNITED UTILITIES GROUP PLC",
-   "Ticker": "-",
-   "Identifier": "B39J2M4",
-   "Weight": "1.3845590132",
-   "Market Value": "915694.11",
-   "Shares Held": "43828"
-  },
-  {
-   "Name": "RELX PLC",
-   "Ticker": "-",
-   "Identifier": "B2B0DG9",
-   "Weight": "1.3790614606",
-   "Market Value": "912058.24",
-   "Shares Held": "22321"
+   "Weight": "1.4232689573",
+   "Market Value": "943446.98",
+   "Shares Held": "40637",
+   "Exposure Value": "—"
   },
   {
    "Name": "ASTELLAS PHARMA INC",
    "Ticker": "-",
    "Identifier": "6985383",
-   "Weight": "1.3784095176",
-   "Market Value": "911627.07",
-   "Shares Held": "50064"
+   "Weight": "1.4051957296",
+   "Market Value": "931466.72",
+   "Shares Held": "50064",
+   "Exposure Value": "—"
   },
   {
-   "Name": "KERRY GROUP PLC-A",
+   "Name": "NOVO NORDISK A/S-B",
    "Ticker": "-",
-   "Identifier": "4519579",
-   "Weight": "1.3776167591",
-   "Market Value": "911102.77",
-   "Shares Held": "7822"
+   "Identifier": "BP6KMJ1",
+   "Weight": "1.4020808658",
+   "Market Value": "929401.96",
+   "Shares Held": "22270",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LONDON STOCK EXCHANGE GROUP",
+   "Ticker": "-",
+   "Identifier": "B0SWJX3",
+   "Weight": "1.3976606243",
+   "Market Value": "926471.9",
+   "Shares Held": "6911",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FINANCIERE DE TUBIZE",
+   "Ticker": "-",
+   "Identifier": "B0BN7W8",
+   "Weight": "1.3964626428",
+   "Market Value": "925677.79",
+   "Shares Held": "3426",
+   "Exposure Value": "—"
   },
   {
    "Name": "TOKIO MARINE HOLDINGS INC",
    "Ticker": "-",
    "Identifier": "6513126",
-   "Weight": "1.3768116473",
-   "Market Value": "910570.3",
-   "Shares Held": "244969"
-  },
-  {
-   "Name": "SOMPO HOLDINGS INC",
-   "Ticker": "-",
-   "Identifier": "B62G7K6",
-   "Weight": "1.3766169581",
-   "Market Value": "910441.54",
-   "Shares Held": "20224"
-  },
-  {
-   "Name": "UCB SA",
-   "Ticker": "-",
-   "Identifier": "5596991",
-   "Weight": "1.3761303105",
-   "Market Value": "910119.69",
-   "Shares Held": "2790"
-  },
-  {
-   "Name": "OBIC CO LTD",
-   "Ticker": "-",
-   "Identifier": "6136749",
-   "Weight": "1.3692837529",
-   "Market Value": "905591.64",
-   "Shares Held": "22324"
+   "Weight": "1.3910245748",
+   "Market Value": "922073.04",
+   "Shares Held": "244969",
+   "Exposure Value": "—"
   },
   {
    "Name": "SHIONOGI & CO LTD",
    "Ticker": "-",
    "Identifier": "6804682",
-   "Weight": "1.3692333569",
-   "Market Value": "905558.31",
-   "Shares Held": "43656"
+   "Weight": "1.3876213905",
+   "Market Value": "919817.16",
+   "Shares Held": "43656",
+   "Exposure Value": "—"
   },
   {
-   "Name": "KAO CORP",
+   "Name": "LOTUS BAKERIES",
    "Ticker": "-",
-   "Identifier": "6483809",
-   "Weight": "1.3615765768",
-   "Market Value": "900494.41",
-   "Shares Held": "34663"
+   "Identifier": "4224992",
+   "Weight": "1.3866487159",
+   "Market Value": "919172.4",
+   "Shares Held": "58",
+   "Exposure Value": "—"
   },
   {
-   "Name": "SEVERN TRENT PLC",
+   "Name": "UCB SA",
    "Ticker": "-",
-   "Identifier": "B1FH8J7",
-   "Weight": "1.3607447172",
-   "Market Value": "899944.25",
-   "Shares Held": "20798"
-  },
-  {
-   "Name": "KUBOTA CORP",
-   "Ticker": "-",
-   "Identifier": "6497509",
-   "Weight": "1.3576089286",
-   "Market Value": "897870.36",
-   "Shares Held": "57760"
-  },
-  {
-   "Name": "ENEL SPA",
-   "Ticker": "-",
-   "Identifier": "7144569",
-   "Weight": "1.3568201014",
-   "Market Value": "897348.66",
-   "Shares Held": "83574"
-  },
-  {
-   "Name": "IBERDROLA SA",
-   "Ticker": "-",
-   "Identifier": "B288C92",
-   "Weight": "1.3547007010",
-   "Market Value": "895946.97",
-   "Shares Held": "34972"
-  },
-  {
-   "Name": "SWISS LIFE HOLDING AG-REG",
-   "Ticker": "-",
-   "Identifier": "7437805",
-   "Weight": "1.3509337902",
-   "Market Value": "893455.68",
-   "Shares Held": "764"
-  },
-  {
-   "Name": "NESTLE SA-REG",
-   "Ticker": "-",
-   "Identifier": "7123870",
-   "Weight": "1.3505248610",
-   "Market Value": "893185.23",
-   "Shares Held": "8660"
-  },
-  {
-   "Name": "SOFINA",
-   "Ticker": "-",
-   "Identifier": "4820301",
-   "Weight": "1.3490595808",
-   "Market Value": "892216.15",
-   "Shares Held": "2948"
-  },
-  {
-   "Name": "SIKA AG-REG",
-   "Ticker": "-",
-   "Identifier": "BF2DSG3",
-   "Weight": "1.3481033263",
-   "Market Value": "891583.72",
-   "Shares Held": "3932"
-  },
-  {
-   "Name": "SEGRO PLC",
-   "Ticker": "-",
-   "Identifier": "B5ZN1N8",
-   "Weight": "1.3474264802",
-   "Market Value": "891136.08",
-   "Shares Held": "73501"
-  },
-  {
-   "Name": "OTSUKA CORP",
-   "Ticker": "-",
-   "Identifier": "6267058",
-   "Weight": "1.3470444501",
-   "Market Value": "890883.42",
-   "Shares Held": "35837"
-  },
-  {
-   "Name": "SNAM SPA",
-   "Ticker": "-",
-   "Identifier": "7251470",
-   "Weight": "1.3462280132",
-   "Market Value": "890343.46",
-   "Shares Held": "132244"
-  },
-  {
-   "Name": "WOLTERS KLUWER",
-   "Ticker": "-",
-   "Identifier": "5671519",
-   "Weight": "1.3453676366",
-   "Market Value": "889774.44",
-   "Shares Held": "9152"
-  },
-  {
-   "Name": "FUJIFILM HOLDINGS CORP",
-   "Ticker": "-",
-   "Identifier": "6356525",
-   "Weight": "1.3449843062",
-   "Market Value": "889520.92",
-   "Shares Held": "37342"
-  },
-  {
-   "Name": "ROCHE HOLDING AG",
-   "Ticker": "-",
-   "Identifier": "BTMJD19",
-   "Weight": "1.3413801808",
-   "Market Value": "887137.29",
-   "Shares Held": "1832"
-  },
-  {
-   "Name": "WASHINGTON H SOUL PATTINSON",
-   "Ticker": "-",
-   "Identifier": "6821807",
-   "Weight": "1.3410723310",
-   "Market Value": "886933.69",
-   "Shares Held": "27554"
-  },
-  {
-   "Name": "NOVARTIS AG-REG",
-   "Ticker": "-",
-   "Identifier": "7103065",
-   "Weight": "1.3388657468",
-   "Market Value": "885474.34",
-   "Shares Held": "5748"
-  },
-  {
-   "Name": "BUNZL PLC",
-   "Ticker": "-",
-   "Identifier": "B0744B3",
-   "Weight": "1.3378833341",
-   "Market Value": "884824.61",
-   "Shares Held": "22996"
-  },
-  {
-   "Name": "LEGAL & GENERAL GROUP PLC",
-   "Ticker": "-",
-   "Identifier": "0560399",
-   "Weight": "1.3365289010",
-   "Market Value": "883928.84",
-   "Shares Held": "224039"
+   "Identifier": "5596991",
+   "Weight": "1.3805248005",
+   "Market Value": "915113.02",
+   "Shares Held": "2790",
+   "Exposure Value": "—"
   },
   {
    "Name": "HALMA PLC",
    "Ticker": "-",
    "Identifier": "0405207",
-   "Weight": "1.3361374207",
-   "Market Value": "883669.93",
-   "Shares Held": "18929"
+   "Weight": "1.3800596588",
+   "Market Value": "914804.69",
+   "Shares Held": "18929",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "OBIC CO LTD",
+   "Ticker": "-",
+   "Identifier": "6136749",
+   "Weight": "1.3755635959",
+   "Market Value": "911824.37",
+   "Shares Held": "22324",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "KAO CORP",
+   "Ticker": "-",
+   "Identifier": "6483809",
+   "Weight": "1.3754299806",
+   "Market Value": "911735.8",
+   "Shares Held": "34663",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SOMPO HOLDINGS INC",
+   "Ticker": "-",
+   "Identifier": "B62G7K6",
+   "Weight": "1.3741233659",
+   "Market Value": "910869.68",
+   "Shares Held": "20224",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "UNITED UTILITIES GROUP PLC",
+   "Ticker": "-",
+   "Identifier": "B39J2M4",
+   "Weight": "1.3737367008",
+   "Market Value": "910613.37",
+   "Shares Held": "43828",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FUJIFILM HOLDINGS CORP",
+   "Ticker": "-",
+   "Identifier": "6356525",
+   "Weight": "1.3671062632",
+   "Market Value": "906218.23",
+   "Shares Held": "37342",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SIKA AG-REG",
+   "Ticker": "-",
+   "Identifier": "BF2DSG3",
+   "Weight": "1.3646551160",
+   "Market Value": "904593.43",
+   "Shares Held": "3932",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "KUBOTA CORP",
+   "Ticker": "-",
+   "Identifier": "6497509",
+   "Weight": "1.3595907997",
+   "Market Value": "901236.43",
+   "Shares Held": "57760",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "KERRY GROUP PLC-A",
+   "Ticker": "-",
+   "Identifier": "4519579",
+   "Weight": "1.3591169384",
+   "Market Value": "900922.32",
+   "Shares Held": "7822",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SEVERN TRENT PLC",
+   "Ticker": "-",
+   "Identifier": "B1FH8J7",
+   "Weight": "1.3567101738",
+   "Market Value": "899326.94",
+   "Shares Held": "20798",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RELX PLC",
+   "Ticker": "-",
+   "Identifier": "B2B0DG9",
+   "Weight": "1.3542403202",
+   "Market Value": "897689.74",
+   "Shares Held": "22321",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "IBERDROLA SA",
+   "Ticker": "-",
+   "Identifier": "B288C92",
+   "Weight": "1.3540958431",
+   "Market Value": "897593.97",
+   "Shares Held": "34972",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ENEL SPA",
+   "Ticker": "-",
+   "Identifier": "7144569",
+   "Weight": "1.3485574996",
+   "Market Value": "893922.75",
+   "Shares Held": "83574",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SNAM SPA",
+   "Ticker": "-",
+   "Identifier": "7251470",
+   "Weight": "1.3424074856",
+   "Market Value": "889846.07",
+   "Shares Held": "132244",
+   "Exposure Value": "—"
   },
   {
    "Name": "SPIRAX GROUP PLC",
    "Ticker": "-",
    "Identifier": "BWFGQN1",
-   "Weight": "1.3356029778",
-   "Market Value": "883316.47",
-   "Shares Held": "8830"
+   "Weight": "1.3423404592",
+   "Market Value": "889801.64",
+   "Shares Held": "8830",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NESTLE SA-REG",
+   "Ticker": "-",
+   "Identifier": "7123870",
+   "Weight": "1.3402982137",
+   "Market Value": "888447.89",
+   "Shares Held": "8660",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SEGRO PLC",
+   "Ticker": "-",
+   "Identifier": "B5ZN1N8",
+   "Weight": "1.3379605422",
+   "Market Value": "886898.31",
+   "Shares Held": "73501",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "WASHINGTON H SOUL PATTINSON",
+   "Ticker": "-",
+   "Identifier": "6821807",
+   "Weight": "1.3379384566",
+   "Market Value": "886883.67",
+   "Shares Held": "27554",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "OTSUKA CORP",
+   "Ticker": "-",
+   "Identifier": "6267058",
+   "Weight": "1.3345471901",
+   "Market Value": "884635.69",
+   "Shares Held": "35837",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BUNZL PLC",
+   "Ticker": "-",
+   "Identifier": "B0744B3",
+   "Weight": "1.3335148962",
+   "Market Value": "883951.41",
+   "Shares Held": "22996",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NOVARTIS AG-REG",
+   "Ticker": "-",
+   "Identifier": "7103065",
+   "Weight": "1.3329389038",
+   "Market Value": "883569.6",
+   "Shares Held": "5748",
+   "Exposure Value": "—"
   },
   {
    "Name": "SYMRISE AG",
    "Ticker": "-",
    "Identifier": "B1JB4K8",
-   "Weight": "1.3345223435",
-   "Market Value": "882601.78",
-   "Shares Held": "8293"
+   "Weight": "1.3328841724",
+   "Market Value": "883533.32",
+   "Shares Held": "8293",
+   "Exposure Value": "—"
   },
   {
-   "Name": "GIVAUDAN-REG",
+   "Name": "ROCHE HOLDING AG",
    "Ticker": "-",
-   "Identifier": "5980613",
-   "Weight": "1.3304530111",
-   "Market Value": "879910.48",
-   "Shares Held": "180"
-  },
-  {
-   "Name": "CK INFRASTRUCTURE HOLDINGS L",
-   "Ticker": "-",
-   "Identifier": "BYVS6J1",
-   "Weight": "1.3285704856",
-   "Market Value": "878665.45",
-   "Shares Held": "94393"
-  },
-  {
-   "Name": "PARTNERS GROUP HOLDING AG",
-   "Ticker": "-",
-   "Identifier": "B119QG0",
-   "Weight": "1.3282102893",
-   "Market Value": "878427.23",
-   "Shares Held": "1148"
-  },
-  {
-   "Name": "POSTE ITALIANE SPA",
-   "Ticker": "-",
-   "Identifier": "BYYN701",
-   "Weight": "1.3255632954",
-   "Market Value": "876676.61",
-   "Shares Held": "33125"
-  },
-  {
-   "Name": "AIR LIQUIDE SA",
-   "Ticker": "-",
-   "Identifier": "B1YXBJ7",
-   "Weight": "1.3254157967",
-   "Market Value": "876579.06",
-   "Shares Held": "4177"
-  },
-  {
-   "Name": "TELENOR ASA",
-   "Ticker": "-",
-   "Identifier": "4732495",
-   "Weight": "1.3222167296",
-   "Market Value": "874463.32",
-   "Shares Held": "63982"
-  },
-  {
-   "Name": "APA GROUP",
-   "Ticker": "-",
-   "Identifier": "6247306",
-   "Weight": "1.3203832242",
-   "Market Value": "873250.71",
-   "Shares Held": "114442"
-  },
-  {
-   "Name": "LIFCO AB-B SHS",
-   "Ticker": "-",
-   "Identifier": "BL6K7K9",
-   "Weight": "1.3195669385",
-   "Market Value": "872710.85",
-   "Shares Held": "31146"
-  },
-  {
-   "Name": "GEBERIT AG-REG",
-   "Ticker": "-",
-   "Identifier": "B1WGG93",
-   "Weight": "1.3112709770",
-   "Market Value": "867224.22",
-   "Shares Held": "1265"
-  },
-  {
-   "Name": "SAP SE",
-   "Ticker": "-",
-   "Identifier": "4846288",
-   "Weight": "1.3109326598",
-   "Market Value": "867000.47",
-   "Shares Held": "4224"
+   "Identifier": "BTMJD19",
+   "Weight": "1.3320726146",
+   "Market Value": "882995.36",
+   "Shares Held": "1832",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHUGAI PHARMACEUTICAL CO LTD",
    "Ticker": "-",
    "Identifier": "6196408",
-   "Weight": "1.3103645893",
-   "Market Value": "866624.77",
-   "Shares Held": "19082"
+   "Weight": "1.3318182221",
+   "Market Value": "882826.73",
+   "Shares Held": "19082",
+   "Exposure Value": "—"
   },
   {
-   "Name": "ACS ACTIVIDADES CONS Y SERV",
+   "Name": "GIVAUDAN-REG",
    "Ticker": "-",
-   "Identifier": "B01FLQ6",
-   "Weight": "1.3041906442",
-   "Market Value": "862541.56",
-   "Shares Held": "9112"
+   "Identifier": "5980613",
+   "Weight": "1.3314696336",
+   "Market Value": "882595.66",
+   "Shares Held": "180",
+   "Exposure Value": "—"
   },
   {
-   "Name": "SAGE GROUP PLC/THE",
+   "Name": "SOFINA",
    "Ticker": "-",
-   "Identifier": "B8C3BL0",
-   "Weight": "1.3031391013",
-   "Market Value": "861846.11",
-   "Shares Held": "58399"
+   "Identifier": "4820301",
+   "Weight": "1.3306471234",
+   "Market Value": "882050.44",
+   "Shares Held": "2948",
+   "Exposure Value": "—"
   },
   {
-   "Name": "DEUTSCHE BOERSE AG",
+   "Name": "AIR LIQUIDE SA",
    "Ticker": "-",
-   "Identifier": "7021963",
-   "Weight": "1.3005479015",
-   "Market Value": "860132.39",
-   "Shares Held": "2463"
+   "Identifier": "B1YXBJ7",
+   "Weight": "1.3278180760",
+   "Market Value": "880175.14",
+   "Shares Held": "4177",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CK INFRASTRUCTURE HOLDINGS L",
+   "Ticker": "-",
+   "Identifier": "BYVS6J1",
+   "Weight": "1.3271349590",
+   "Market Value": "879722.32",
+   "Shares Held": "94393",
+   "Exposure Value": "—"
   },
   {
    "Name": "SUMITOMO REALTY & DEVELOPMEN",
    "Ticker": "-",
    "Identifier": "6858902",
-   "Weight": "1.2968399599",
-   "Market Value": "857680.1",
-   "Shares Held": "39797"
+   "Weight": "1.3202524069",
+   "Market Value": "875160.06",
+   "Shares Held": "39797",
+   "Exposure Value": "—"
   },
   {
-   "Name": "NTT INC",
+   "Name": "WOLTERS KLUWER",
    "Ticker": "-",
-   "Identifier": "6641373",
-   "Weight": "1.2950846871",
-   "Market Value": "856519.23",
-   "Shares Held": "820916"
+   "Identifier": "5671519",
+   "Weight": "1.3196965993",
+   "Market Value": "874791.63",
+   "Shares Held": "9152",
+   "Exposure Value": "—"
   },
   {
-   "Name": "CHOCOLADEFABRIKEN LINDT-PC",
+   "Name": "SWISS LIFE HOLDING AG-REG",
    "Ticker": "-",
-   "Identifier": "5962280",
-   "Weight": "1.2934781679",
-   "Market Value": "855456.74",
-   "Shares Held": "89"
+   "Identifier": "7437805",
+   "Weight": "1.3194158669",
+   "Market Value": "874605.54",
+   "Shares Held": "764",
+   "Exposure Value": "—"
   },
   {
-   "Name": "HULIC CO LTD",
+   "Name": "LEGAL & GENERAL GROUP PLC",
    "Ticker": "-",
-   "Identifier": "6805317",
-   "Weight": "1.2874956914",
-   "Market Value": "851500.16",
-   "Shares Held": "69833"
+   "Identifier": "0560399",
+   "Weight": "1.3176014779",
+   "Market Value": "873402.83",
+   "Shares Held": "224039",
+   "Exposure Value": "—"
   },
   {
-   "Name": "SONY GROUP CORP",
+   "Name": "GEBERIT AG-REG",
    "Ticker": "-",
-   "Identifier": "6821506",
-   "Weight": "1.2868645692",
-   "Market Value": "851082.76",
-   "Shares Held": "31765"
-  },
-  {
-   "Name": "SCHNEIDER ELECTRIC SE",
-   "Ticker": "-",
-   "Identifier": "4834108",
-   "Weight": "1.2839682563",
-   "Market Value": "849167.25",
-   "Shares Held": "3358"
+   "Identifier": "B1WGG93",
+   "Weight": "1.3150882978",
+   "Market Value": "871736.91",
+   "Shares Held": "1265",
+   "Exposure Value": "—"
   },
   {
    "Name": "AIA GROUP LTD",
    "Ticker": "-",
    "Identifier": "B4TX8S1",
-   "Weight": "1.2835359512",
-   "Market Value": "848881.34",
-   "Shares Held": "90082"
+   "Weight": "1.3107652846",
+   "Market Value": "868871.3",
+   "Shares Held": "90082",
+   "Exposure Value": "—"
   },
   {
-   "Name": "LOGITECH INTERNATIONAL-REG",
+   "Name": "LIFCO AB-B SHS",
    "Ticker": "-",
-   "Identifier": "B18ZRK2",
-   "Weight": "1.2824942970",
-   "Market Value": "848192.43",
-   "Shares Held": "8556"
+   "Identifier": "BL6K7K9",
+   "Weight": "1.3105970171",
+   "Market Value": "868759.76",
+   "Shares Held": "31146",
+   "Exposure Value": "—"
   },
   {
-   "Name": "HKT TRUST AND HKT LTD-SS",
+   "Name": "ACS ACTIVIDADES CONS Y SERV",
    "Ticker": "-",
-   "Identifier": "B4TXDZ3",
-   "Weight": "1.2777640100",
-   "Market Value": "845064",
-   "Shares Held": "538426"
+   "Identifier": "B01FLQ6",
+   "Weight": "1.3079765917",
+   "Market Value": "867022.75",
+   "Shares Held": "9112",
+   "Exposure Value": "—"
   },
   {
-   "Name": "NEMETSCHEK SE",
+   "Name": "NTT INC",
    "Ticker": "-",
-   "Identifier": "5633962",
-   "Weight": "1.2758596508",
-   "Market Value": "843804.53",
-   "Shares Held": "14120"
+   "Identifier": "6641373",
+   "Weight": "1.3069671077",
+   "Market Value": "866353.59",
+   "Shares Held": "820916",
+   "Exposure Value": "—"
   },
   {
-   "Name": "COLOPLAST-B",
+   "Name": "POSTE ITALIANE SPA",
    "Ticker": "-",
-   "Identifier": "B8FMRX8",
-   "Weight": "1.2733812485",
-   "Market Value": "842165.41",
-   "Shares Held": "11822"
+   "Identifier": "BYYN701",
+   "Weight": "1.3058417041",
+   "Market Value": "865607.59",
+   "Shares Held": "33125",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SCHNEIDER ELECTRIC SE",
+   "Ticker": "-",
+   "Identifier": "4834108",
+   "Weight": "1.3045854157",
+   "Market Value": "864774.83",
+   "Shares Held": "3358",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TELENOR ASA",
+   "Ticker": "-",
+   "Identifier": "4732495",
+   "Weight": "1.3027010134",
+   "Market Value": "863525.71",
+   "Shares Held": "63982",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "APA GROUP",
+   "Ticker": "-",
+   "Identifier": "6247306",
+   "Weight": "1.2986425605",
+   "Market Value": "860835.47",
+   "Shares Held": "114442",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SAGE GROUP PLC/THE",
+   "Ticker": "-",
+   "Identifier": "B8C3BL0",
+   "Weight": "1.2942326529",
+   "Market Value": "857912.26",
+   "Shares Held": "58399",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SONY GROUP CORP",
+   "Ticker": "-",
+   "Identifier": "6821506",
+   "Weight": "1.2938341152",
+   "Market Value": "857648.08",
+   "Shares Held": "31765",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CHOCOLADEFABRIKEN LINDT-PC",
+   "Ticker": "-",
+   "Identifier": "5962280",
+   "Weight": "1.2903167612",
+   "Market Value": "855316.52",
+   "Shares Held": "89",
+   "Exposure Value": "—"
   },
   {
    "Name": "HIKARI TSUSHIN INC",
    "Ticker": "-",
    "Identifier": "6416322",
-   "Weight": "1.2682220282",
-   "Market Value": "838753.3",
-   "Shares Held": "3415"
+   "Weight": "1.2861502938",
+   "Market Value": "852554.68",
+   "Shares Held": "3415",
+   "Exposure Value": "—"
   },
   {
-   "Name": "TERUMO CORP",
+   "Name": "HULIC CO LTD",
    "Ticker": "-",
-   "Identifier": "6885074",
-   "Weight": "1.2613274031",
-   "Market Value": "834193.46",
-   "Shares Held": "53185"
+   "Identifier": "6805317",
+   "Weight": "1.2851908796",
+   "Market Value": "851918.71",
+   "Shares Held": "69833",
+   "Exposure Value": "—"
   },
   {
-   "Name": "UNICHARM CORP",
+   "Name": "PARTNERS GROUP HOLDING AG",
    "Ticker": "-",
-   "Identifier": "6911485",
-   "Weight": "1.2554027770",
-   "Market Value": "830275.14",
-   "Shares Held": "122000"
+   "Identifier": "B119QG0",
+   "Weight": "1.2838504123",
+   "Market Value": "851030.15",
+   "Shares Held": "1148",
+   "Exposure Value": "—"
   },
   {
-   "Name": "PAN PACIFIC INTERNATIONAL HO",
+   "Name": "SAP SE",
    "Ticker": "-",
-   "Identifier": "6269861",
-   "Weight": "1.2504312150",
-   "Market Value": "826987.14",
-   "Shares Held": "165753"
+   "Identifier": "4846288",
+   "Weight": "1.2831603558",
+   "Market Value": "850572.73",
+   "Shares Held": "4224",
+   "Exposure Value": "—"
   },
   {
-   "Name": "FISHER & PAYKEL HEALTHCARE C",
+   "Name": "LOGITECH INTERNATIONAL-REG",
    "Ticker": "-",
-   "Identifier": "6340250",
-   "Weight": "1.2435776416",
-   "Market Value": "822454.45",
-   "Shares Held": "31927"
+   "Identifier": "B18ZRK2",
+   "Weight": "1.2815643645",
+   "Market Value": "849514.79",
+   "Shares Held": "8556",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HKT TRUST AND HKT LTD-SS",
+   "Ticker": "-",
+   "Identifier": "B4TXDZ3",
+   "Weight": "1.2661761446",
+   "Market Value": "839314.35",
+   "Shares Held": "538426",
+   "Exposure Value": "—"
   },
   {
    "Name": "ASML HOLDING NV",
    "Ticker": "-",
    "Identifier": "B929F46",
-   "Weight": "1.2150508703",
-   "Market Value": "803587.94",
-   "Shares Held": "613"
+   "Weight": "1.2651330795",
+   "Market Value": "838622.93",
+   "Shares Held": "613",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TERUMO CORP",
+   "Ticker": "-",
+   "Identifier": "6885074",
+   "Weight": "1.2568942350",
+   "Market Value": "833161.62",
+   "Shares Held": "53185",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "COLOPLAST-B",
+   "Ticker": "-",
+   "Identifier": "B8FMRX8",
+   "Weight": "1.2558164272",
+   "Market Value": "832447.17",
+   "Shares Held": "11822",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FISHER & PAYKEL HEALTHCARE C",
+   "Ticker": "-",
+   "Identifier": "6340250",
+   "Weight": "1.2536494218",
+   "Market Value": "831010.72",
+   "Shares Held": "31927",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "DEUTSCHE BOERSE AG",
+   "Ticker": "-",
+   "Identifier": "7021963",
+   "Weight": "1.2484855088",
+   "Market Value": "827587.7",
+   "Shares Held": "2463",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NEMETSCHEK SE",
+   "Ticker": "-",
+   "Identifier": "5633962",
+   "Weight": "1.2382443812",
+   "Market Value": "820799.13",
+   "Shares Held": "14120",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "UNICHARM CORP",
+   "Ticker": "-",
+   "Identifier": "6911485",
+   "Weight": "1.2357236732",
+   "Market Value": "819128.22",
+   "Shares Held": "122000",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PAN PACIFIC INTERNATIONAL HO",
+   "Ticker": "-",
+   "Identifier": "6269861",
+   "Weight": "1.2354409344",
+   "Market Value": "818940.8",
+   "Shares Held": "165753",
+   "Exposure Value": "—"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "527124",
-   "Shares Held": "527124"
+   "Market Value": "526017.37",
+   "Shares Held": "526017.37",
+   "Exposure Value": "—"
   }
  ]
 }
