@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/QB-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/QB-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-03T16:49:26Z",
+  "catalogReadAt": "2026-12-04T02:02:47Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -42,32 +42,32 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$45.77",
-  "value": 45.77,
-  "asOfDate": "Dec 02 2026"
+  "display": "$45.78",
+  "value": 45.78,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$45.77",
-  "value": 45.77,
-  "asOfDate": "Dec 02 2026"
+  "display": "$45.81",
+  "value": 45.81,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
+  "display": "0.07%",
+  "value": 0.0655,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
   "display": "$3.66 M",
-  "value": 3661733.7711,
-  "asOfDate": "Dec 02 2026",
+  "value": 3662365.779,
+  "asOfDate": "Dec 03 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
   "dividendYield": null,
   "dividendYieldText": "—",
   "dividendYieldKind": "official ProShares 12-Month Yield (sum of the last 12 months of dividends / the last month's NAV plus capital-gain distributions)",
-  "effectiveYield": 0.3785,
+  "effectiveYield": 0.3784,
   "effectiveYieldText": "0.38%",
   "effectiveYieldBasis": "indicated yield computed by the updater from the latest official distribution (ProShares publishes no 12-Month Yield for this fund)",
   "effectiveYieldBasisCode": "indicated",
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": null,
   "yield12MText": "—",
-  "indicatedYield": 0.3785,
+  "indicatedYield": 0.3784,
   "indicatedYieldText": "0.38%",
   "secYield": null,
   "secYieldText": "—",
@@ -250,9 +250,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 365,
-  "asOf": "Dec 02 2026",
-  "asOfDate": "Dec 02 2026",
+  "totalRows": 366,
+  "asOf": "Dec 03 2026",
+  "asOfDate": "Dec 03 2026",
   "headers": [
    "Date",
    "NAV",
@@ -268,13 +268,13 @@
   "characteristics": {},
   "characteristicsAsOf": "—",
   "index": {
-   "Expiration Date 12/03/": "2026",
-   "Strike Price - Short Call": "27,860",
-   "Strike Price - Long Put": "27,590",
-   "Strike Price - Short Put": "26,925",
-   "FIGI - Short Call BBG0274028X": "1",
-   "FIGI - Long Put BBG02740CVN": "0",
-   "FIGI - Short Put BBG026QXB1F": "2",
+   "Expiration Date 12/04/": "2026",
+   "Strike Price - Short Call": "27,980",
+   "Strike Price - Long Put": "27,700",
+   "Strike Price - Short Put": "27,020",
+   "FIGI - Short Call BBG0274MKVF": "2",
+   "FIGI - Long Put BBG0266SHGZ": "4",
+   "FIGI - Short Put BBG0273YMPR": "5",
    "Total Number of Holdings": "101",
    "Price/Earnings Ratio": "31.69",
    "Price/Book Ratio": "9.20",

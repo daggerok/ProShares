@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/CSM-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/CSM-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-03T16:49:26Z",
+  "catalogReadAt": "2026-12-04T02:02:47Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$84.37",
-  "value": 84.37,
-  "asOfDate": "Dec 02 2026"
+  "display": "$84.36",
+  "value": 84.36,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$84.43",
-  "value": 84.43,
-  "asOfDate": "Dec 02 2026"
+  "display": "$84.34",
+  "value": 84.34,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "0.07%",
-  "value": 0.0711,
+  "display": "-0.02%",
+  "value": -0.0237,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$493.56 M",
-  "value": 493555725,
-  "asOfDate": "Dec 02 2026",
+  "display": "$493.51 M",
+  "value": 493510680,
+  "asOfDate": "Dec 03 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": 1.06,
   "yield12MText": "1.06%",
-  "indicatedYield": 1.0072,
+  "indicatedYield": 1.0073,
   "indicatedYieldText": "1.01%",
   "secYield": 1.02,
   "secYieldText": "1.02%",
@@ -593,9 +593,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 4376,
-  "asOf": "Dec 02 2026",
-  "asOfDate": "Dec 02 2026",
+  "totalRows": 4377,
+  "asOf": "Dec 03 2026",
+  "asOfDate": "Dec 03 2026",
   "headers": [
    "Date",
    "NAV",

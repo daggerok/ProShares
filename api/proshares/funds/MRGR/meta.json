@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/MRGR-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/MRGR-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-03T16:49:26Z",
+  "catalogReadAt": "2026-12-04T02:02:47Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a gross and a net expense ratio for this fund; the feed headline is the net ratio"
  },
  "nav": {
-  "display": "$46.31",
-  "value": 46.31,
-  "asOfDate": "Dec 02 2026"
+  "display": "$46.30",
+  "value": 46.3,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$46.42",
-  "value": 46.42,
-  "asOfDate": "Dec 02 2026"
+  "display": "$46.51",
+  "value": 46.51,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "0.24%",
-  "value": 0.2375,
+  "display": "0.45%",
+  "value": 0.4536,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$17.37 M",
-  "value": 17366746.3112,
-  "asOfDate": "Dec 02 2026",
+  "display": "$17.36 M",
+  "value": 17363708.8031,
+  "asOfDate": "Dec 03 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": 0.87,
   "yield12MText": "0.87%",
-  "indicatedYield": 0.3591,
+  "indicatedYield": 0.3592,
   "indicatedYieldText": "0.36%",
   "secYield": 0.49,
   "secYieldText": "0.49%",
@@ -475,9 +475,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 3515,
-  "asOf": "Dec 02 2026",
-  "asOfDate": "Dec 02 2026",
+  "totalRows": 3516,
+  "asOf": "Dec 03 2026",
+  "asOfDate": "Dec 03 2026",
   "headers": [
    "Date",
    "NAV",
@@ -561,39 +561,6 @@
     ]
    },
    {
-    "label": "Index Sector Weightings (Short)",
-    "rows": [
-     {
-      "Sector": "Real Estate",
-      "Weight": 31.256761
-     },
-     {
-      "Sector": "Financials",
-      "Weight": 23.013088
-     },
-     {
-      "Sector": "Health Care",
-      "Weight": 21.607765
-     },
-     {
-      "Sector": "Consumer Staples",
-      "Weight": 8.770150000000001
-     },
-     {
-      "Sector": "Consumer Discretionary",
-      "Weight": 8.204801
-     },
-     {
-      "Sector": "Communication Services",
-      "Weight": 4.43454
-     },
-     {
-      "Sector": "Industrials",
-      "Weight": 2.712896
-     }
-    ]
-   },
-   {
     "label": "Index Sector Weightings (Long)",
     "rows": [
      {
@@ -631,6 +598,39 @@
      {
       "Sector": "Real Estate",
       "Weight": 5.2328399999999995
+     }
+    ]
+   },
+   {
+    "label": "Index Sector Weightings (Short)",
+    "rows": [
+     {
+      "Sector": "Real Estate",
+      "Weight": 31.256761
+     },
+     {
+      "Sector": "Financials",
+      "Weight": 23.013088
+     },
+     {
+      "Sector": "Health Care",
+      "Weight": 21.607765
+     },
+     {
+      "Sector": "Consumer Staples",
+      "Weight": 8.770150000000001
+     },
+     {
+      "Sector": "Consumer Discretionary",
+      "Weight": 8.204801
+     },
+     {
+      "Sector": "Communication Services",
+      "Weight": 4.43454
+     },
+     {
+      "Sector": "Industrials",
+      "Weight": 2.712896
      }
     ]
    },

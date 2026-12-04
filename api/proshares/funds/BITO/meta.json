@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/BITO-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/BITO-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-03T16:49:26Z",
+  "catalogReadAt": "2026-12-04T02:02:47Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$15.79",
-  "value": 15.79,
-  "asOfDate": "Dec 02 2026"
+  "display": "$13.90",
+  "value": 13.9,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$15.77",
-  "value": 15.77,
-  "asOfDate": "Dec 02 2026"
+  "display": "$13.91",
+  "value": 13.91,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "-0.13%",
-  "value": -0.1267,
+  "display": "0.07%",
+  "value": 0.0719,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$1.08 B",
-  "value": 1078543467.538,
-  "asOfDate": "Dec 02 2026",
+  "display": "$942.85 M",
+  "value": 942845406.8628,
+  "asOfDate": "Dec 03 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 24.13,
   "yield12MText": "24.13%",
-  "indicatedYield": 2.4276,
-  "indicatedYieldText": "2.43%",
+  "indicatedYield": 2.7577,
+  "indicatedYieldText": "2.76%",
   "secYield": 1.11,
   "secYieldText": "1.11%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -628,9 +628,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 1288,
-  "asOf": "Dec 02 2026",
-  "asOfDate": "Dec 02 2026",
+  "totalRows": 1289,
+  "asOf": "Dec 03 2026",
+  "asOfDate": "Dec 03 2026",
   "headers": [
    "Date",
    "NAV",

@@ -2,7 +2,7 @@
  "ticker": "SPCF",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 120,
+ "totalRows": 121,
  "headers": [
   "Date",
   "NAV",
@@ -729,6 +729,12 @@
    "NAV": "12.8556",
    "Shares Outstanding": "6110000",
    "Total Net Assets": "78547716"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "NAV": "12.6413",
+   "Shares Outstanding": "6020000",
+   "Total Net Assets": "76100626"
   }
  ]
 }

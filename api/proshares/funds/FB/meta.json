@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/FB-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/FB-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-03T16:49:26Z",
+  "catalogReadAt": "2026-12-04T02:02:47Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -44,12 +44,12 @@
  "nav": {
   "display": "$44.06",
   "value": 44.06,
-  "asOfDate": "Dec 02 2026"
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
   "display": "$44.06",
   "value": 44.06,
-  "asOfDate": "Dec 02 2026"
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
   "display": "0.00%",
@@ -59,8 +59,8 @@
  },
  "aum": {
   "display": "$3.97 M",
-  "value": 3965084.056,
-  "asOfDate": "Dec 02 2026",
+  "value": 3965075.0559,
+  "asOfDate": "Dec 03 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -252,9 +252,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 364,
-  "asOf": "Dec 02 2026",
-  "asOfDate": "Dec 02 2026",
+  "totalRows": 365,
+  "asOf": "Dec 03 2026",
+  "asOfDate": "Dec 03 2026",
   "headers": [
    "Date",
    "NAV",
@@ -270,13 +270,13 @@
   "characteristics": {},
   "characteristicsAsOf": "—",
   "index": {
-   "Expiration Date 12/03/": "2026",
-   "Strike Price - Short Call": "7,490",
-   "Strike Price - Long Put": "7,445",
-   "Strike Price - Short Put": "7,325",
-   "FIGI - Short Call BBG026F3K": "339",
-   "FIGI - Long Put BBG026Q": "25185",
-   "FIGI - Short Put BBG0261DL4T": "1",
+   "Expiration Date 12/04/": "2026",
+   "Strike Price - Short Call": "7,470",
+   "Strike Price - Long Put": "7,420",
+   "Strike Price - Short Put": "7,300",
+   "FIGI - Short Call BBG0268N89R": "8",
+   "FIGI - Long Put BBG0268NC9V": "8",
+   "FIGI - Short Put BBG025Q11Q": "97",
    "Total Number of Holdings": "503",
    "Price/Earnings Ratio": "24.77",
    "Price/Book Ratio": "5.59",

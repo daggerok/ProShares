@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/SBIT-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/SBIT-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-03T16:49:26Z",
+  "catalogReadAt": "2026-12-04T02:02:47Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -42,33 +42,33 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$56.13",
-  "value": 56.13,
-  "asOfDate": "Dec 02 2026"
+  "display": "$69.60",
+  "value": 69.6,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$56.19",
-  "value": 56.19,
-  "asOfDate": "Dec 02 2026"
+  "display": "$69.46",
+  "value": 69.46,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "0.11%",
-  "value": 0.1069,
+  "display": "-0.20%",
+  "value": -0.2011,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$140.43 M",
-  "value": 140425998.2456,
-  "asOfDate": "Dec 02 2026",
+  "display": "$167.18 M",
+  "value": 167176123.9768,
+  "asOfDate": "Dec 03 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
   "dividendYield": null,
   "dividendYieldText": "—",
   "dividendYieldKind": "official ProShares 12-Month Yield (sum of the last 12 months of dividends / the last month's NAV plus capital-gain distributions)",
-  "effectiveYield": 1.0646,
-  "effectiveYieldText": "1.06%",
+  "effectiveYield": 0.8586,
+  "effectiveYieldText": "0.86%",
   "effectiveYieldBasis": "indicated yield computed by the updater from the latest official distribution (ProShares publishes no 12-Month Yield for this fund)",
   "effectiveYieldBasisCode": "indicated",
   "effectiveYieldComputed": true,
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": null,
   "yield12MText": "—",
-  "indicatedYield": 1.0646,
-  "indicatedYieldText": "1.06%",
+  "indicatedYield": 0.8586,
+  "indicatedYieldText": "0.86%",
   "secYield": null,
   "secYieldText": "—",
   "secYieldKind": "not published on this fund page (data limitation)"
@@ -448,9 +448,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 672,
-  "asOf": "Dec 02 2026",
-  "asOfDate": "Dec 02 2026",
+  "totalRows": 673,
+  "asOf": "Dec 03 2026",
+  "asOfDate": "Dec 03 2026",
   "headers": [
    "Date",
    "NAV",

@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/BETH-psdlyhld.csv, as of Dec 02 2026)",
   "historySource": "official ProShares NAV history file (ByFund/BETH-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-03T16:49:26Z",
+  "catalogReadAt": "2026-12-04T02:02:47Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a gross and a net expense ratio for this fund; the feed headline is the net ratio"
  },
  "nav": {
-  "display": "$32.14",
-  "value": 32.14,
-  "asOfDate": "Dec 02 2026"
+  "display": "$28.68",
+  "value": 28.68,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$32.15",
-  "value": 32.15,
-  "asOfDate": "Dec 02 2026"
+  "display": "$28.67",
+  "value": 28.67,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "0.03%",
-  "value": 0.0311,
+  "display": "-0.03%",
+  "value": -0.0349,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$8.04 M",
-  "value": 8035425,
-  "asOfDate": "Dec 02 2026",
+  "display": "$7.17 M",
+  "value": 7170625,
+  "asOfDate": "Dec 03 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 21.12,
   "yield12MText": "21.12%",
-  "indicatedYield": 1.9909,
-  "indicatedYieldText": "1.99%",
+  "indicatedYield": 2.2311,
+  "indicatedYieldText": "2.23%",
   "secYield": 1.23,
   "secYieldText": "1.23%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -547,9 +547,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 798,
-  "asOf": "Dec 02 2026",
-  "asOfDate": "Dec 02 2026",
+  "totalRows": 799,
+  "asOf": "Dec 03 2026",
+  "asOfDate": "Dec 03 2026",
   "headers": [
    "Date",
    "NAV",
