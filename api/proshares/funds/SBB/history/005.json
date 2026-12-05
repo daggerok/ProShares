@@ -2,7 +2,7 @@
  "ticker": "SBB",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4999,
+ "totalRows": 5000,
  "headers": [
   "Date",
   "NAV",
@@ -6003,6 +6003,12 @@
    "NAV": "23.6549",
    "Shares Outstanding": "151830",
    "Total Net Assets": "3591405.1925"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "NAV": "23.6997",
+   "Shares Outstanding": "151830",
+   "Total Net Assets": "3598206.9525"
   }
  ]
 }

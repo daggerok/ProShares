@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=EFAD&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Dec 03 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Dec 04 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EFAD-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-04T22:09:10Z",
+  "catalogReadAt": "2026-12-05T09:11:33Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$46.36",
-  "value": 46.36,
-  "asOfDate": "Dec 03 2026"
+  "display": "$46.69",
+  "value": 46.69,
+  "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": "$46.24",
-  "value": 46.24,
-  "asOfDate": "Dec 03 2026"
+  "display": "$46.54",
+  "value": 46.54,
+  "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
-  "display": "-0.26%",
-  "value": -0.2588,
+  "display": "-0.32%",
+  "value": -0.3213,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$66.29 M",
-  "value": 66288268.3554,
-  "asOfDate": "Dec 03 2026",
+  "display": "$66.77 M",
+  "value": 66766317.6897,
+  "asOfDate": "Dec 04 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 2.43,
   "yield12MText": "2.43%",
-  "indicatedYield": 1.4017,
-  "indicatedYieldText": "1.40%",
+  "indicatedYield": 1.3918,
+  "indicatedYieldText": "1.39%",
   "secYield": 1.96,
   "secYieldText": "1.96%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -572,19 +572,18 @@
  },
  "holdings": {
   "pageSize": 250,
-  "totalRows": 77,
-  "asOfDate": "Dec 03 2026",
-  "asOf": "2026-12-03",
+  "totalRows": 75,
+  "asOfDate": "Dec 04 2026",
+  "asOf": "2026-12-04",
   "headers": [
    "Name",
    "Ticker",
    "Identifier",
    "Weight",
    "Market Value",
-   "Shares Held",
-   "Exposure Value"
+   "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Dec 03 2026)",
+  "source": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Dec 04 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -592,9 +591,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 3092,
-  "asOf": "Dec 03 2026",
-  "asOfDate": "Dec 03 2026",
+  "totalRows": 3093,
+  "asOf": "Dec 04 2026",
+  "asOfDate": "Dec 04 2026",
   "headers": [
    "Date",
    "NAV",
@@ -800,67 +799,67 @@
     "rows": [
      {
       "Country": "Japan",
-      "Weight": 30.002535
+      "Weight": 29.947328000000002
      },
      {
       "Country": "United Kingdom",
-      "Weight": 15.047215
+      "Weight": 15.117365
      },
      {
       "Country": "Switzerland",
-      "Weight": 13.297189000000001
-     },
-     {
-      "Country": "Australia",
-      "Weight": 5.55886
+      "Weight": 13.302425000000001
      },
      {
       "Country": "Belgium",
-      "Weight": 5.538231
+      "Weight": 5.581487999999999
+     },
+     {
+      "Country": "Australia",
+      "Weight": 5.534882
      },
      {
       "Country": "Germany",
-      "Weight": 5.143591
+      "Weight": 5.2262450000000005
      },
      {
       "Country": "France",
-      "Weight": 4.212401000000001
+      "Weight": 4.1372230000000005
      },
      {
       "Country": "Italy",
-      "Weight": 4.028777
+      "Weight": 4.021969
      },
      {
       "Country": "Hong Kong",
-      "Weight": 3.935305
-     },
-     {
-      "Country": "Spain",
-      "Weight": 2.683366
+      "Weight": 3.898224
      },
      {
       "Country": "Denmark",
-      "Weight": 2.6791579999999997
+      "Weight": 2.675681
+     },
+     {
+      "Country": "Spain",
+      "Weight": 2.635809
      },
      {
       "Country": "Netherlands",
-      "Weight": 2.605505
+      "Weight": 2.6165000000000003
      },
      {
       "Country": "Ireland",
-      "Weight": 1.369988
+      "Weight": 1.3968619999999998
      },
      {
       "Country": "Sweden",
-      "Weight": 1.32108
+      "Weight": 1.334959
      },
      {
       "Country": "Norway",
-      "Weight": 1.313121
+      "Weight": 1.301398
      },
      {
       "Country": "New Zealand",
-      "Weight": 1.263677
+      "Weight": 1.2716420000000002
      }
     ]
    },
@@ -869,43 +868,43 @@
     "rows": [
      {
       "Currency": "JPY",
-      "Weight": 30.00253480800807
+      "Weight": 29.947328477173563
      },
      {
       "Currency": "EUR",
-      "Weight": 25.58186007319934
+      "Weight": 25.616096117763465
      },
      {
       "Currency": "GBP",
-      "Weight": 15.04721540006978
+      "Weight": 15.117365394588312
      },
      {
       "Currency": "CHF",
-      "Weight": 13.297188876990331
+      "Weight": 13.302424549893525
      },
      {
       "Currency": "AUD",
-      "Weight": 5.558859935937327
+      "Weight": 5.5348815852277795
      },
      {
       "Currency": "HKD",
-      "Weight": 3.9353046580470217
+      "Weight": 3.8982236151649854
      },
      {
       "Currency": "DKK",
-      "Weight": 2.679157515815793
+      "Weight": 2.675680610057505
      },
      {
       "Currency": "SEK",
-      "Weight": 1.3210803358868333
+      "Weight": 1.3349594663624949
      },
      {
       "Currency": "NOK",
-      "Weight": 1.3131211728933165
+      "Weight": 1.3013979359377763
      },
      {
       "Currency": "NZD",
-      "Weight": 1.2636772231521856
+      "Weight": 1.271642247830594
      }
     ]
    },
@@ -914,43 +913,43 @@
     "rows": [
      {
       "Sector": "Health Care",
-      "Weight": 17.73308124075114
+      "Weight": 17.731458515607144
      },
      {
       "Sector": "Industrials",
-      "Weight": 17.60237903722718
+      "Weight": 17.55363891837636
      },
      {
       "Sector": "Information Technology",
-      "Weight": 14.733824592166108
+      "Weight": 14.825800568993893
      },
      {
       "Sector": "Financials",
-      "Weight": 14.617354399654387
+      "Weight": 14.625400281302841
      },
      {
       "Sector": "Utilities",
-      "Weight": 9.401285222333605
+      "Weight": 9.427595897986901
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 7.987534283109237
+      "Weight": 8.050864066319113
      },
      {
       "Sector": "Materials",
-      "Weight": 6.782476726985879
+      "Weight": 6.765681383476939
      },
      {
       "Sector": "Real Estate",
-      "Weight": 3.943403828727433
+      "Weight": 3.882074527297099
      },
      {
       "Sector": "Communication Services",
-      "Weight": 3.875844265685837
+      "Weight": 3.8686959181452236
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 2.529275049570763
+      "Weight": 2.484150816009318
      }
     ]
    }

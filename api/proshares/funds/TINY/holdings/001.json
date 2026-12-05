@@ -2,304 +2,263 @@
  "ticker": "TINY",
  "page": 1,
  "pageSize": 250,
- "totalRows": 32,
+ "totalRows": 31,
  "headers": [
   "Name",
   "Ticker",
   "Identifier",
   "Weight",
   "Market Value",
-  "Shares Held",
-  "Exposure Value"
+  "Shares Held"
  ],
  "rows": [
-  {
-   "Name": "JAPAN YEN CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "JPY/USD",
-   "Weight": "-0.0653694120",
-   "Market Value": "—",
-   "Shares Held": "-1022050",
-   "Exposure Value": "-6353.07"
-  },
   {
    "Name": "NLIGHT INC",
    "Ticker": "LASR",
    "Identifier": "BFZP4R9",
-   "Weight": "5.3143916027",
-   "Market Value": "516490.83",
-   "Shares Held": "12031",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AXCELIS TECHNOLOGIES INC",
-   "Ticker": "ACLS",
-   "Identifier": "BD420Q8",
-   "Weight": "5.0869662791",
-   "Market Value": "494388",
-   "Shares Held": "4464",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ENTEGRIS INC",
-   "Ticker": "ENTG",
-   "Identifier": "2599700",
-   "Weight": "5.0836586418",
-   "Market Value": "494066.54",
-   "Shares Held": "2893",
-   "Exposure Value": "—"
+   "Weight": "5.1800814379",
+   "Market Value": "480036.9",
+   "Shares Held": "12031"
   },
   {
    "Name": "BRUKER CORP",
    "Ticker": "BRKR",
    "Identifier": "2616137",
-   "Weight": "4.9496994348",
-   "Market Value": "481047.42",
-   "Shares Held": "7827",
-   "Exposure Value": "—"
+   "Weight": "5.1411538521",
+   "Market Value": "476429.49",
+   "Shares Held": "7827"
   },
   {
-   "Name": "VEECO INSTRUMENTS INC",
-   "Ticker": "VECO",
-   "Identifier": "2938422",
-   "Weight": "4.8918381104",
-   "Market Value": "475424.04",
-   "Shares Held": "11492",
-   "Exposure Value": "—"
+   "Name": "AXCELIS TECHNOLOGIES INC",
+   "Ticker": "ACLS",
+   "Identifier": "BD420Q8",
+   "Weight": "5.0878267470",
+   "Market Value": "471487.68",
+   "Shares Held": "4464"
+  },
+  {
+   "Name": "ENTEGRIS INC",
+   "Ticker": "ENTG",
+   "Identifier": "2599700",
+   "Weight": "4.9746492651",
+   "Market Value": "460999.55",
+   "Shares Held": "2893"
   },
   {
    "Name": "JEOL LTD",
    "Ticker": "-",
    "Identifier": "6470544",
-   "Weight": "4.8802216628",
-   "Market Value": "474295.07",
-   "Shares Held": "10121",
-   "Exposure Value": "—"
+   "Weight": "4.9379384759",
+   "Market Value": "457597.57",
+   "Shares Held": "10121"
+  },
+  {
+   "Name": "VEECO INSTRUMENTS INC",
+   "Ticker": "VECO",
+   "Identifier": "2938422",
+   "Weight": "4.9095657897",
+   "Market Value": "454968.28",
+   "Shares Held": "11492"
   },
   {
    "Name": "QNITY ELECTRONICS INC",
    "Ticker": "Q",
    "Identifier": "BW1P234",
-   "Weight": "4.7943661164",
-   "Market Value": "465951.01",
-   "Shares Held": "3829",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ONTO INNOVATION INC",
-   "Ticker": "ONTO",
-   "Identifier": "BKZ7N95",
-   "Weight": "4.6316396433",
-   "Market Value": "450136.08",
-   "Shares Held": "2216",
-   "Exposure Value": "—"
+   "Weight": "4.7710777857",
+   "Market Value": "442134.63",
+   "Shares Held": "3829"
   },
   {
    "Name": "CABOT CORP",
    "Ticker": "CBT",
    "Identifier": "2162500",
-   "Weight": "4.6076976011",
-   "Market Value": "447809.22",
-   "Shares Held": "6002",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "JGC HOLDINGS CORP",
-   "Ticker": "-",
-   "Identifier": "6473468",
-   "Weight": "4.6025939453",
-   "Market Value": "447313.21",
-   "Shares Held": "33277",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LG CHEM LTD",
-   "Ticker": "-",
-   "Identifier": "6346913",
-   "Weight": "4.5836810635",
-   "Market Value": "445475.12",
-   "Shares Held": "2537",
-   "Exposure Value": "—"
+   "Weight": "4.7507051203",
+   "Market Value": "440246.7",
+   "Shares Held": "6002"
   },
   {
    "Name": "NIKON CORP",
    "Ticker": "-",
    "Identifier": "6642321",
-   "Weight": "4.5227229320",
-   "Market Value": "439550.77",
-   "Shares Held": "43065",
-   "Exposure Value": "—"
+   "Weight": "4.6417966686",
+   "Market Value": "430154.18",
+   "Shares Held": "43065"
+  },
+  {
+   "Name": "JGC HOLDINGS CORP",
+   "Ticker": "-",
+   "Identifier": "6473468",
+   "Weight": "4.6415955242",
+   "Market Value": "430135.54",
+   "Shares Held": "33277"
+  },
+  {
+   "Name": "LG CHEM LTD",
+   "Ticker": "-",
+   "Identifier": "6346913",
+   "Weight": "4.5753917265",
+   "Market Value": "424000.45",
+   "Shares Held": "2537"
+  },
+  {
+   "Name": "ONTO INNOVATION INC",
+   "Ticker": "ONTO",
+   "Identifier": "BKZ7N95",
+   "Weight": "4.5154674315",
+   "Market Value": "418447.28",
+   "Shares Held": "2216"
   },
   {
    "Name": "OXFORD INSTRUMENTS PLC",
    "Ticker": "-",
    "Identifier": "0665045",
-   "Weight": "4.1427243244",
-   "Market Value": "402619.77",
-   "Shares Held": "11613",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LAM RESEARCH CORP",
-   "Ticker": "LRCX",
-   "Identifier": "BSML4N7",
-   "Weight": "4.0544014777",
-   "Market Value": "394035.92",
-   "Shares Held": "1868",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "APPLIED MATERIALS INC",
-   "Ticker": "AMAT",
-   "Identifier": "2046552",
-   "Weight": "4.0537396622",
-   "Market Value": "393971.6",
-   "Shares Held": "1145",
-   "Exposure Value": "—"
+   "Weight": "4.2325842105",
+   "Market Value": "392232.56",
+   "Shares Held": "11613"
   },
   {
    "Name": "ASML HOLDING NV",
    "Ticker": "-",
    "Identifier": "B929F46",
-   "Weight": "3.9792563955",
-   "Market Value": "386732.78",
-   "Shares Held": "283",
-   "Exposure Value": "—"
+   "Weight": "4.0843576465",
+   "Market Value": "378496.44",
+   "Shares Held": "283"
   },
   {
-   "Name": "ULTRA CLEAN HOLDINGS INC",
-   "Ticker": "UCTT",
-   "Identifier": "B00G0F2",
-   "Weight": "3.7363383936",
-   "Market Value": "363124.26",
-   "Shares Held": "8986",
-   "Exposure Value": "—"
+   "Name": "APPLIED MATERIALS INC",
+   "Ticker": "AMAT",
+   "Identifier": "2046552",
+   "Weight": "3.9735940050",
+   "Market Value": "368232",
+   "Shares Held": "1145"
   },
   {
-   "Name": "PHOTRONICS INC",
-   "Ticker": "PLAB",
-   "Identifier": "2687315",
-   "Weight": "3.5944707376",
-   "Market Value": "349336.54",
-   "Shares Held": "12539",
-   "Exposure Value": "—"
+   "Name": "LAM RESEARCH CORP",
+   "Ticker": "LRCX",
+   "Identifier": "BSML4N7",
+   "Weight": "3.9609685271",
+   "Market Value": "367062",
+   "Shares Held": "1868"
   },
   {
    "Name": "NANOBIOTIX",
    "Ticker": "-",
    "Identifier": "B8X9FN7",
-   "Weight": "3.5190759311",
-   "Market Value": "342009.13",
-   "Shares Held": "10832",
-   "Exposure Value": "—"
+   "Weight": "3.7342297273",
+   "Market Value": "346050.17",
+   "Shares Held": "10832"
+  },
+  {
+   "Name": "ULTRA CLEAN HOLDINGS INC",
+   "Ticker": "UCTT",
+   "Identifier": "B00G0F2",
+   "Weight": "3.5829671136",
+   "Market Value": "332032.7",
+   "Shares Held": "8986"
+  },
+  {
+   "Name": "PHOTRONICS INC",
+   "Ticker": "PLAB",
+   "Identifier": "2687315",
+   "Weight": "3.5626710644",
+   "Market Value": "330151.87",
+   "Shares Held": "12539"
   },
   {
    "Name": "SCREEN HOLDINGS CO LTD",
    "Ticker": "-",
    "Identifier": "6251028",
-   "Weight": "3.2988992989",
-   "Market Value": "320610.78",
-   "Shares Held": "6141",
-   "Exposure Value": "—"
+   "Weight": "3.1829549599",
+   "Market Value": "294963.67",
+   "Shares Held": "6141"
   },
   {
    "Name": "PARK SYSTEMS CORP",
    "Ticker": "-",
    "Identifier": "BD0CJ98",
-   "Weight": "2.2776280632",
-   "Market Value": "221356.29",
-   "Shares Held": "1466",
-   "Exposure Value": "—"
+   "Weight": "2.2359331843",
+   "Market Value": "207203.39",
+   "Shares Held": "1466"
   },
   {
    "Name": "METIS TECHBIO CO LTD-H",
    "Ticker": "-",
    "Identifier": "BX58WZ8",
-   "Weight": "2.1815305300",
-   "Market Value": "212016.84",
-   "Shares Held": "226735",
-   "Exposure Value": "—"
+   "Weight": "2.2158110861",
+   "Market Value": "205338.68",
+   "Shares Held": "226735"
   },
   {
    "Name": "WONIK QNC CORP",
    "Ticker": "-",
    "Identifier": "6725352",
-   "Weight": "1.2513773650",
-   "Market Value": "121617.86",
-   "Shares Held": "5503",
-   "Exposure Value": "—"
+   "Weight": "1.2304546905",
+   "Market Value": "114025.94",
+   "Shares Held": "5503"
   },
   {
    "Name": "QD LASER INC",
    "Ticker": "-",
    "Identifier": "BL6G536",
-   "Weight": "0.9792189894",
-   "Market Value": "95167.55",
-   "Shares Held": "8860",
-   "Exposure Value": "—"
+   "Weight": "0.9847326754",
+   "Market Value": "91254.94",
+   "Shares Held": "8860"
   },
   {
    "Name": "NVE CORP",
    "Ticker": "NVEC",
    "Identifier": "2072126",
-   "Weight": "0.8798547708",
-   "Market Value": "85510.62",
-   "Shares Held": "1014",
-   "Exposure Value": "—"
+   "Weight": "0.8903571200",
+   "Market Value": "82509.18",
+   "Shares Held": "1014"
   },
   {
    "Name": "CIRCUIT FABOLOGY MICROELEC-H",
    "Ticker": "-",
    "Identifier": "BPQV595",
-   "Weight": "0.8729162027",
-   "Market Value": "84836.28",
-   "Shares Held": "3091",
-   "Exposure Value": "—"
+   "Weight": "0.8515119775",
+   "Market Value": "78909.41",
+   "Shares Held": "3091"
   },
   {
    "Name": "TOYO GOSEI CO LTD",
    "Ticker": "-",
    "Identifier": "6221850",
-   "Weight": "0.8593161604",
-   "Market Value": "83514.53",
-   "Shares Held": "1705",
-   "Exposure Value": "—"
+   "Weight": "0.8473108228",
+   "Market Value": "78520.09",
+   "Shares Held": "1705"
   },
   {
    "Name": "EIKON THERAPEUTICS INC",
    "Ticker": "EIKN",
    "Identifier": "BV9C5Q4",
-   "Weight": "0.7256982535",
-   "Market Value": "70528.58",
-   "Shares Held": "11339",
-   "Exposure Value": "—"
+   "Weight": "0.7133542862",
+   "Market Value": "66106.37",
+   "Shares Held": "11339"
   },
   {
    "Name": "DUKSAN HI-METAL CO LTD",
    "Ticker": "-",
    "Identifier": "B0LFXD7",
-   "Weight": "0.6496468791",
-   "Market Value": "63137.36",
-   "Shares Held": "9512",
-   "Exposure Value": "—"
+   "Weight": "0.6209797072",
+   "Market Value": "57546.04",
+   "Shares Held": "9512"
   },
   {
    "Name": "XANADU QUANTUM TECHNOLO-CL B",
    "Ticker": "XNDU",
    "Identifier": "BWTYYX7",
-   "Weight": "0.6164700816",
-   "Market Value": "59913",
-   "Shares Held": "19971",
-   "Exposure Value": "—"
+   "Weight": "0.5754042139",
+   "Market Value": "53322.57",
+   "Shares Held": "19971"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "36732.82",
-   "Shares Held": "36732.82",
-   "Exposure Value": "—"
+   "Market Value": "36379.66",
+   "Shares Held": "36379.66"
   }
  ]
 }

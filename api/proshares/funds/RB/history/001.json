@@ -2,7 +2,7 @@
  "ticker": "RB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 365,
+ "totalRows": 366,
  "headers": [
   "Date",
   "NAV",
@@ -2199,6 +2199,12 @@
    "NAV": "46.0128",
    "Shares Outstanding": "25000",
    "Total Net Assets": "1150366.0128"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "NAV": "45.9248",
+   "Shares Outstanding": "25000",
+   "Total Net Assets": "1148165.9248"
   }
  ]
 }
