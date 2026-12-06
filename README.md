@@ -158,6 +158,10 @@ There is no `SKIP_YAHOO` switch or Yahoo fallback: this updater uses the officia
 
 `TICKERS` combines with the AUM/TER/yield filters using AND logic; it does not override them. A young fund that lacks a requested 3Y/5Y/10Y figure passes a return filter (nothing is invented), while a fund without AUM/TER under an active AUM/TER filter fails it. Funds that did not update successfully keep their previously published metadata and data files, so a bounded or partly failed run can never empty the site.
 
+The data commit of the workflow (and of `investments/scripts/update-data.sh`) is the shared `scripts/data-commit.ts`: a run whose values did not change commits nothing (our own `generatedAt`-like stamps are ignored, issuer dates such as `asOf` are data), every data commit is `chore(data): update data`, and 10 or more data commits in a row at the tip of `main` become one commit (`--force-with-lease`, the files stay the same and no other commit is rewritten; repository variable `SQUASH_AFTER`, `0` = never).
+
+The data schedule of the workflow: it starts every workday at 9:49 and 20:19 New York time, minutes computed for this repo from measured run times so that the data apps sharing a source start one after another instead of all at once. `scripts/slot-guard.ts` lets one successful run serve a slot (morning 9:30 to 19:59, evening 20:00 to 9:29): a late or second automatic start (the schedule, or a dispatch with `advanced` `{"starter":"..."}`) ends green in seconds, a manual run always runs.
+
 ### Examples
 
 ```bash
