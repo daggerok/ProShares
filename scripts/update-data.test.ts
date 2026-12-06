@@ -992,6 +992,10 @@ describe('pipeline', () => {
       expect(byTicker.NOBL.metrics.ytd).toBe(12.35);
       expect(byTicker.IGHG.metrics.ytd).toBeNull(); // no performance row: null, never 0
       expect(byTicker.IGHG.metrics.performanceAsOf).toBeNull();
+      // ranges.json (price-ranges block, tap mode) from the same chart, no extra request: the 300 mocked daily closes cover 1W to 6M, 1Y and longer are null
+      const ranges = JSON.parse(readFileSync(path.join(api, 'ranges.json'), 'utf8'));
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['IGHG', 'NOBL', 'TQQQ']]);
+      expect(ranges.ranges.NOBL).toEqual({ asOf: '2025-10-28', close: 69.9, since: '2025-01-02', low: [69.2, 66.9, 60.7, 51.6, null, null, null, null, null], high: [69.9, 69.9, 69.9, 69.9, null, null, null, null, null] });
       expect(process.exitCode).not.toBe(1);
     });
   });
