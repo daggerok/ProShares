@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/REGL-psdlyhld.csv, as of Dec 07 2026)",
   "historySource": "official ProShares NAV history file (ByFund/REGL-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-08T03:04:26Z",
+  "catalogReadAt": "2026-12-08T11:14:32Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -725,11 +725,11 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 98.60253399999999
+      "Weight": 98.573438
      },
      {
       "Country": "Bermuda",
-      "Weight": 1.397466
+      "Weight": 1.4265619999999999
      }
     ]
    },
@@ -747,43 +747,43 @@
     "rows": [
      {
       "Sector": "Financials",
-      "Weight": 29.363870792999457
+      "Weight": 29.35688346877664
      },
      {
       "Sector": "Industrials",
-      "Weight": 16.17586233297615
+      "Weight": 16.067896854096606
      },
      {
       "Sector": "Utilities",
-      "Weight": 14.387500098313632
+      "Weight": 14.480839396974531
      },
      {
       "Sector": "Materials",
-      "Weight": 14.327713113226606
+      "Weight": 14.245970950001935
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 8.151708984391478
+      "Weight": 8.230533128147952
      },
      {
       "Sector": "Real Estate",
-      "Weight": 7.900238189266447
+      "Weight": 7.911158862072856
      },
      {
       "Sector": "Health Care",
-      "Weight": 3.3149606591881797
+      "Weight": 3.3422033295008
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 3.0835031890711915
-     },
-     {
-      "Sector": "Information Technology",
-      "Weight": 1.5102576592841457
+      "Weight": 3.0831321487400287
      },
      {
       "Sector": "Energy",
-      "Weight": 1.482098874554715
+      "Weight": 1.4830079883155127
+     },
+     {
+      "Sector": "Information Technology",
+      "Weight": 1.4798748152462273
      }
     ]
    }

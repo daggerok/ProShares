@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/NOBL-psdlyhld.csv, as of Dec 07 2026)",
   "historySource": "official ProShares NAV history file (ByFund/NOBL-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-08T03:04:26Z",
+  "catalogReadAt": "2026-12-08T11:14:32Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -734,23 +734,23 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 92.600181
+      "Weight": 92.598713
      },
      {
       "Country": "Switzerland",
-      "Weight": 2.864865
+      "Weight": 2.866827
      },
      {
       "Country": "United Kingdom",
-      "Weight": 1.868377
+      "Weight": 1.8516749999999997
      },
      {
       "Country": "Ireland",
-      "Weight": 1.4024780000000001
+      "Weight": 1.4120489999999999
      },
      {
       "Country": "Other",
-      "Weight": 1.264098
+      "Weight": 1.2707359999999999
      }
     ]
    },
@@ -759,11 +759,11 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 98.735901683106
+      "Weight": 98.72926391349029
      },
      {
       "Currency": "Other",
-      "Weight": 1.2640983168940068
+      "Weight": 1.2707360865097186
      }
     ]
    },
@@ -772,43 +772,43 @@
     "rows": [
      {
       "Sector": "Consumer Staples",
-      "Weight": 22.08634121981325
+      "Weight": 22.16190788833576
      },
      {
       "Sector": "Industrials",
-      "Weight": 22.08223468798588
+      "Weight": 21.929543792627175
      },
      {
       "Sector": "Financials",
-      "Weight": 13.239896815196381
+      "Weight": 13.278733029877108
      },
      {
       "Sector": "Materials",
-      "Weight": 11.54671900770169
+      "Weight": 11.463881099163114
      },
      {
       "Sector": "Health Care",
-      "Weight": 9.964554674348179
+      "Weight": 10.090742294330246
      },
      {
       "Sector": "Utilities",
-      "Weight": 6.005421658313146
+      "Weight": 6.023349616296315
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 4.673787097296245
+      "Weight": 4.649055155305031
      },
      {
       "Sector": "Real Estate",
-      "Weight": 4.381709980615698
+      "Weight": 4.3739638098869795
      },
      {
       "Sector": "Information Technology",
-      "Weight": 3.202927442604412
+      "Weight": 3.198494653649045
      },
      {
       "Sector": "Energy",
-      "Weight": 1.2952345306169062
+      "Weight": 1.3014472899104637
      }
     ]
    }

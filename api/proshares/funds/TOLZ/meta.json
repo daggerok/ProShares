@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/TOLZ-psdlyhld.csv, as of Dec 07 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TOLZ-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-08T03:04:26Z",
+  "catalogReadAt": "2026-12-08T11:14:32Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -636,43 +636,43 @@
     "rows": [
      {
       "Company": "ENBRIDGE INC",
-      "Weight": 5.64814
+      "Weight": 5.628869
      },
      {
       "Company": "NATIONAL GRID PLC",
-      "Weight": 5.489469000000001
-     },
-     {
-      "Company": "WILLIAMS COS INC",
-      "Weight": 4.1224
+      "Weight": 5.513992999999999
      },
      {
       "Company": "VINCI SA",
-      "Weight": 4.115219
+      "Weight": 4.151915
+     },
+     {
+      "Company": "WILLIAMS COS INC",
+      "Weight": 4.098523
      },
      {
       "Company": "AMERICAN TOWER CORP",
-      "Weight": 4.034092
+      "Weight": 4.061705
      },
      {
       "Company": "TC ENERGY CORP",
-      "Weight": 3.651444
-     },
-     {
-      "Company": "CHENIERE ENERGY INC",
-      "Weight": 3.090923
-     },
-     {
-      "Company": "TARGA RESOURCES CORP",
-      "Weight": 3.085282
+      "Weight": 3.627598
      },
      {
       "Company": "E.ON SE",
-      "Weight": 3.036103
+      "Weight": 3.088728
+     },
+     {
+      "Company": "TARGA RESOURCES CORP",
+      "Weight": 3.06214
+     },
+     {
+      "Company": "CHENIERE ENERGY INC",
+      "Weight": 3.0560009999999997
      },
      {
       "Company": "KINDER MORGAN INC",
-      "Weight": 3.002205
+      "Weight": 2.987696
      }
     ]
    },
@@ -681,83 +681,83 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 49.707852
+      "Weight": 49.545297999999995
      },
      {
       "Country": "Canada",
-      "Weight": 15.792885000000002
+      "Weight": 15.772131
      },
      {
       "Country": "United Kingdom",
-      "Weight": 8.176425
+      "Weight": 8.210282000000001
      },
      {
       "Country": "Spain",
-      "Weight": 6.115308
+      "Weight": 6.157266
      },
      {
       "Country": "France",
-      "Weight": 4.980638
+      "Weight": 5.023332
      },
      {
       "Country": "Germany",
-      "Weight": 3.234219
+      "Weight": 3.2893899999999996
      },
      {
       "Country": "Australia",
-      "Weight": 2.6821040000000003
+      "Weight": 2.6882219999999997
      },
      {
       "Country": "Italy",
-      "Weight": 2.276735
+      "Weight": 2.265696
      },
      {
       "Country": "China",
-      "Weight": 1.21269
+      "Weight": 1.225268
      },
      {
       "Country": "Mexico",
-      "Weight": 1.171557
+      "Weight": 1.1627260000000001
      },
      {
       "Country": "Japan",
-      "Weight": 1.118622
+      "Weight": 1.114969
      },
      {
       "Country": "Hong Kong",
-      "Weight": 0.8466720000000001
+      "Weight": 0.853968
      },
      {
       "Country": "Brazil",
-      "Weight": 0.7855279999999999
+      "Weight": 0.78335
      },
      {
       "Country": "Belgium",
-      "Weight": 0.587853
+      "Weight": 0.583828
      },
      {
       "Country": "New Zealand",
-      "Weight": 0.553793
+      "Weight": 0.552775
      },
      {
       "Country": "Switzerland",
-      "Weight": 0.312409
+      "Weight": 0.314972
      },
      {
       "Country": "Netherlands",
-      "Weight": 0.17866100000000001
+      "Weight": 0.187264
      },
      {
       "Country": "Luxembourg",
-      "Weight": 0.104122
+      "Weight": 0.10496399999999999
      },
      {
       "Country": "Portugal",
-      "Weight": 0.096527
+      "Weight": 0.097259
      },
      {
       "Country": "Singapore",
-      "Weight": 0.06540199999999999
+      "Weight": 0.067039
      }
     ]
    },
@@ -766,39 +766,39 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 52.42377617899864
+      "Weight": 52.270890290486626
      },
      {
       "Currency": "EUR",
-      "Weight": 17.574062226990772
+      "Weight": 17.7089997424274
      },
      {
       "Currency": "CAD",
-      "Weight": 15.099446951149378
+      "Weight": 15.059654433980455
      },
      {
       "Currency": "GBP",
-      "Weight": 8.176424763686343
+      "Weight": 8.210281866031691
      },
      {
       "Currency": "AUD",
-      "Weight": 2.6821037685899074
+      "Weight": 2.688221614019999
      },
      {
       "Currency": "HKD",
-      "Weight": 2.059362191237429
+      "Weight": 2.079236073007594
      },
      {
       "Currency": "JPY",
-      "Weight": 1.1186215831718316
+      "Weight": 1.1149691135025201
      },
      {
       "Currency": "NZD",
-      "Weight": 0.5537933223226094
+      "Weight": 0.5527752624987269
      },
      {
       "Currency": "CHF",
-      "Weight": 0.31240901385309505
+      "Weight": 0.31497160404498875
      }
     ]
    },
@@ -807,39 +807,39 @@
     "rows": [
      {
       "Sector": "Oil & Gas Storage & Transportation",
-      "Weight": 40.07625074375347
+      "Weight": 39.96457093692103
      },
      {
       "Sector": "Electricity Transmission & Distribution",
-      "Weight": 21.661130655120616
-     },
-     {
-      "Sector": "Master Limited Partnerships",
-      "Weight": 8.497185505082339
+      "Weight": 21.699130668513558
      },
      {
       "Sector": "Communications",
-      "Weight": 8.45320383128329
+      "Weight": 8.516835753426344
+     },
+     {
+      "Sector": "Master Limited Partnerships",
+      "Weight": 8.435751488829492
      },
      {
       "Sector": "Diversified",
-      "Weight": 7.8597776228193625
+      "Weight": 7.875391074350597
      },
      {
       "Sector": "Water",
-      "Weight": 5.4011499459555345
+      "Weight": 5.431118976148213
      },
      {
       "Sector": "Airports",
-      "Weight": 4.338774675319383
+      "Weight": 4.346828051126544
      },
      {
       "Sector": "Toll Roads",
-      "Weight": 2.7694771988052187
+      "Weight": 2.7819326476625177
      },
      {
       "Sector": "Ports",
-      "Weight": 0.36526260678744893
+      "Weight": 0.3706637996112425
      }
     ]
    }

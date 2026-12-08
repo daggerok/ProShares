@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/PAWZ-psdlyhld.csv, as of Dec 07 2026)",
   "historySource": "official ProShares NAV history file (ByFund/PAWZ-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-08T03:04:26Z",
+  "catalogReadAt": "2026-12-08T11:14:32Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -516,43 +516,43 @@
     "rows": [
      {
       "Company": "IDEXX LABORATORIES INC",
-      "Weight": 10.337655
-     },
-     {
-      "Company": "FRESHPET INC",
-      "Weight": 9.843441
+      "Weight": 10.346404
      },
      {
       "Company": "ZOETIS INC",
-      "Weight": 9.818182
+      "Weight": 10.082847000000001
+     },
+     {
+      "Company": "FRESHPET INC",
+      "Weight": 9.594988
      },
      {
       "Company": "CHEWY INC - CLASS A",
-      "Weight": 9.061955
+      "Weight": 9.188533999999999
      },
      {
       "Company": "VIRBAC SA",
-      "Weight": 7.703182999999999
+      "Weight": 7.747107000000001
      },
      {
       "Company": "TRUPANION INC",
-      "Weight": 5.028986
+      "Weight": 5.098073
      },
      {
       "Company": "PETS AT HOME GROUP PLC",
-      "Weight": 4.6825730000000005
+      "Weight": 4.709607
      },
      {
       "Company": "PET VALU HOLDINGS LTD",
-      "Weight": 4.652807
-     },
-     {
-      "Company": "CVS GROUP PLC",
-      "Weight": 4.585087000000001
+      "Weight": 4.635171
      },
      {
       "Company": "NESTLE SA-REG",
-      "Weight": 4.5000789999999995
+      "Weight": 4.505779
+     },
+     {
+      "Company": "MERCK & CO. INC.",
+      "Weight": 4.419089
      }
     ]
    },
@@ -561,35 +561,35 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 65.323504
+      "Weight": 65.387934
      },
      {
       "Country": "United Kingdom",
-      "Weight": 9.330729
+      "Weight": 9.125365
      },
      {
       "Country": "France",
-      "Weight": 7.755605
+      "Weight": 7.799842
      },
      {
       "Country": "Canada",
-      "Weight": 4.684470999999999
+      "Weight": 4.666722999999999
      },
      {
       "Country": "Switzerland",
-      "Weight": 4.530704
+      "Weight": 4.53645
      },
      {
       "Country": "Sweden",
-      "Weight": 4.146534
+      "Weight": 4.227573
      },
      {
       "Country": "Japan",
-      "Weight": 2.287614
+      "Weight": 2.30649
      },
      {
       "Country": "Thailand",
-      "Weight": 1.9408390000000002
+      "Weight": 1.9496240000000002
      }
     ]
    },
@@ -598,35 +598,35 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 65.3235039308234
+      "Weight": 65.3879335699153
      },
      {
       "Currency": "GBP",
-      "Weight": 9.33072893880645
+      "Weight": 9.125365446378254
      },
      {
       "Currency": "EUR",
-      "Weight": 7.755605264007763
+      "Weight": 7.799841679850747
      },
      {
       "Currency": "CAD",
-      "Weight": 4.684470940076215
+      "Weight": 4.666722542863539
      },
      {
       "Currency": "CHF",
-      "Weight": 4.530703507494359
+      "Weight": 4.536450004620321
      },
      {
       "Currency": "SEK",
-      "Weight": 4.14653395662279
+      "Weight": 4.227573264905496
      },
      {
       "Currency": "JPY",
-      "Weight": 2.287614274545132
+      "Weight": 2.306489933608834
      },
      {
       "Currency": "THB",
-      "Weight": 1.9408391876238769
+      "Weight": 1.949623557857503
      }
     ]
    },
@@ -635,27 +635,27 @@
     "rows": [
      {
       "Sector": "Pharmaceuticals, Biotechnology",
-      "Weight": 22.490011995917527
-     },
-     {
-      "Sector": "Health Care Equipment & Servic",
-      "Weight": 21.651011042908845
+      "Weight": 22.782236910792523
      },
      {
       "Sector": "Consumer Discretionary Distrib",
-      "Weight": 21.39242305549378
+      "Weight": 21.536775750421576
+     },
+     {
+      "Sector": "Health Care Equipment & Servic",
+      "Weight": 21.5142316570557
      },
      {
       "Sector": "Food, Beverage & Tobacco",
-      "Weight": 17.614879386614046
+      "Weight": 17.37405979902826
      },
      {
       "Sector": "Household & Personal Products",
-      "Weight": 9.157818974767512
+      "Weight": 9.012693355356111
      },
      {
       "Sector": "Insurance",
-      "Weight": 7.017926560160969
+      "Weight": 7.103904665524757
      }
     ]
    }
