@@ -14,56 +14,56 @@
  ],
  "rows": [
   {
-   "Name": "MATERIALS SELECT SECTOR INDEX SWAP BANK OF AMERICA NA",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "28.1816521442",
-   "Market Value": "—",
-   "Shares Held": "9447",
-   "Exposure Value": "10518384.27"
-  },
-  {
    "Name": "MATERIALS SELECT SECTOR INDEX SWAP UBS AG",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "27.1226401286",
+   "Weight": "27.5914619822",
    "Market Value": "—",
    "Shares Held": "9092",
-   "Exposure Value": "10123123.72"
+   "Exposure Value": "9956467.36"
   },
   {
    "Name": "MATERIALS SELECT SECTOR INDEX SWAP SOCIETE GENERALE",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "26.1978690727",
+   "Weight": "26.6507060193",
    "Market Value": "—",
    "Shares Held": "8782",
-   "Exposure Value": "9777966.62"
+   "Exposure Value": "9616992.56"
   },
   {
    "Name": "MATERIALS SELECT SECTOR INDEX SWAP BNP PARIBAS",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "25.8816570343",
+   "Weight": "26.3290281740",
    "Market Value": "—",
    "Shares Held": "8676",
-   "Exposure Value": "9659945.16"
+   "Exposure Value": "9500914.08"
   },
   {
    "Name": "MATERIALS SELECT SECTOR INDEX SWAP GOLDMAN SACHS INTERNATIONAL",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "24.5601293641",
+   "Weight": "24.9846575561",
    "Market Value": "—",
    "Shares Held": "8233",
-   "Exposure Value": "9166704.53"
+   "Exposure Value": "9015793.64"
+  },
+  {
+   "Name": "MATERIALS SELECT SECTOR INDEX SWAP BANK OF AMERICA NA",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "24.7904369702",
+   "Market Value": "—",
+   "Shares Held": "8169",
+   "Exposure Value": "8945708.52"
   },
   {
    "Name": "LINDE PLC",
    "Ticker": "LIN",
    "Identifier": "BNZHB81",
-   "Weight": "9.1546116199",
-   "Market Value": "3416823.2",
+   "Weight": "9.3477170114",
+   "Market Value": "3373153.6",
    "Shares Held": "6460",
    "Exposure Value": "—"
   },
@@ -71,62 +71,62 @@
    "Name": "NEWMONT CORP",
    "Ticker": "NEM",
    "Identifier": "2636607",
-   "Weight": "4.5277141301",
-   "Market Value": "1689902.24",
+   "Weight": "4.6049068102",
+   "Market Value": "1661695.36",
    "Shares Held": "14768",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "VULCAN MATERIALS CO",
-   "Ticker": "VMC",
-   "Identifier": "2931205",
-   "Weight": "3.6977129701",
-   "Market Value": "1380116.6",
-   "Shares Held": "4724",
    "Exposure Value": "—"
   },
   {
    "Name": "ECOLAB INC",
    "Ticker": "ECL",
    "Identifier": "2304227",
-   "Weight": "3.6392215667",
-   "Market Value": "1358285.55",
+   "Weight": "3.7164021228",
+   "Market Value": "1341075.6",
    "Shares Held": "4335",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "VULCAN MATERIALS CO",
+   "Ticker": "VMC",
+   "Identifier": "2931205",
+   "Weight": "3.6782333606",
+   "Market Value": "1327302.28",
+   "Shares Held": "4724",
    "Exposure Value": "—"
   },
   {
    "Name": "SHERWIN-WILLIAMS CO/THE",
    "Ticker": "SHW",
    "Identifier": "2804211",
-   "Weight": "3.5760963559",
-   "Market Value": "1334725",
+   "Weight": "3.6759472232",
+   "Market Value": "1326477.32",
    "Shares Held": "3682",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "MARTIN MARIETTA MATERIALS",
-   "Ticker": "MLM",
-   "Identifier": "2572079",
-   "Weight": "3.4634374984",
-   "Market Value": "1292676.75",
-   "Shares Held": "2325",
    "Exposure Value": "—"
   },
   {
    "Name": "AIR PRODUCTS & CHEMICALS INC",
    "Ticker": "APD",
    "Identifier": "2011602",
-   "Weight": "3.4106231053",
-   "Market Value": "1272964.56",
+   "Weight": "3.4783615847",
+   "Market Value": "1255177.91",
    "Shares Held": "3997",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "MARTIN MARIETTA MATERIALS",
+   "Ticker": "MLM",
+   "Identifier": "2572079",
+   "Weight": "3.4707493203",
+   "Market Value": "1252431",
+   "Shares Held": "2325",
    "Exposure Value": "—"
   },
   {
    "Name": "CRH PLC",
    "Ticker": "CRH",
    "Identifier": "B01ZKD6",
-   "Weight": "3.4010000845",
-   "Market Value": "1269372.91",
+   "Weight": "3.4290881961",
+   "Market Value": "1237397.45",
    "Shares Held": "13213",
    "Exposure Value": "—"
   },
@@ -134,8 +134,8 @@
    "Name": "NUCOR CORP",
    "Ticker": "NUE",
    "Identifier": "2651086",
-   "Weight": "3.3635055759",
-   "Market Value": "1255378.64",
+   "Weight": "3.3824786330",
+   "Market Value": "1220578.24",
    "Shares Held": "4579",
    "Exposure Value": "—"
   },
@@ -143,44 +143,35 @@
    "Name": "STEEL DYNAMICS INC",
    "Ticker": "STLD",
    "Identifier": "2849472",
-   "Weight": "3.0608677399",
-   "Market Value": "1142423.55",
+   "Weight": "3.0551143755",
+   "Market Value": "1102447.8",
    "Shares Held": "4905",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FREEPORT-MCMORAN INC",
-   "Ticker": "FCX",
-   "Identifier": "2352118",
-   "Weight": "2.9145036467",
-   "Market Value": "1087795.32",
-   "Shares Held": "20122",
    "Exposure Value": "—"
   },
   {
    "Name": "PPG INDUSTRIES INC",
    "Ticker": "PPG",
    "Identifier": "2698470",
-   "Weight": "2.8933846305",
-   "Market Value": "1079912.96",
+   "Weight": "2.9528238320",
+   "Market Value": "1065535.93",
    "Shares Held": "8609",
    "Exposure Value": "—"
   },
   {
-   "Name": "SMURFIT WESTROCK PLC",
-   "Ticker": "SW",
-   "Identifier": "BRK49M5",
-   "Weight": "2.2871270574",
-   "Market Value": "853636.3",
-   "Shares Held": "20315",
+   "Name": "FREEPORT-MCMORAN INC",
+   "Ticker": "FCX",
+   "Identifier": "2352118",
+   "Weight": "2.9297505989",
+   "Market Value": "1057209.88",
+   "Shares Held": "20122",
    "Exposure Value": "—"
   },
   {
    "Name": "PACKAGING CORP OF AMERICA",
    "Ticker": "PKG",
    "Identifier": "2504566",
-   "Weight": "2.2741752776",
-   "Market Value": "848802.24",
+   "Weight": "2.3359458058",
+   "Market Value": "842933.52",
    "Shares Held": "3432",
    "Exposure Value": "—"
   },
@@ -188,17 +179,26 @@
    "Name": "INTL FLAVORS & FRAGRANCES",
    "Ticker": "IFF",
    "Identifier": "2464165",
-   "Weight": "2.2700337603",
-   "Market Value": "847256.48",
+   "Weight": "2.3268348433",
+   "Market Value": "839645.8",
    "Shares Held": "9884",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SMURFIT WESTROCK PLC",
+   "Ticker": "SW",
+   "Identifier": "BRK49M5",
+   "Weight": "2.3222566658",
+   "Market Value": "837993.75",
+   "Shares Held": "20315",
    "Exposure Value": "—"
   },
   {
    "Name": "DOW INC",
    "Ticker": "DOW",
    "Identifier": "BHXCF84",
-   "Weight": "2.2066875360",
-   "Market Value": "823613.44",
+   "Weight": "2.2304624681",
+   "Market Value": "804869.52",
    "Shares Held": "27976",
    "Exposure Value": "—"
   },
@@ -206,8 +206,8 @@
    "Name": "AMCOR PLC",
    "Ticker": "AMCR",
    "Identifier": "BV7DQ55",
-   "Weight": "2.1774753387",
-   "Market Value": "812710.42",
+   "Weight": "2.2194357127",
+   "Market Value": "800890.48",
    "Shares Held": "17909",
    "Exposure Value": "—"
   },
@@ -215,8 +215,8 @@
    "Name": "CF INDUSTRIES HOLDINGS INC",
    "Ticker": "CF",
    "Identifier": "B0G4K50",
-   "Weight": "1.8899009268",
-   "Market Value": "705377.53",
+   "Weight": "1.9133178789",
+   "Market Value": "690426.88",
    "Shares Held": "5863",
    "Exposure Value": "—"
   },
@@ -224,8 +224,8 @@
    "Name": "BALL CORP",
    "Ticker": "BALL",
    "Identifier": "2073022",
-   "Weight": "1.8386195082",
-   "Market Value": "686237.5",
+   "Weight": "1.8914824622",
+   "Market Value": "682547.5",
    "Shares Held": "10250",
    "Exposure Value": "—"
   },
@@ -233,35 +233,35 @@
    "Name": "INTERNATIONAL PAPER CO",
    "Ticker": "IP",
    "Identifier": "2465254",
-   "Weight": "1.7987525813",
-   "Market Value": "671357.76",
+   "Weight": "1.8218200622",
+   "Market Value": "657409.6",
    "Shares Held": "20512",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LYONDELLBASELL INDU-CL A",
-   "Ticker": "LYB",
-   "Identifier": "B3SPXZ3",
-   "Weight": "1.4849699493",
-   "Market Value": "554243.04",
-   "Shares Held": "10008",
    "Exposure Value": "—"
   },
   {
    "Name": "AVERY DENNISON CORP",
    "Ticker": "AVY",
    "Identifier": "2066408",
-   "Weight": "1.4656039297",
-   "Market Value": "547014.96",
+   "Weight": "1.5036159286",
+   "Market Value": "542584.62",
    "Shares Held": "2934",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LYONDELLBASELL INDU-CL A",
+   "Ticker": "LYB",
+   "Identifier": "B3SPXZ3",
+   "Weight": "1.4804553192",
+   "Market Value": "534227.04",
+   "Shares Held": "10008",
    "Exposure Value": "—"
   },
   {
    "Name": "ALBEMARLE CORP",
    "Ticker": "ALB",
    "Identifier": "2046853",
-   "Weight": "1.0385073305",
-   "Market Value": "387607.48",
+   "Weight": "1.0698329946",
+   "Market Value": "386052.66",
    "Shares Held": "4573",
    "Exposure Value": "—"
   },
@@ -269,27 +269,27 @@
    "Name": "MOSAIC CO/THE",
    "Ticker": "MOS",
    "Identifier": "B3NPHP6",
-   "Weight": "0.7063142427",
-   "Market Value": "263621.33",
+   "Weight": "0.7100769225",
+   "Market Value": "256233.53",
    "Shares Held": "12313",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "DUPONT DE NEMOURS INC",
-   "Ticker": "DD",
-   "Identifier": "BW60F13",
-   "Weight": "0.0004306132",
-   "Market Value": "160.72",
-   "Shares Held": "1",
    "Exposure Value": "—"
   },
   {
    "Name": "DS SMITH PLC ADR USD",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "0.0000000000",
-   "Market Value": "0",
-   "Shares Held": "7371.13",
+   "Weight": "0.1785283875",
+   "Market Value": "64422.54",
+   "Shares Held": "7371",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "DUPONT DE NEMOURS INC",
+   "Ticker": "DD",
+   "Identifier": "BW60F13",
+   "Weight": "0.0004363547",
+   "Market Value": "157.46",
+   "Shares Held": "1",
    "Exposure Value": "—"
   },
   {
@@ -297,8 +297,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "11741502.44",
-   "Shares Held": "11741502.44",
+   "Market Value": "10924442.77",
+   "Shares Held": "10924442.77",
    "Exposure Value": "—"
   }
  ]

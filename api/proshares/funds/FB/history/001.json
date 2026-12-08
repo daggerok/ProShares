@@ -2,7 +2,7 @@
  "ticker": "FB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 366,
+ "totalRows": 367,
  "headers": [
   "Date",
   "NAV",
@@ -2205,6 +2205,12 @@
    "NAV": "43.9723",
    "Shares Outstanding": "90000",
    "Total Net Assets": "3957550.9723"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "NAV": "43.9515",
+   "Shares Outstanding": "90000",
+   "Total Net Assets": "3955678.9515"
   }
  ]
 }

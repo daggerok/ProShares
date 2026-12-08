@@ -2,7 +2,7 @@
  "ticker": "EFO",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4406,
+ "totalRows": 4407,
  "headers": [
   "Date",
   "NAV",
@@ -2445,6 +2445,12 @@
    "NAV": "67.0995",
    "Shares Outstanding": "345000",
    "Total Net Assets": "23149327.5"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "NAV": "67.0355",
+   "Shares Outstanding": "345000",
+   "Total Net Assets": "23127247.5"
   }
  ]
 }

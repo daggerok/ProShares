@@ -2,7 +2,7 @@
  "ticker": "BOIL",
  "page": 1,
  "pageSize": 250,
- "totalRows": 3,
+ "totalRows": 4,
  "headers": [
   "Name",
   "Ticker",
@@ -17,10 +17,10 @@
    "Name": "NATURAL GAS FUTR JAN27",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "199.9687971217",
+   "Weight": "170.9079062731",
    "Market Value": "—",
-   "Shares Held": "16213",
-   "Exposure Value": "581073920"
+   "Shares Held": "14053",
+   "Exposure Value": "488622810"
   },
   {
    "Name": "PROSHARES GENIUS MNY MKT ETF",
@@ -29,15 +29,24 @@
    "Weight": "—",
    "Market Value": "—",
    "Shares Held": "945000",
-   "Exposure Value": "94594500"
+   "Exposure Value": "94613400"
+  },
+  {
+   "Name": "NATURAL GAS FUTR MAR27",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "29.0563245958",
+   "Market Value": "—",
+   "Shares Held": "3517",
+   "Exposure Value": "83071540"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "290582295.02",
-   "Shares Held": "290582295.02",
+   "Market Value": "285898306.67",
+   "Shares Held": "285898306.67",
    "Exposure Value": "—"
   }
  ]
