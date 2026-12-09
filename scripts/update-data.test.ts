@@ -1448,6 +1448,31 @@ describe('pipeline 5', () => {
     });
   });
 
+  test('a published sheet with a stray weight in fewer than half of its rows does not block a sheet without weights (review B6, IQMM)', async () => {
+    mockFeed();
+    await withRepo(async ({ mod, api, run }) => {
+      const feed = globalThis.fetch;
+      const serve = (csv: string) => { globalThis.fetch = (async (input: unknown, init?: RequestInit) => (String(input).endsWith('ByFund/NOBL-psdlyhld.csv') ? new Response(csv) : feed(String(input), init))) as unknown as typeof fetch; };
+      serve(holdingsCsvFor(['NOBL']));
+      await run({ tickers: ['NOBL'], holdingsPageSize: 250 });
+      // IQMM as published on 2026-10-28: 13 rows, every Weight '—' but one bill's 5.6140502443; here every NOBL row but the first
+      const page = path.join(api, 'funds', 'NOBL', 'holdings', '001.json');
+      const sheet = JSON.parse(readFileSync(page, 'utf8'));
+      sheet.rows = sheet.rows.map((row: Record<string, string>, i: number) => ({ ...row, Weight: i === 0 ? '5.6140502443' : '—' }));
+      writeFileSync(page, JSON.stringify(sheet));
+      expect([sheet.rows.length >= 3, holdingsWeightCount(sheet.headers, sheet.rows)]).toEqual([true, 0]);
+      serve(holdingsCsvFor(['NOBL']).replace(/,[\d.]+,$/gm, ',,'));
+      mod.HOLDINGS_GUARD_RELAX.NOBL = ['numeric', 'sum'];
+      try {
+        await run({ tickers: ['NOBL'], holdingsPageSize: 250 });
+        expect(process.exitCode ?? 0).toBe(0); // updated: before B6 "no row has a numeric weight, the published sheet had 1"
+        expect(JSON.parse(readFileSync(page, 'utf8')).rows.every((row: Record<string, string>) => row.Weight !== '5.6140502443')).toBe(true);
+      } finally {
+        delete mod.HOLDINGS_GUARD_RELAX.NOBL;
+      }
+    });
+  });
+
   test('NEW FUNDS announces a fund on its first successful publish, a failed new fund as not published yet (Q28)', async () => {
     const silent = (url: string): boolean => url === PERFORMANCE_URL || url === HOLDINGS_ALL_URL || /ByFund\/NOBL-|fund=NOBL&/.test(url);
     await withRepo(async ({ api, run }) => {

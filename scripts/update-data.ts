@@ -3072,9 +3072,12 @@ export async function main(config?: UpdaterConfig): Promise<void> {
       // A renamed page id or column empties a whole value set while every source still answers: never publish that over good data.
       if (previous) {
         const lost = lostValueSets(previous, artifacts.entry);
+        // the published sheet counts as weighted only when at least half of its rows carry a weight (holdingsWeightCount of the
+        // shared guard; review B6: IQMM's money market sheet has one stray weight in 13 rows and failed every run from 2026-10-28)
+        const weighted = await firstPublishedRows(directory, previousMeta?.holdings);
         if (
           artifacts.holdingsRows.length && !hasNumericWeight(artifacts.holdingsRows) &&
-          hasNumericWeight(await firstPublishedRows(directory, previousMeta?.holdings))
+          weighted.length > 0 && holdingsWeightCount(Object.keys(weighted[0]), weighted) > 0
         ) lost.push('holdings weights');
         if (lost.length) throw new Error(`${lost.join(', ')} turned all-null (renamed page id or column?) - kept the published fund`);
       }
@@ -3214,7 +3217,8 @@ if (import.meta.main) {
  * 50..150 and the sheet keeps >= 50% of the previously published rows. `relax` switches off the checks a fund
  * legitimately fails: 'numeric' and 'sum' (geared, inverse, futures, look-through, top-N lists) and 'count'. No relax lets
  * a sheet without a single numeric weight replace a published sheet that had numeric weights (`previousWeights`: how many
- * rows of the published sheet carry a numeric weight, see holdingsWeightCount; open-items etfs Q24).
+ * rows of the published sheet carry a numeric weight, see holdingsWeightCount, which counts them only when they are at least
+ * half of its rows; open-items etfs Q24, review B6).
  * Rows are arrays in header order or objects keyed by the header text. A fund in the brand's CLOSED_FUNDS never reaches the guard.
  */
 export function holdingsGuard(headers: ReadonlyArray<string>, rows: ReadonlyArray<unknown>, previousRows: number | null | undefined, relax: ReadonlyArray<string> = [], previousWeights: number | null = null): string | null {
@@ -3236,13 +3240,19 @@ export function holdingsGuard(headers: ReadonlyArray<string>, rows: ReadonlyArra
   return null;
 }
 
-/** How many rows carry a numeric weight (Weight, Weight (%) or Market Weight column), 0 without such a column: pass it for the published sheet as holdingsGuard's previousWeights. */
+/**
+ * How many rows carry a numeric weight (Weight, Weight (%) or Market Weight column): pass it for the published sheet as
+ * holdingsGuard's previousWeights. 0 without such a column and when fewer than half of the rows carry one: a stray weight in a
+ * sheet that has none by design (ProShares IQMM, a money market fund: 1 of 13 rows, failed every run from 2026-10-28; review
+ * B6) is no weighted sheet the next one must match.
+ */
 export function holdingsWeightCount(headers: ReadonlyArray<string>, rows: ReadonlyArray<unknown>): number {
   const names = headers.map((header) => String(header).trim().toLowerCase());
   let weightAt = names.indexOf('weight');
   if (weightAt < 0) weightAt = names.indexOf('weight (%)');
   if (weightAt < 0) weightAt = names.indexOf('market weight');
-  return weightAt < 0 ? 0 : holdingsGuardWeights(headers, rows, weightAt).count;
+  const count = weightAt < 0 ? 0 : holdingsGuardWeights(headers, rows, weightAt).count;
+  return count * 2 >= rows.length ? count : 0;
 }
 
 /** Count and sum of the numeric weights in column weightAt; rows are arrays in header order or objects keyed by the header text. */
