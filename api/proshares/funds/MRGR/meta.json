@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/MRGR-psdlyhld.csv, as of Dec 08 2026)",
   "historySource": "official ProShares NAV history file (ByFund/MRGR-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-09T06:43:42Z",
+  "catalogReadAt": "2026-12-09T17:11:39Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -685,31 +685,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 62.613406999999995
+      "Weight": 60.957282
      },
      {
       "Country": "United Kingdom",
-      "Weight": 16.326978
+      "Weight": 15.895129999999998
      },
      {
       "Country": "Other",
-      "Weight": 5.430185
+      "Weight": 7.931556
      },
      {
       "Country": "Canada",
-      "Weight": 5.396095
+      "Weight": 5.253368
      },
      {
       "Country": "Australia",
-      "Weight": 5.137032
+      "Weight": 5.001157
      },
      {
       "Country": "Norway",
-      "Weight": 2.642001
+      "Weight": 2.57212
      },
      {
       "Country": "Germany",
-      "Weight": 2.454303
+      "Weight": 2.389387
      }
     ]
    },
@@ -718,31 +718,31 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 68.02769272117133
+      "Weight": 66.22836071553942
      },
      {
       "Currency": "GBP",
-      "Weight": 10.642520868545587
+      "Weight": 10.36102626460733
      },
      {
       "Currency": "Other",
-      "Weight": 5.430184546323639
+      "Weight": 7.931555516083804
      },
      {
       "Currency": "EUR",
-      "Weight": 5.390874753209194
+      "Weight": 5.24828615298193
      },
      {
       "Currency": "AUD",
-      "Weight": 5.137031595764645
+      "Weight": 5.0011571453097785
      },
      {
       "Currency": "CAD",
-      "Weight": 2.729694105950346
+      "Weight": 2.657493715580607
      },
      {
       "Currency": "NOK",
-      "Weight": 2.6420014090352595
+      "Weight": 2.5721204898971295
      }
     ]
    }
