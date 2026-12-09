@@ -2,239 +2,277 @@
  "ticker": "PAWZ",
  "page": 1,
  "pageSize": 250,
- "totalRows": 28,
+ "totalRows": 29,
  "headers": [
   "Name",
   "Ticker",
   "Identifier",
   "Weight",
   "Market Value",
-  "Shares Held"
+  "Shares Held",
+  "Exposure Value"
  ],
  "rows": [
+  {
+   "Name": "UNITED KINGDOM POUND CURRENCY CONTRACT - USD",
+   "Ticker": "-",
+   "Identifier": "GBP/USD",
+   "Weight": "-0.0322635499",
+   "Market Value": "—",
+   "Shares Held": "-8500",
+   "Exposure Value": "-11064.45"
+  },
   {
    "Name": "IDEXX LABORATORIES INC",
    "Ticker": "IDXX",
    "Identifier": "2459202",
-   "Weight": "10.3464040194",
-   "Market Value": "3544486.92",
-   "Shares Held": "4934"
+   "Weight": "10.3922863640",
+   "Market Value": "3563926.88",
+   "Shares Held": "4934",
+   "Exposure Value": "—"
   },
   {
    "Name": "ZOETIS INC",
    "Ticker": "ZTS",
    "Identifier": "B95WG16",
-   "Weight": "10.0828472539",
-   "Market Value": "3454197.24",
-   "Shares Held": "41457"
+   "Weight": "10.1521040931",
+   "Market Value": "3481558.86",
+   "Shares Held": "41457",
+   "Exposure Value": "—"
   },
   {
    "Name": "FRESHPET INC",
    "Ticker": "FRPT",
    "Identifier": "BS7K7M9",
-   "Weight": "9.5949883201",
-   "Market Value": "3287065.78",
-   "Shares Held": "51473"
+   "Weight": "9.5039185873",
+   "Market Value": "3259270.36",
+   "Shares Held": "51473",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHEWY INC - CLASS A",
    "Ticker": "CHWY",
    "Identifier": "BJLFHW7",
-   "Weight": "9.1885338917",
-   "Market Value": "3147822",
-   "Shares Held": "154305"
+   "Weight": "9.2554302191",
+   "Market Value": "3174053.85",
+   "Shares Held": "154305",
+   "Exposure Value": "—"
   },
   {
    "Name": "VIRBAC SA",
    "Ticker": "-",
    "Identifier": "7399369",
-   "Weight": "7.7471071170",
-   "Market Value": "2654015.81",
-   "Shares Held": "6598"
+   "Weight": "7.7462678798",
+   "Market Value": "2656502.27",
+   "Shares Held": "6598",
+   "Exposure Value": "—"
   },
   {
    "Name": "TRUPANION INC",
    "Ticker": "TRUP",
    "Identifier": "BP3YM85",
-   "Weight": "5.0980726237",
-   "Market Value": "1746505.52",
-   "Shares Held": "45352"
+   "Weight": "5.1416797191",
+   "Market Value": "1763285.76",
+   "Shares Held": "45352",
+   "Exposure Value": "—"
   },
   {
    "Name": "PETS AT HOME GROUP PLC",
    "Ticker": "-",
    "Identifier": "BJ62K68",
-   "Weight": "4.7096071978",
-   "Market Value": "1613424.44",
-   "Shares Held": "436782"
+   "Weight": "4.6752739607",
+   "Market Value": "1603336.74",
+   "Shares Held": "436782",
+   "Exposure Value": "—"
   },
   {
    "Name": "PET VALU HOLDINGS LTD",
    "Ticker": "-",
    "Identifier": "BKY8LF1",
-   "Weight": "4.6351709315",
-   "Market Value": "1587923.95",
-   "Shares Held": "97608"
+   "Weight": "4.6320032841",
+   "Market Value": "1588497.51",
+   "Shares Held": "97608",
+   "Exposure Value": "—"
   },
   {
    "Name": "NESTLE SA-REG",
    "Ticker": "-",
    "Identifier": "7123870",
-   "Weight": "4.5057791631",
-   "Market Value": "1543596.72",
-   "Shares Held": "14941"
+   "Weight": "4.4595784776",
+   "Market Value": "1529366.21",
+   "Shares Held": "14941",
+   "Exposure Value": "—"
   },
   {
    "Name": "MERCK & CO. INC.",
    "Ticker": "MRK",
    "Identifier": "2778844",
-   "Weight": "4.4190886460",
-   "Market Value": "1513898.15",
-   "Shares Held": "10583"
+   "Weight": "4.4391618814",
+   "Market Value": "1522364.55",
+   "Shares Held": "10583",
+   "Exposure Value": "—"
   },
   {
    "Name": "CVS GROUP PLC",
    "Ticker": "-",
    "Identifier": "B286382",
-   "Weight": "4.3540618479",
-   "Market Value": "1491621.17",
-   "Shares Held": "83768"
+   "Weight": "4.3719387677",
+   "Market Value": "1499311.08",
+   "Shares Held": "83768",
+   "Exposure Value": "—"
   },
   {
    "Name": "VIMIAN GROUP AB",
    "Ticker": "-",
    "Identifier": "BNKCRG1",
-   "Weight": "4.1989907325",
-   "Market Value": "1438496.67",
-   "Shares Held": "327801"
+   "Weight": "4.1630485348",
+   "Market Value": "1427674.34",
+   "Shares Held": "327801",
+   "Exposure Value": "—"
   },
   {
    "Name": "OIL-DRI CORP OF AMERICA",
    "Ticker": "ODC",
    "Identifier": "2657794",
-   "Weight": "3.9406297228",
-   "Market Value": "1349986.96",
-   "Shares Held": "20846"
+   "Weight": "3.9511035368",
+   "Market Value": "1354990",
+   "Shares Held": "20846",
+   "Exposure Value": "—"
   },
   {
    "Name": "COLGATE-PALMOLIVE CO",
    "Ticker": "CL",
    "Identifier": "2209106",
-   "Weight": "3.0118493244",
-   "Market Value": "1031803.95",
-   "Shares Held": "10455"
+   "Weight": "3.0196794069",
+   "Market Value": "1035567.75",
+   "Shares Held": "10455",
+   "Exposure Value": "—"
   },
   {
    "Name": "CENCORA INC",
    "Ticker": "COR",
    "Identifier": "2795393",
-   "Weight": "2.6147750573",
-   "Market Value": "895773.64",
-   "Shares Held": "2503"
+   "Weight": "2.6520413226",
+   "Market Value": "909490.08",
+   "Shares Held": "2503",
+   "Exposure Value": "—"
   },
   {
    "Name": "PETCO HEALTH AND WELLNESS CO",
    "Ticker": "WOOF",
    "Identifier": "BNRQM83",
-   "Weight": "2.2952771557",
-   "Market Value": "786319.56",
-   "Shares Held": "318348"
+   "Weight": "2.2000512208",
+   "Market Value": "754484.76",
+   "Shares Held": "318348",
+   "Exposure Value": "—"
   },
   {
    "Name": "ANICOM HOLDINGS INC",
    "Ticker": "-",
    "Identifier": "B3PQXL5",
-   "Weight": "2.0058320418",
-   "Market Value": "687161.01",
-   "Shares Held": "109001"
+   "Weight": "1.9867047808",
+   "Market Value": "681319.81",
+   "Shares Held": "109001",
+   "Exposure Value": "—"
   },
   {
    "Name": "I-TAIL CORP PCL-NVDR",
    "Ticker": "-",
    "Identifier": "BN72NR7",
-   "Weight": "1.9364421947",
-   "Market Value": "663389.33",
-   "Shares Held": "1269757"
+   "Weight": "1.9399473389",
+   "Market Value": "665284.83",
+   "Shares Held": "1269757",
+   "Exposure Value": "—"
   },
   {
    "Name": "CENTRAL GARDEN & PET CO",
    "Ticker": "CENT",
    "Identifier": "2183868",
-   "Weight": "1.7258978609",
-   "Market Value": "591260.73",
-   "Shares Held": "16707"
+   "Weight": "1.7406594373",
+   "Market Value": "596941.11",
+   "Shares Held": "16707",
+   "Exposure Value": "—"
   },
   {
    "Name": "TRACTOR SUPPLY COMPANY",
    "Ticker": "TSCO",
    "Identifier": "2900335",
-   "Weight": "0.6915723096",
-   "Market Value": "236919.9",
-   "Shares Held": "6810"
+   "Weight": "0.6944245474",
+   "Market Value": "238145.7",
+   "Shares Held": "6810",
+   "Exposure Value": "—"
   },
   {
    "Name": "GENERAL MILLS INC",
    "Ticker": "GIS",
    "Identifier": "2367026",
-   "Weight": "0.6798323305",
-   "Market Value": "232898",
-   "Shares Held": "7015"
+   "Weight": "0.6693037998",
+   "Market Value": "229530.8",
+   "Shares Held": "7015",
+   "Exposure Value": "—"
   },
   {
    "Name": "JM SMUCKER CO/THE",
    "Ticker": "SJM",
    "Identifier": "2951452",
-   "Weight": "0.5428785374",
-   "Market Value": "185980.16",
-   "Shares Held": "1376"
+   "Weight": "0.5431141275",
+   "Market Value": "186255.36",
+   "Shares Held": "1376",
+   "Exposure Value": "—"
   },
   {
    "Name": "ELANCO ANIMAL HEALTH INC",
    "Ticker": "ELAN",
    "Identifier": "BF5L3T2",
-   "Weight": "0.5331938939",
-   "Market Value": "182662.38",
-   "Shares Held": "6519"
+   "Weight": "0.5377696009",
+   "Market Value": "184422.51",
+   "Shares Held": "6519",
+   "Exposure Value": "—"
   },
   {
    "Name": "UNICHARM CORP",
    "Ticker": "-",
    "Identifier": "6911485",
-   "Weight": "0.2684494986",
-   "Market Value": "91965.84",
-   "Shares Held": "13537"
+   "Weight": "0.2633034537",
+   "Market Value": "90297.19",
+   "Shares Held": "13537",
+   "Exposure Value": "—"
   },
   {
    "Name": "POST HOLDINGS INC",
    "Ticker": "POST",
    "Identifier": "B6T0518",
-   "Weight": "0.1141392532",
-   "Market Value": "39102",
-   "Shares Held": "490"
+   "Weight": "0.1129484498",
+   "Market Value": "38734.5",
+   "Shares Held": "490",
+   "Exposure Value": "—"
   },
   {
    "Name": "SPECTRUM BRANDS HOLDINGS INC",
    "Ticker": "SPB",
    "Identifier": "BDRYFB1",
-   "Weight": "0.0658669485",
-   "Market Value": "22564.8",
-   "Shares Held": "288"
+   "Weight": "0.0663440377",
+   "Market Value": "22752",
+   "Shares Held": "288",
+   "Exposure Value": "—"
   },
   {
    "Name": "ARATA CORP",
    "Ticker": "-",
    "Identifier": "6517515",
-   "Weight": "0.0166142641",
-   "Market Value": "5691.74",
-   "Shares Held": "356"
+   "Weight": "0.0165863593",
+   "Market Value": "5688.12",
+   "Shares Held": "356",
+   "Exposure Value": "—"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "231618.64",
-   "Shares Held": "231618.64"
+   "Market Value": "230910.45",
+   "Shares Held": "230910.45",
+   "Exposure Value": "—"
   }
  ]
 }

@@ -2,439 +2,502 @@
  "ticker": "ION",
  "page": 1,
  "pageSize": 250,
- "totalRows": 53,
+ "totalRows": 54,
  "headers": [
   "Name",
   "Ticker",
   "Identifier",
   "Weight",
   "Market Value",
-  "Shares Held"
+  "Shares Held",
+  "Exposure Value"
  ],
  "rows": [
+  {
+   "Name": "JAPAN YEN CURRENCY CONTRACT - USD",
+   "Ticker": "-",
+   "Identifier": "JPY/USD",
+   "Weight": "-0.1592251038",
+   "Market Value": "—",
+   "Shares Held": "-1992000",
+   "Exposure Value": "-12389.22"
+  },
   {
    "Name": "PACIFIC METALS CO LTD",
    "Ticker": "-",
    "Identifier": "6666343",
-   "Weight": "4.4084391022",
-   "Market Value": "342619.55",
-   "Shares Held": "25078"
+   "Weight": "4.4300356517",
+   "Market Value": "344698.7",
+   "Shares Held": "25078",
+   "Exposure Value": "—"
   },
   {
    "Name": "AFRICAN RAINBOW MINERALS LTD",
    "Ticker": "-",
    "Identifier": "6041122",
-   "Weight": "3.8430378381",
-   "Market Value": "298677.12",
-   "Shares Held": "34482"
+   "Weight": "3.7710715964",
+   "Market Value": "293425.06",
+   "Shares Held": "34482",
+   "Exposure Value": "—"
   },
   {
    "Name": "VALE INDONESIA TBK",
    "Ticker": "-",
    "Identifier": "B0217K9",
-   "Weight": "3.6930527950",
-   "Market Value": "287020.43",
-   "Shares Held": "1461737"
+   "Weight": "3.6498724581",
+   "Market Value": "283994.62",
+   "Shares Held": "1461737",
+   "Exposure Value": "—"
   },
   {
    "Name": "IGO LTD",
    "Ticker": "-",
    "Identifier": "6439567",
-   "Weight": "3.5550789692",
-   "Market Value": "276297.24",
-   "Shares Held": "84797"
-  },
-  {
-   "Name": "QINGHAI SALT LAKE INDUSTRY-A",
-   "Ticker": "-",
-   "Identifier": "BD5CNB3",
-   "Weight": "3.3008763176",
-   "Market Value": "256540.86",
-   "Shares Held": "74600"
+   "Weight": "3.5068389579",
+   "Market Value": "272865.26",
+   "Shares Held": "84797",
+   "Exposure Value": "—"
   },
   {
    "Name": "TIBET MINERAL DEVELOPMENT-A",
    "Ticker": "-",
    "Identifier": "BD580M1",
-   "Weight": "3.2975750663",
-   "Market Value": "256284.29",
-   "Shares Held": "107700"
+   "Weight": "3.4228286119",
+   "Market Value": "266328.46",
+   "Shares Held": "107700",
+   "Exposure Value": "—"
   },
   {
-   "Name": "ALBEMARLE CORP",
-   "Ticker": "ALB",
-   "Identifier": "2046853",
-   "Weight": "3.2814725722",
-   "Market Value": "255032.82",
-   "Shares Held": "3021"
-  },
-  {
-   "Name": "QUIMICA Y MINERA CHIL-SP ADR",
-   "Ticker": "SQM",
-   "Identifier": "2771122",
-   "Weight": "3.0841293640",
-   "Market Value": "239695.5",
-   "Shares Held": "4975"
+   "Name": "QINGHAI SALT LAKE INDUSTRY-A",
+   "Ticker": "-",
+   "Identifier": "BD5CNB3",
+   "Weight": "3.4054356120",
+   "Market Value": "264975.12",
+   "Shares Held": "74600",
+   "Exposure Value": "—"
   },
   {
    "Name": "YOUNGY CO LTD-A",
    "Ticker": "-",
    "Identifier": "BD5CQT2",
-   "Weight": "3.0422474648",
-   "Market Value": "236440.48",
-   "Shares Held": "38700"
+   "Weight": "3.1493663764",
+   "Market Value": "245050.51",
+   "Shares Held": "38700",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ALBEMARLE CORP",
+   "Ticker": "ALB",
+   "Identifier": "2046853",
+   "Weight": "3.0947894679",
+   "Market Value": "240803.91",
+   "Shares Held": "3021",
+   "Exposure Value": "—"
   },
   {
    "Name": "TIANQI LITHIUM CORP-A",
    "Ticker": "-",
    "Identifier": "BD5CKH8",
-   "Weight": "3.0156757182",
-   "Market Value": "234375.35",
-   "Shares Held": "49200"
+   "Weight": "3.0779858565",
+   "Market Value": "239496.43",
+   "Shares Held": "49200",
+   "Exposure Value": "—"
   },
   {
-   "Name": "LIONTOWN LTD",
-   "Ticker": "-",
-   "Identifier": "B1J89V5",
-   "Weight": "2.9651162774",
-   "Market Value": "230445.92",
-   "Shares Held": "636525"
+   "Name": "QUIMICA Y MINERA CHIL-SP ADR",
+   "Ticker": "SQM",
+   "Identifier": "2771122",
+   "Weight": "2.9948670473",
+   "Market Value": "233029",
+   "Shares Held": "4975",
+   "Exposure Value": "—"
   },
   {
    "Name": "ZANGGE MINING CO LTD-A",
    "Ticker": "-",
    "Identifier": "BQ3RQ45",
-   "Weight": "2.9135509052",
-   "Market Value": "226438.31",
-   "Shares Held": "24500"
+   "Weight": "2.9635429657",
+   "Market Value": "230591.69",
+   "Shares Held": "24500",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LIONTOWN LTD",
+   "Ticker": "-",
+   "Identifier": "B1J89V5",
+   "Weight": "2.7992731028",
+   "Market Value": "217809.94",
+   "Shares Held": "636525",
+   "Exposure Value": "—"
   },
   {
    "Name": "PLS GROUP LTD",
    "Ticker": "-",
    "Identifier": "B2368L5",
-   "Weight": "2.8305849811",
-   "Market Value": "219990.28",
-   "Shares Held": "126115"
+   "Weight": "2.6771144411",
+   "Market Value": "208304.84",
+   "Shares Held": "126115",
+   "Exposure Value": "—"
   },
   {
    "Name": "MINERAL RESOURCES LTD",
    "Ticker": "-",
    "Identifier": "B17ZL56",
-   "Weight": "2.6880367279",
-   "Market Value": "208911.57",
-   "Shares Held": "7535"
+   "Weight": "2.6382142889",
+   "Market Value": "205278.04",
+   "Shares Held": "7535",
+   "Exposure Value": "—"
   },
   {
    "Name": "ELEVRA LITHIUM LTD",
    "Ticker": "-",
    "Identifier": "BVBM1M0",
-   "Weight": "2.5805250736",
-   "Market Value": "200555.87",
-   "Shares Held": "98284"
+   "Weight": "2.4437491274",
+   "Market Value": "190146.81",
+   "Shares Held": "98284",
+   "Exposure Value": "—"
   },
   {
    "Name": "ANTAM PERSERO TBK PT",
    "Ticker": "-",
    "Identifier": "6053859",
-   "Weight": "2.4636993539",
-   "Market Value": "191476.29",
-   "Shares Held": "1257247"
+   "Weight": "2.4270007792",
+   "Market Value": "188843.63",
+   "Shares Held": "1257247",
+   "Exposure Value": "—"
   },
   {
    "Name": "VALTERRA PLATINUM LIMITED",
    "Ticker": "-",
    "Identifier": "6761000",
-   "Weight": "2.3731696439",
-   "Market Value": "184440.41",
-   "Shares Held": "2661"
+   "Weight": "2.3605042410",
+   "Market Value": "183669.57",
+   "Shares Held": "2661",
+   "Exposure Value": "—"
   },
   {
    "Name": "GANFENG LITHIUM GROUP CO L-H",
    "Ticker": "-",
    "Identifier": "BZ9NS11",
-   "Weight": "2.3172421475",
-   "Market Value": "180093.78",
-   "Shares Held": "73525"
+   "Weight": "2.3551622173",
+   "Market Value": "183253.91",
+   "Shares Held": "73525",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHENGXIN LITHIUM GROUP CO-A",
    "Ticker": "-",
    "Identifier": "BFCCQ55",
-   "Weight": "2.1833484042",
-   "Market Value": "169687.69",
-   "Shares Held": "67000"
+   "Weight": "2.2519344147",
+   "Market Value": "175221.81",
+   "Shares Held": "67000",
+   "Exposure Value": "—"
   },
   {
    "Name": "SICHUAN YAHUA INDUSTRIAL-A",
    "Ticker": "-",
    "Identifier": "BD5LSZ9",
-   "Weight": "2.1316952800",
-   "Market Value": "165673.26",
-   "Shares Held": "100200"
+   "Weight": "2.2387789457",
+   "Market Value": "174198.19",
+   "Shares Held": "100200",
+   "Exposure Value": "—"
   },
   {
    "Name": "PT TIMAH (PERSERO) TBK",
    "Ticker": "-",
    "Identifier": "6875730",
-   "Weight": "2.1194431949",
-   "Market Value": "164721.04",
-   "Shares Held": "937584"
+   "Weight": "2.1181315397",
+   "Market Value": "164810.68",
+   "Shares Held": "937584",
+   "Exposure Value": "—"
   },
   {
    "Name": "FIRST QUANTUM MINERALS LTD",
    "Ticker": "-",
    "Identifier": "2347608",
-   "Weight": "2.0123206346",
-   "Market Value": "156395.58",
-   "Shares Held": "8121"
-  },
-  {
-   "Name": "SIGMA LITHIUM CORP",
-   "Ticker": "SGML",
-   "Identifier": "BNM4ZD8",
-   "Weight": "1.9661100651",
-   "Market Value": "152804.14",
-   "Shares Held": "38393"
-  },
-  {
-   "Name": "AMG CRITICAL MATERIALS N.V.",
-   "Ticker": "-",
-   "Identifier": "B1Z95S1",
-   "Weight": "1.9479411527",
-   "Market Value": "151392.07",
-   "Shares Held": "6471"
-  },
-  {
-   "Name": "ERAMET",
-   "Ticker": "-",
-   "Identifier": "4017017",
-   "Weight": "1.9307968286",
-   "Market Value": "150059.63",
-   "Shares Held": "8153"
+   "Weight": "2.0830852888",
+   "Market Value": "162083.75",
+   "Shares Held": "8121",
+   "Exposure Value": "—"
   },
   {
    "Name": "CMOC GROUP LTD-H",
    "Ticker": "-",
    "Identifier": "B1VRCG6",
-   "Weight": "1.9208035214",
-   "Market Value": "149282.96",
-   "Shares Held": "108594"
+   "Weight": "1.9851668661",
+   "Market Value": "154464.77",
+   "Shares Held": "108594",
+   "Exposure Value": "—"
   },
   {
-   "Name": "VALE SA-SP ADR",
-   "Ticker": "VALE",
-   "Identifier": "2857334",
-   "Weight": "1.8233699670",
-   "Market Value": "141710.52",
-   "Shares Held": "13866"
+   "Name": "SIGMA LITHIUM CORP",
+   "Ticker": "SGML",
+   "Identifier": "BNM4ZD8",
+   "Weight": "1.9243507423",
+   "Market Value": "149732.7",
+   "Shares Held": "38393",
+   "Exposure Value": "—"
   },
   {
-   "Name": "ANGLO AMERICAN PLC",
+   "Name": "AMG CRITICAL MATERIALS N.V.",
    "Ticker": "-",
-   "Identifier": "BTK05J6",
-   "Weight": "1.8230926860",
-   "Market Value": "141688.97",
-   "Shares Held": "3104"
+   "Identifier": "B1Z95S1",
+   "Weight": "1.9141440148",
+   "Market Value": "148938.52",
+   "Shares Held": "6471",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ERAMET",
+   "Ticker": "-",
+   "Identifier": "4017017",
+   "Weight": "1.8935943295",
+   "Market Value": "147339.56",
+   "Shares Held": "8153",
+   "Exposure Value": "—"
   },
   {
    "Name": "XIZANG ZHUFENG RESOURCES-A",
    "Ticker": "-",
    "Identifier": "BFB4HB5",
-   "Weight": "1.7938743543",
-   "Market Value": "139418.15",
-   "Shares Held": "97300"
+   "Weight": "1.8816205932",
+   "Market Value": "146407.89",
+   "Shares Held": "97300",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ANGLO AMERICAN PLC",
+   "Ticker": "-",
+   "Identifier": "BTK05J6",
+   "Weight": "1.8392838411",
+   "Market Value": "143113.69",
+   "Shares Held": "3104",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "VALE SA-SP ADR",
+   "Ticker": "VALE",
+   "Identifier": "2857334",
+   "Weight": "1.8194683852",
+   "Market Value": "141571.86",
+   "Shares Held": "13866",
+   "Exposure Value": "—"
   },
   {
    "Name": "LUNDIN MINING CORP",
    "Ticker": "-",
    "Identifier": "2866857",
-   "Weight": "1.7921256188",
-   "Market Value": "139282.24",
-   "Shares Held": "7630"
-  },
-  {
-   "Name": "NORTHAM PLATINUM HOLDINGS LT",
-   "Ticker": "-",
-   "Identifier": "BMZ1NS0",
-   "Weight": "1.7760145039",
-   "Market Value": "138030.1",
-   "Shares Held": "9300"
-  },
-  {
-   "Name": "XINJIANG XINXIN MINING IND-H",
-   "Ticker": "-",
-   "Identifier": "B24FHB4",
-   "Weight": "1.7286384539",
-   "Market Value": "134348.08",
-   "Shares Held": "701700"
+   "Weight": "1.8160669995",
+   "Market Value": "141307.2",
+   "Shares Held": "7630",
+   "Exposure Value": "—"
   },
   {
    "Name": "ZHEJIANG HUAYOU COBALT CO -A",
    "Ticker": "-",
    "Identifier": "BFF5BV2",
-   "Weight": "1.7204930857",
-   "Market Value": "133715.03",
-   "Shares Held": "27600"
+   "Weight": "1.7803677432",
+   "Market Value": "138529.46",
+   "Shares Held": "27600",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NORTHAM PLATINUM HOLDINGS LT",
+   "Ticker": "-",
+   "Identifier": "BMZ1NS0",
+   "Weight": "1.7703816829",
+   "Market Value": "137752.45",
+   "Shares Held": "9300",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "XINJIANG XINXIN MINING IND-H",
+   "Ticker": "-",
+   "Identifier": "B24FHB4",
+   "Weight": "1.7560113230",
+   "Market Value": "136634.3",
+   "Shares Held": "701700",
+   "Exposure Value": "—"
   },
   {
    "Name": "IMPALA PLATINUM HOLDINGS LTD",
    "Ticker": "-",
    "Identifier": "B1FFT76",
-   "Weight": "1.6467193778",
-   "Market Value": "127981.41",
-   "Shares Held": "11725"
+   "Weight": "1.6332840930",
+   "Market Value": "127084.96",
+   "Shares Held": "11725",
+   "Exposure Value": "—"
   },
   {
    "Name": "SINOMINE RESOURCE GROUP CO-A",
    "Ticker": "-",
    "Identifier": "BNR4M32",
-   "Weight": "1.5246681674",
-   "Market Value": "118495.71",
-   "Shares Held": "25200"
+   "Weight": "1.5954593883",
+   "Market Value": "124141.84",
+   "Shares Held": "25200",
+   "Exposure Value": "—"
   },
   {
    "Name": "BOLIDEN AB",
    "Ticker": "-",
    "Identifier": "BPYTZ57",
-   "Weight": "1.3505915943",
-   "Market Value": "104966.65",
-   "Shares Held": "2178"
+   "Weight": "1.2835200853",
+   "Market Value": "99870.01",
+   "Shares Held": "2178",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHINA NONFERROUS MINING CORP",
    "Ticker": "-",
    "Identifier": "B890GY2",
-   "Weight": "1.2397443343",
-   "Market Value": "96351.71",
-   "Shares Held": "76481"
+   "Weight": "1.2563007743",
+   "Market Value": "97752.09",
+   "Shares Held": "76481",
+   "Exposure Value": "—"
   },
   {
    "Name": "SIBANYE STILLWATER LTD",
    "Ticker": "-",
    "Identifier": "BL0L913",
-   "Weight": "1.1548966313",
-   "Market Value": "89757.43",
-   "Shares Held": "40928"
+   "Weight": "1.1454451079",
+   "Market Value": "89126.47",
+   "Shares Held": "40928",
+   "Exposure Value": "—"
   },
   {
    "Name": "HAINAN MINING CO LTD-A",
    "Ticker": "-",
    "Identifier": "BZ0D1Z5",
-   "Weight": "1.0868942265",
-   "Market Value": "84472.35",
-   "Shares Held": "80200"
+   "Weight": "1.1323060892",
+   "Market Value": "88104.13",
+   "Shares Held": "80200",
+   "Exposure Value": "—"
   },
   {
    "Name": "GLENCORE PLC",
    "Ticker": "-",
    "Identifier": "B4T3BW6",
-   "Weight": "0.9684758465",
-   "Market Value": "75268.99",
-   "Shares Held": "12152"
+   "Weight": "0.9846582403",
+   "Market Value": "76615.73",
+   "Shares Held": "12152",
+   "Exposure Value": "—"
   },
   {
    "Name": "RIO TINTO PLC",
    "Ticker": "-",
    "Identifier": "0718875",
-   "Weight": "0.9258734029",
-   "Market Value": "71957.97",
-   "Shares Held": "903"
+   "Weight": "0.9246738920",
+   "Market Value": "71948.38",
+   "Shares Held": "903",
+   "Exposure Value": "—"
   },
   {
    "Name": "IVANHOE MINES LTD-CL A",
    "Ticker": "-",
    "Identifier": "BD73C40",
-   "Weight": "0.8778156664",
-   "Market Value": "68222.97",
-   "Shares Held": "14955"
+   "Weight": "0.8915707209",
+   "Market Value": "69372.64",
+   "Shares Held": "14955",
+   "Exposure Value": "—"
   },
   {
    "Name": "METALLURGICAL CORP OF CHIN-H",
    "Ticker": "-",
    "Identifier": "B42SRM0",
-   "Weight": "0.8527695439",
-   "Market Value": "66276.41",
-   "Shares Held": "415394"
+   "Weight": "0.8452552753",
+   "Market Value": "65768.86",
+   "Shares Held": "415394",
+   "Exposure Value": "—"
   },
   {
    "Name": "SUMITOMO CORP",
    "Ticker": "-",
    "Identifier": "6858946",
-   "Weight": "0.7328991383",
-   "Market Value": "56960.2",
-   "Shares Held": "5611"
+   "Weight": "0.7310547715",
+   "Market Value": "56882.98",
+   "Shares Held": "5611",
+   "Exposure Value": "—"
   },
   {
    "Name": "CONTEMPORARY AMPEREX TECHN-A",
    "Ticker": "-",
    "Identifier": "BHQPSY7",
-   "Weight": "0.6754141080",
-   "Market Value": "52492.52",
-   "Shares Held": "1700"
+   "Weight": "0.6589770357",
+   "Market Value": "51274.65",
+   "Shares Held": "1700",
+   "Exposure Value": "—"
   },
   {
    "Name": "WESFARMERS LTD",
    "Ticker": "-",
    "Identifier": "6948836",
-   "Weight": "0.6507187362",
-   "Market Value": "50573.22",
-   "Shares Held": "1003"
+   "Weight": "0.6425546118",
+   "Market Value": "49996.83",
+   "Shares Held": "1003",
+   "Exposure Value": "—"
   },
   {
    "Name": "POSCO HOLDINGS INC -SPON ADR",
    "Ticker": "PKX",
    "Identifier": "2692795",
-   "Weight": "0.5220260367",
-   "Market Value": "40571.35",
-   "Shares Held": "809"
+   "Weight": "0.5573935061",
+   "Market Value": "43370.49",
+   "Shares Held": "809",
+   "Exposure Value": "—"
   },
   {
    "Name": "ZIJIN MINING GROUP CO LTD-H",
    "Ticker": "-",
    "Identifier": "6725299",
-   "Weight": "0.3803872134",
-   "Market Value": "29563.32",
-   "Shares Held": "9235"
+   "Weight": "0.3885625014",
+   "Market Value": "30233.84",
+   "Shares Held": "9235",
+   "Exposure Value": "—"
   },
   {
    "Name": "MMG LTD",
    "Ticker": "-",
    "Identifier": "6728793",
-   "Weight": "0.2726273573",
-   "Market Value": "21188.33",
-   "Shares Held": "27736"
+   "Weight": "0.2771833767",
+   "Market Value": "21567.49",
+   "Shares Held": "27736",
+   "Exposure Value": "—"
   },
   {
    "Name": "SOJITZ CORP",
    "Ticker": "-",
    "Identifier": "6594143",
-   "Weight": "0.2654628302",
-   "Market Value": "20631.51",
-   "Shares Held": "662"
+   "Weight": "0.2650519476",
+   "Market Value": "20623.55",
+   "Shares Held": "662",
+   "Exposure Value": "—"
   },
   {
    "Name": "TOYOTA TSUSHO CORP",
    "Ticker": "-",
    "Identifier": "6900580",
-   "Weight": "0.1624243411",
-   "Market Value": "12623.46",
-   "Shares Held": "325"
+   "Weight": "0.1623104612",
+   "Market Value": "12629.29",
+   "Shares Held": "325",
+   "Exposure Value": "—"
   },
   {
    "Name": "BHP GROUP LTD",
    "Ticker": "-",
    "Identifier": "6144690",
-   "Weight": "0.0862342362",
-   "Market Value": "6702.04",
-   "Shares Held": "176"
+   "Weight": "0.0864799684",
+   "Market Value": "6728.96",
+   "Shares Held": "176",
+   "Exposure Value": "—"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "23298.54",
-   "Shares Held": "23298.54"
+   "Market Value": "23180.89",
+   "Shares Held": "23180.89",
+   "Exposure Value": "—"
   }
  ]
 }

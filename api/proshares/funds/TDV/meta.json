@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=TDV&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/TDV-psdlyhld.csv, as of Dec 07 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/TDV-psdlyhld.csv, as of Dec 08 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-08T11:14:32Z",
+  "catalogReadAt": "2026-12-09T06:43:42Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$98.56",
-  "value": 98.56,
-  "asOfDate": "Dec 07 2026"
+  "display": "$99.30",
+  "value": 99.3,
+  "asOfDate": "Dec 08 2026"
  },
  "marketPrice": {
-  "display": "$98.51",
-  "value": 98.51,
-  "asOfDate": "Dec 07 2026"
+  "display": "$99.20",
+  "value": 99.2,
+  "asOfDate": "Dec 08 2026"
  },
  "premiumDiscount": {
-  "display": "-0.05%",
-  "value": -0.0507,
+  "display": "-0.10%",
+  "value": -0.1007,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$258.24 M",
-  "value": 258235682.5632,
-  "asOfDate": "Dec 07 2026",
+  "display": "$256.19 M",
+  "value": 256187391.2974,
+  "asOfDate": "Dec 08 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 1.05,
   "yield12MText": "1.05%",
-  "indicatedYield": 1.0474,
-  "indicatedYieldText": "1.05%",
+  "indicatedYield": 1.0396,
+  "indicatedYieldText": "1.04%",
   "secYield": 1.05,
   "secYieldText": "1.05%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -438,8 +438,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 38,
-  "asOfDate": "Dec 07 2026",
-  "asOf": "2026-12-07",
+  "asOfDate": "Dec 08 2026",
+  "asOf": "2026-12-08",
   "headers": [
    "Name",
    "Ticker",
@@ -448,7 +448,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/TDV-psdlyhld.csv, as of Dec 07 2026)",
+  "source": "official ProShares daily holdings download (ByFund/TDV-psdlyhld.csv, as of Dec 08 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -456,9 +456,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 1781,
-  "asOf": "Dec 07 2026",
-  "asOfDate": "Dec 07 2026",
+  "totalRows": 1782,
+  "asOf": "Dec 08 2026",
+  "asOfDate": "Dec 08 2026",
   "headers": [
    "Date",
    "NAV",
@@ -601,15 +601,15 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 92.2349
+      "Weight": 92.248449
      },
      {
       "Country": "Ireland",
-      "Weight": 5.722045
+      "Weight": 5.716347
      },
      {
       "Country": "Singapore",
-      "Weight": 2.043055
+      "Weight": 2.035204
      }
     ]
    },
@@ -627,15 +627,15 @@
     "rows": [
      {
       "Sector": "Information Technology",
-      "Weight": 79.20179793556701
+      "Weight": 79.27026006499948
      },
      {
       "Sector": "Financials",
-      "Weight": 11.83394890819336
+      "Weight": 11.580548460264236
      },
      {
       "Sector": "Industrials",
-      "Weight": 8.755842472318658
+      "Weight": 8.920022311925166
      }
     ]
    }

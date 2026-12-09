@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=ONLN&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 07 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 08 2026)",
   "historySource": "official ProShares NAV history file (ByFund/ONLN-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-08T11:14:32Z",
+  "catalogReadAt": "2026-12-09T06:43:42Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$55.44",
-  "value": 55.44,
-  "asOfDate": "Dec 07 2026"
+  "display": "$55.95",
+  "value": 55.95,
+  "asOfDate": "Dec 08 2026"
  },
  "marketPrice": {
-  "display": "$55.38",
-  "value": 55.38,
-  "asOfDate": "Dec 07 2026"
+  "display": "$55.95",
+  "value": 55.95,
+  "asOfDate": "Dec 08 2026"
  },
  "premiumDiscount": {
-  "display": "-0.11%",
-  "value": -0.1082,
+  "display": "0.00%",
+  "value": 0,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$51.56 M",
-  "value": 51560092.4409,
-  "asOfDate": "Dec 07 2026",
+  "display": "$52.03 M",
+  "value": 52030393.9466,
+  "asOfDate": "Dec 08 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": 0.3,
   "yield12MText": "0.30%",
-  "indicatedYield": 0.342,
+  "indicatedYield": 0.3389,
   "indicatedYieldText": "0.34%",
   "secYield": -0.27,
   "secYieldText": "-0.27%",
@@ -249,8 +249,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 23,
-  "asOfDate": "Dec 07 2026",
-  "asOf": "2026-12-07",
+  "asOfDate": "Dec 08 2026",
+  "asOf": "2026-12-08",
   "headers": [
    "Name",
    "Ticker",
@@ -259,7 +259,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 07 2026)",
+  "source": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 08 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -267,9 +267,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 2112,
-  "asOf": "Dec 07 2026",
-  "asOfDate": "Dec 07 2026",
+  "totalRows": 2113,
+  "asOf": "Dec 08 2026",
+  "asOfDate": "Dec 08 2026",
   "headers": [
    "Date",
    "NAV",
@@ -310,43 +310,43 @@
     "rows": [
      {
       "Company": "AMAZON.COM INC",
-      "Weight": 23.816364
+      "Weight": 23.986615999999998
      },
      {
       "Company": "EBAY INC",
-      "Weight": 7.801821
+      "Weight": 7.634580000000001
      },
      {
       "Company": "ALIBABA GROUP HOLDING-SP ADR",
-      "Weight": 7.567131000000001
+      "Weight": 7.542967000000001
      },
      {
       "Company": "CARVANA CO",
-      "Weight": 5.3878889999999995
+      "Weight": 5.555674
      },
      {
       "Company": "PDD HOLDINGS INC",
-      "Weight": 5.164058
+      "Weight": 5.263198
      },
      {
       "Company": "MERCADOLIBRE INC",
-      "Weight": 3.9438139999999997
+      "Weight": 3.9402079999999997
      },
      {
       "Company": "COUPANG INC",
-      "Weight": 3.723103
+      "Weight": 3.905413
      },
      {
       "Company": "GIGACLOUD TECHNOLOGY INC - A",
-      "Weight": 3.571973
+      "Weight": 3.491648
      },
      {
       "Company": "PATTERN GROUP INC-CL A",
-      "Weight": 3.378698
+      "Weight": 3.4464069999999998
      },
      {
-      "Company": "WAYFAIR INC- CLASS A",
-      "Weight": 3.328232
+      "Company": "SEA LTD-ADR",
+      "Weight": 3.337941
      }
     ]
    },
@@ -355,31 +355,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 60.279241999999996
+      "Weight": 60.176341
      },
      {
       "Country": "Other",
-      "Weight": 14.714559999999999
+      "Weight": 14.669341
      },
      {
       "Country": "China",
-      "Weight": 10.467564999999999
+      "Weight": 10.44247
      },
      {
       "Country": "Ireland",
-      "Weight": 5.166658
+      "Weight": 5.265739
      },
      {
       "Country": "Uruguay",
-      "Weight": 3.945799
+      "Weight": 3.94211
      },
      {
       "Country": "Singapore",
-      "Weight": 3.244283
+      "Weight": 3.339553
      },
      {
       "Country": "Israel",
-      "Weight": 2.181894
+      "Weight": 2.1644449999999997
      },
      {
       "Country": "Russian Federation",
@@ -392,15 +392,15 @@
     "rows": [
      {
       "Sector": "Consumer Discretionary Distrib",
-      "Weight": 78.79968474449285
+      "Weight": 78.8090909589192
      },
      {
       "Sector": "Media & Entertainment",
-      "Weight": 3.2426507658639463
+      "Weight": 3.3379412374923034
      },
      {
       "Sector": "Consumer Durables & Apparel",
-      "Weight": 3.2002020063706436
+      "Weight": 3.1424421286387276
      }
     ]
    }

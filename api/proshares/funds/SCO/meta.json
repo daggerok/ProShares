@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=SCO&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/SCO-psdlyhld.csv, as of Dec 07 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/SCO-psdlyhld.csv, as of Dec 08 2026)",
   "historySource": "official ProShares NAV history file (ByFund/SCO-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-08T03:04:26Z",
+  "catalogReadAt": "2026-12-09T06:43:42Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$20.94",
-  "value": 20.94,
-  "asOfDate": "Dec 07 2026"
+  "display": "$20.64",
+  "value": 20.64,
+  "asOfDate": "Dec 08 2026"
  },
  "marketPrice": {
-  "display": "$21.09",
-  "value": 21.09,
-  "asOfDate": "Dec 07 2026"
+  "display": "$20.68",
+  "value": 20.68,
+  "asOfDate": "Dec 08 2026"
  },
  "premiumDiscount": {
-  "display": "0.72%",
-  "value": 0.7163,
+  "display": "0.19%",
+  "value": 0.1938,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$780.41 M",
-  "value": 780409252.0222054,
-  "asOfDate": "Dec 07 2026",
+  "display": "$756.82 M",
+  "value": 756818971.2323692,
+  "asOfDate": "Dec 08 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -178,15 +178,15 @@
    "Return of Capital"
   ],
   "rows": [],
-  "refreshedAt": "2026-12-08",
+  "refreshedAt": "2026-12-09",
   "asOfDate": "—",
   "source": "https://www.proshares.com/api/distributionsummary (official, year-scoped)"
  },
  "holdings": {
   "pageSize": 250,
   "totalRows": 5,
-  "asOfDate": "Dec 07 2026",
-  "asOf": "2026-12-07",
+  "asOfDate": "Dec 08 2026",
+  "asOf": "2026-12-08",
   "headers": [
    "Name",
    "Ticker",
@@ -196,7 +196,7 @@
    "Shares Held",
    "Exposure Value"
   ],
-  "source": "official ProShares daily holdings download (ByFund/SCO-psdlyhld.csv, as of Dec 07 2026)",
+  "source": "official ProShares daily holdings download (ByFund/SCO-psdlyhld.csv, as of Dec 08 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -204,9 +204,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 4536,
-  "asOf": "Dec 07 2026",
-  "asOfDate": "Dec 07 2026",
+  "totalRows": 4537,
+  "asOf": "Dec 08 2026",
+  "asOfDate": "Dec 08 2026",
   "headers": [
    "Date",
    "NAV",
