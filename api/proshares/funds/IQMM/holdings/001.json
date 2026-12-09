@@ -2,7 +2,7 @@
  "ticker": "IQMM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 13,
+ "totalRows": 14,
  "headers": [
   "Name",
   "Ticker",
@@ -17,20 +17,10 @@
   {
    "Name": "TREASURY BILL",
    "Ticker": "-",
-   "Identifier": "BW61LR4",
-   "Weight": "—",
-   "Market Value": "2269531345",
-   "Shares Held": "2278235000",
-   "Coupon": "0",
-   "Maturity Date": "2026-12-03"
-  },
-  {
-   "Name": "TREASURY BILL",
-   "Ticker": "-",
    "Identifier": "BTCLH46",
    "Weight": "—",
-   "Market Value": "2081713082",
-   "Shares Held": "2098211000",
+   "Market Value": "2055164085",
+   "Shares Held": "2061992000",
    "Coupon": "0",
    "Maturity Date": "2027-01-07"
   },
@@ -39,8 +29,8 @@
    "Ticker": "-",
    "Identifier": "BNVVYP5",
    "Weight": "—",
-   "Market Value": "1959236517",
-   "Shares Held": "1973148000",
+   "Market Value": "1925372022",
+   "Shares Held": "1930226000",
    "Coupon": "0",
    "Maturity Date": "2026-12-31"
   },
@@ -49,38 +39,48 @@
    "Ticker": "-",
    "Identifier": "BSSBJ36",
    "Weight": "—",
-   "Market Value": "1918968278",
-   "Shares Held": "1931012000",
+   "Market Value": "1870252786",
+   "Shares Held": "1873474000",
    "Coupon": "0",
    "Maturity Date": "2026-12-24"
   },
   {
    "Name": "TREASURY BILL",
    "Ticker": "-",
-   "Identifier": "BNZJKH9",
+   "Identifier": "BT3F9H4",
    "Weight": "—",
-   "Market Value": "1678072846",
-   "Shares Held": "1679339000",
+   "Market Value": "1644817833",
+   "Shares Held": "1658482000",
    "Coupon": "0",
-   "Maturity Date": "2026-11-05"
+   "Maturity Date": "2027-02-18"
   },
   {
    "Name": "TREASURY BILL",
    "Ticker": "-",
-   "Identifier": "BVPJDQ5",
+   "Identifier": "C094NZ7",
    "Weight": "—",
-   "Market Value": "1638315862",
-   "Shares Held": "1643511000",
+   "Market Value": "1628867517",
+   "Shares Held": "1643788000",
    "Coupon": "0",
-   "Maturity Date": "2026-11-27"
+   "Maturity Date": "2027-02-25"
+  },
+  {
+   "Name": "TREASURY BILL",
+   "Ticker": "-",
+   "Identifier": "C0C06G4",
+   "Weight": "—",
+   "Market Value": "1474740097",
+   "Shares Held": "1481676000",
+   "Coupon": "0",
+   "Maturity Date": "2027-01-19"
   },
   {
    "Name": "TREASURY BILL",
    "Ticker": "-",
    "Identifier": "BWRXMP4",
    "Weight": "—",
-   "Market Value": "1316972269",
-   "Shares Held": "1324121000",
+   "Market Value": "1310749569",
+   "Shares Held": "1311919000",
    "Coupon": "0",
    "Maturity Date": "2026-12-17"
   },
@@ -89,58 +89,68 @@
    "Ticker": "-",
    "Identifier": "BXM7C47",
    "Weight": "—",
-   "Market Value": "1310484695",
-   "Shares Held": "1316514000",
+   "Market Value": "1281391979",
+   "Shares Held": "1281529000",
    "Coupon": "0",
    "Maturity Date": "2026-12-10"
   },
   {
    "Name": "TREASURY BILL",
    "Ticker": "-",
-   "Identifier": "BVSVZ28",
+   "Identifier": "BXL2GW9",
    "Weight": "—",
-   "Market Value": "1014983670",
-   "Shares Held": "1017301000",
+   "Market Value": "1209528970",
+   "Shares Held": "1217534000",
    "Coupon": "0",
-   "Maturity Date": "2026-11-19"
-  },
-  {
-   "Name": "UNITED STATES OF AMERICA BILL ZERO CPN 28/JAN/2027 USD 100",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "5.6140502443",
-   "Market Value": "999695868.9",
-   "Shares Held": "1010000000",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Maturity Date": "2027-02-04"
   },
   {
    "Name": "TREASURY BILL",
    "Ticker": "-",
-   "Identifier": "C0C06G4",
+   "Identifier": "BXW2BR8",
    "Weight": "—",
-   "Market Value": "846915107",
-   "Shares Held": "854706000",
+   "Market Value": "1110548522",
+   "Shares Held": "1116936000",
    "Coupon": "0",
-   "Maturity Date": "2027-01-19"
+   "Maturity Date": "2027-01-28"
+  },
+  {
+   "Name": "TREASURY BILL",
+   "Ticker": "-",
+   "Identifier": "BT6ML98",
+   "Weight": "—",
+   "Market Value": "921590602.3",
+   "Shares Held": "928482000",
+   "Coupon": "0",
+   "Maturity Date": "2027-02-11"
   },
   {
    "Name": "TREASURY BILL",
    "Ticker": "-",
    "Identifier": "BTMT4S3",
    "Weight": "—",
-   "Market Value": "766589464.1",
-   "Shares Held": "773213000",
+   "Market Value": "859889269.8",
+   "Shares Held": "863438000",
    "Coupon": "0",
    "Maturity Date": "2027-01-14"
+  },
+  {
+   "Name": "TREASURY BILL",
+   "Ticker": "-",
+   "Identifier": "BNGH511",
+   "Weight": "—",
+   "Market Value": "692992223",
+   "Shares Held": "700000000",
+   "Coupon": "0",
+   "Maturity Date": "2027-03-04"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "5555586",
-   "Shares Held": "5555586",
+   "Market Value": "-10019273.1",
+   "Shares Held": "-10019273.1",
    "Coupon": "—",
    "Maturity Date": "—"
   }

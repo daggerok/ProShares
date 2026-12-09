@@ -1,10 +1,10 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-09T06:55:04Z",
+"generatedAt": "2026-12-09T12:08:51Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
-"counts": {"symbols":164},
+"counts": {"symbols":165},
 "ranges": {
 "ACQQ": {"asOf":"2026-12-08","close":19.08,"since":"2026-08-14","low":[18.97,18.32,18.32,null,null,null,null,null,null],"high":[19.78,20.61,25.65,null,null,null,null,null,null]},
 "ACRT": {"asOf":"2026-12-08","close":20.96,"since":"2026-08-14","low":[20.96,20.43,20.43,null,null,null,null,null,null],"high":[21.43,22.22,24.09,null,null,null,null,null,null]},
@@ -56,6 +56,7 @@
 "HYHG": {"asOf":"2026-12-08","close":62.18,"since":"2013-05-23","low":[62.17,62.02,62.02,62.02,62.02,61.25,61.25,56.27,48.39],"high":[62.6,63.38,65.03,65.07,65.24,66.96,66.96,66.96,69.96]},
 "IGHG": {"asOf":"2026-12-08","close":76.94,"since":"2013-11-13","low":[76.7,76.65,76.65,76.65,76.65,74.89,74.38,67.46,57.66],"high":[76.96,77.39,78.06,78.56,79,79.18,79.18,79.18,79.18]},
 "ION": {"asOf":"2026-12-08","close":34.404,"since":"2022-12-01","low":[34.363,32.181,32.181,32.181,32.181,20.72,20.72,null,null],"high":[35.762,39.921,52.571,59.705,68.49,68.49,68.49,null,null]},
+"IQMM": {"asOf":"2026-12-08","close":100.07,"since":"2026-02-19","low":[100.05,100.05,100.04,100.04,null,null,null,null,null],"high":[100.13,100.15,100.15,100.15,null,null,null,null,null]},
 "IQQQ": {"asOf":"2026-12-08","close":41.49,"since":"2024-03-20","low":[41.095,40.15,40.15,40.15,40.15,34.25,null,null,null],"high":[42.816,45.22,49.91,50.97,51.504,51.504,null,null,null]},
 "ISPY": {"asOf":"2026-12-08","close":44.72,"since":"2023-12-20","low":[44.51,43.24,43.24,43.24,42.32,37.13,null,null,null],"high":[45.68,47.41,48.67,49.165,49.165,49.165,null,null,null]},
 "ITWO": {"asOf":"2026-12-08","close":41.16,"since":"2024-09-05","low":[41.16,39.26,39.26,39.26,38.61,31.178,null,null,null],"high":[42.27,43.38,45.42,47.11,47.11,47.11,null,null,null]},
