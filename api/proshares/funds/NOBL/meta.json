@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/NOBL-psdlyhld.csv, as of Dec 09 2026)",
   "historySource": "official ProShares NAV history file (ByFund/NOBL-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T04:21:39Z",
+  "catalogReadAt": "2026-12-10T14:50:29Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -734,23 +734,23 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 92.610353
+      "Weight": 92.599
      },
      {
       "Country": "Switzerland",
-      "Weight": 2.857818
+      "Weight": 2.8338769999999998
      },
      {
       "Country": "United Kingdom",
-      "Weight": 1.83858
+      "Weight": 1.874476
      },
      {
       "Country": "Ireland",
-      "Weight": 1.412122
+      "Weight": 1.404428
      },
      {
       "Country": "Other",
-      "Weight": 1.281128
+      "Weight": 1.288218
      }
     ]
    },
@@ -759,11 +759,11 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 98.71887237689396
+      "Weight": 98.71178160759379
      },
      {
       "Currency": "Other",
-      "Weight": 1.2811276231060398
+      "Weight": 1.288218392406202
      }
     ]
    },
@@ -771,44 +771,44 @@
     "label": "Fund Sector Weighting",
     "rows": [
      {
-      "Sector": "Consumer Staples",
-      "Weight": 22.10405233067049
+      "Sector": "Industrials",
+      "Weight": 22.100832745945652
      },
      {
-      "Sector": "Industrials",
-      "Weight": 21.94903809744102
+      "Sector": "Consumer Staples",
+      "Weight": 21.991843451792807
      },
      {
       "Sector": "Financials",
-      "Weight": 13.379293700997936
+      "Weight": 13.298997781482297
      },
      {
       "Sector": "Materials",
-      "Weight": 11.343302473194553
+      "Weight": 11.43091071755378
      },
      {
       "Sector": "Health Care",
-      "Weight": 10.073023476291873
+      "Weight": 10.003870233680285
      },
      {
       "Sector": "Utilities",
-      "Weight": 5.977401440262891
+      "Weight": 5.952645190372524
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 4.639588978497051
+      "Weight": 4.7035609605266355
      },
      {
       "Sector": "Real Estate",
-      "Weight": 4.3779650886201695
+      "Weight": 4.358257074854406
      },
      {
       "Sector": "Information Technology",
-      "Weight": 3.3025097676760518
+      "Weight": 3.2844577273301874
      },
      {
       "Sector": "Energy",
-      "Weight": 1.3099381017600222
+      "Weight": 1.3119565967750293
      }
     ]
    }

@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/QQQA-psdlyhld.csv, as of Dec 09 2026)",
   "historySource": "official ProShares NAV history file (ByFund/QQQA-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T04:21:39Z",
+  "catalogReadAt": "2026-12-10T14:50:29Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -434,15 +434,15 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 90.096666
+      "Weight": 90.088316
      },
      {
       "Country": "Canada",
-      "Weight": 5.37336
+      "Weight": 5.468294
      },
      {
       "Country": "Netherlands",
-      "Weight": 4.529974
+      "Weight": 4.44339
      }
     ]
    },
@@ -460,23 +460,23 @@
     "rows": [
      {
       "Sector": "Information Technology",
-      "Weight": 75.46520352507578
+      "Weight": 75.99047997462071
      },
      {
       "Sector": "Health Care",
-      "Weight": 6.933149968885294
+      "Weight": 6.737249143114936
      },
      {
       "Sector": "Industrials",
-      "Weight": 6.511752408137101
+      "Weight": 6.34943768813347
      },
      {
       "Sector": "Communication Services",
-      "Weight": 5.587703700415159
+      "Weight": 5.4875196474074475
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 5.367217459290269
+      "Weight": 5.299740116203275
      }
     ]
    }

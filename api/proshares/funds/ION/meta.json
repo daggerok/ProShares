@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/ION-psdlyhld.csv, as of Dec 09 2026)",
   "historySource": "official ProShares NAV history file (ByFund/ION-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T04:21:39Z",
+  "catalogReadAt": "2026-12-10T14:50:29Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -371,43 +371,43 @@
     "rows": [
      {
       "Company": "PACIFIC METALS CO LTD",
-      "Weight": 4.430035999999999
+      "Weight": 4.282407
      },
      {
       "Company": "AFRICAN RAINBOW MINERALS LTD",
-      "Weight": 3.771072
+      "Weight": 3.8959309999999996
      },
      {
       "Company": "VALE INDONESIA TBK",
-      "Weight": 3.649872
-     },
-     {
-      "Company": "IGO LTD",
-      "Weight": 3.506839
-     },
-     {
-      "Company": "TIBET MINERAL DEVELOPMENT-A",
-      "Weight": 3.422829
+      "Weight": 3.610538
      },
      {
       "Company": "QINGHAI SALT LAKE INDUSTRY-A",
-      "Weight": 3.405436
+      "Weight": 3.4225350000000003
      },
      {
-      "Company": "YOUNGY CO LTD-A",
-      "Weight": 3.149366
+      "Company": "IGO LTD",
+      "Weight": 3.404887
+     },
+     {
+      "Company": "TIBET MINERAL DEVELOPMENT-A",
+      "Weight": 3.366861
      },
      {
       "Company": "ALBEMARLE CORP",
-      "Weight": 3.094789
-     },
-     {
-      "Company": "TIANQI LITHIUM CORP-A",
-      "Weight": 3.077986
+      "Weight": 3.187026
      },
      {
       "Company": "QUIMICA Y MINERA CHIL-SP ADR",
-      "Weight": 2.994867
+      "Weight": 3.1186499999999997
+     },
+     {
+      "Company": "YOUNGY CO LTD-A",
+      "Weight": 3.1183289999999997
+     },
+     {
+      "Company": "TIANQI LITHIUM CORP-A",
+      "Weight": 3.0514289999999997
      }
     ]
    },
@@ -416,63 +416,63 @@
     "rows": [
      {
       "Country": "China",
-      "Weight": 34.491809
+      "Weight": 34.190384
      },
      {
       "Country": "Australia",
-      "Weight": 14.838431
+      "Weight": 14.476037
      },
      {
       "Country": "South Africa",
-      "Weight": 10.712602
+      "Weight": 11.051342
      },
      {
       "Country": "Indonesia",
-      "Weight": 8.219492
+      "Weight": 8.148751
      },
      {
       "Country": "Canada",
-      "Weight": 6.735138999999999
+      "Weight": 6.973814000000001
      },
      {
       "Country": "Japan",
-      "Weight": 5.605152
+      "Weight": 5.4424220000000005
      },
      {
       "Country": "United Kingdom",
-      "Weight": 3.759817
+      "Weight": 3.808293
      },
      {
       "Country": "United States",
-      "Weight": 3.104037
+      "Weight": 3.1965390000000005
      },
      {
       "Country": "Chile",
-      "Weight": 3.003816
+      "Weight": 3.127958
      },
      {
       "Country": "Hong Kong",
-      "Weight": 2.03927
-     },
-     {
-      "Country": "Netherlands",
-      "Weight": 1.919864
+      "Weight": 2.051191
      },
      {
       "Country": "France",
-      "Weight": 1.899253
+      "Weight": 1.927346
+     },
+     {
+      "Country": "Netherlands",
+      "Weight": 1.9114740000000001
      },
      {
       "Country": "Brazil",
-      "Weight": 1.824905
+      "Weight": 1.839341
      },
      {
       "Country": "Sweden",
-      "Weight": 1.287355
+      "Weight": 1.286842
      },
      {
       "Country": "South Korea",
-      "Weight": 0.5590590000000001
+      "Weight": 0.568266
      }
     ]
    },
@@ -481,47 +481,47 @@
     "rows": [
      {
       "Currency": "CNY",
-      "Weight": 27.640951179457662
+      "Weight": 27.370385564628396
      },
      {
       "Currency": "AUD",
-      "Weight": 14.838430950668899
+      "Weight": 14.476037061884057
      },
      {
       "Currency": "ZAR",
-      "Weight": 10.71260155849619
+      "Weight": 11.051342121321028
      },
      {
       "Currency": "USD",
-      "Weight": 10.421917985476828
+      "Weight": 10.82435224062318
      },
      {
       "Currency": "HKD",
-      "Weight": 8.890127682023573
+      "Weight": 8.87118917645039
      },
      {
       "Currency": "IDR",
-      "Weight": 8.219492176659653
+      "Weight": 8.148751057180089
      },
      {
       "Currency": "JPY",
-      "Weight": 5.605151623608237
+      "Weight": 5.44242238906951
      },
      {
       "Currency": "CAD",
-      "Weight": 4.8050381136036195
+      "Weight": 4.881565634332742
      },
      {
       "Currency": "EUR",
-      "Weight": 3.819116203450294
+      "Weight": 3.838819629761969
      },
      {
       "Currency": "GBP",
-      "Weight": 3.759817169622317
+      "Weight": 3.808293449009363
      },
      {
       "Currency": "SEK",
-      "Weight": 1.2873553569327267
+      "Weight": 1.2868416757392738
      }
     ]
    },
@@ -530,27 +530,27 @@
     "rows": [
      {
       "Sector": "Metals & Mining",
-      "Weight": 72.23401298300422
+      "Weight": 72.15562239847235
      },
      {
       "Sector": "Chemicals",
-      "Weight": 22.38249652718017
+      "Weight": 22.489863687218996
      },
      {
       "Sector": "Electrical Equipment",
-      "Weight": 2.439344778882753
+      "Weight": 2.4084776061750586
      },
      {
       "Sector": "Trading Companies & Distributors",
-      "Weight": 1.158417180256611
+      "Weight": 1.143818655837134
      },
      {
       "Sector": "Construction & Engineering",
-      "Weight": 0.8452552753155383
+      "Weight": 0.8618571093030291
      },
      {
       "Sector": "Broadline Retail",
-      "Weight": 0.6425546118110329
+      "Weight": 0.6427605191965686
      }
     ]
    }

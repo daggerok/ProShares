@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/TMDV-psdlyhld.csv, as of Dec 09 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TMDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T04:21:39Z",
+  "catalogReadAt": "2026-12-10T14:50:29Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -585,11 +585,11 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 98.484331
+      "Weight": 98.494749
      },
      {
       "Country": "Ireland",
-      "Weight": 1.515669
+      "Weight": 1.505251
      }
     ]
    },
@@ -607,39 +607,39 @@
     "rows": [
      {
       "Sector": "Consumer Staples",
-      "Weight": 22.939007637538165
+      "Weight": 22.833680566065023
      },
      {
       "Sector": "Industrials",
-      "Weight": 21.370898800335944
+      "Weight": 21.439848629415422
      },
      {
       "Sector": "Financials",
-      "Weight": 14.536487550555119
+      "Weight": 14.476749976163141
      },
      {
       "Sector": "Utilities",
-      "Weight": 13.5254231539194
+      "Weight": 13.54368920687709
      },
      {
       "Sector": "Materials",
-      "Weight": 12.075696380299263
+      "Weight": 12.167101751333194
      },
      {
       "Sector": "Health Care",
-      "Weight": 6.148332488273896
+      "Weight": 6.064945985004068
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 4.69318739097468
+      "Weight": 4.751350979445125
      },
      {
       "Sector": "Real Estate",
-      "Weight": 2.770940880139474
+      "Weight": 2.774607913851299
      },
      {
       "Sector": "Energy",
-      "Weight": 1.5086857318709128
+      "Weight": 1.5089077607061212
      }
     ]
    }

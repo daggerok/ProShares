@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 09 2026)",
   "historySource": "official ProShares NAV history file (ByFund/ONLN-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T04:21:39Z",
+  "catalogReadAt": "2026-12-10T14:50:29Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -310,43 +310,43 @@
     "rows": [
      {
       "Company": "AMAZON.COM INC",
-      "Weight": 23.986615999999998
-     },
-     {
-      "Company": "EBAY INC",
-      "Weight": 7.634580000000001
+      "Weight": 23.553859
      },
      {
       "Company": "ALIBABA GROUP HOLDING-SP ADR",
-      "Weight": 7.542967000000001
+      "Weight": 7.512431
+     },
+     {
+      "Company": "EBAY INC",
+      "Weight": 7.4419390000000005
      },
      {
       "Company": "CARVANA CO",
-      "Weight": 5.555674
+      "Weight": 5.384649
      },
      {
       "Company": "PDD HOLDINGS INC",
-      "Weight": 5.263198
+      "Weight": 5.2042150000000005
      },
      {
-      "Company": "MERCADOLIBRE INC",
-      "Weight": 3.9402079999999997
+      "Company": "CHEWY INC - CLASS A",
+      "Weight": 4.0990079999999995
      },
      {
       "Company": "COUPANG INC",
-      "Weight": 3.905413
+      "Weight": 3.894099
+     },
+     {
+      "Company": "MERCADOLIBRE INC",
+      "Weight": 3.852253
      },
      {
       "Company": "GIGACLOUD TECHNOLOGY INC - A",
-      "Weight": 3.491648
+      "Weight": 3.475232
      },
      {
       "Company": "PATTERN GROUP INC-CL A",
-      "Weight": 3.4464069999999998
-     },
-     {
-      "Company": "SEA LTD-ADR",
-      "Weight": 3.337941
+      "Weight": 3.3237080000000003
      }
     ]
    },
@@ -355,31 +355,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 60.176341
+      "Weight": 60.248018
      },
      {
       "Country": "Other",
-      "Weight": 14.669341
+      "Weight": 14.849613999999999
      },
      {
       "Country": "China",
-      "Weight": 10.44247
+      "Weight": 10.424042
      },
      {
       "Country": "Ireland",
-      "Weight": 5.265739
+      "Weight": 5.206618
      },
      {
       "Country": "Uruguay",
-      "Weight": 3.94211
+      "Weight": 3.854032
      },
      {
       "Country": "Singapore",
-      "Weight": 3.339553
+      "Weight": 3.284269
      },
      {
       "Country": "Israel",
-      "Weight": 2.1644449999999997
+      "Weight": 2.133407
      },
      {
       "Country": "Russian Federation",
@@ -392,15 +392,15 @@
     "rows": [
      {
       "Sector": "Consumer Discretionary Distrib",
-      "Weight": 78.8090909589192
+      "Weight": 78.69439583893201
      },
      {
       "Sector": "Media & Entertainment",
-      "Weight": 3.3379412374923034
+      "Weight": 3.282753150314324
      },
      {
       "Sector": "Consumer Durables & Apparel",
-      "Weight": 3.1424421286387276
+      "Weight": 3.133936724863181
      }
     ]
    }

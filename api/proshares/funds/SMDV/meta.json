@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/SMDV-psdlyhld.csv, as of Dec 09 2026)",
   "historySource": "official ProShares NAV history file (ByFund/SMDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T04:21:39Z",
+  "catalogReadAt": "2026-12-10T14:50:29Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -630,15 +630,15 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 97.029241
-     },
-     {
-      "Country": "Ireland",
-      "Weight": 1.5204119999999999
+      "Weight": 97.124497
      },
      {
       "Country": "Bermuda",
-      "Weight": 1.450348
+      "Weight": 1.444972
+     },
+     {
+      "Country": "Ireland",
+      "Weight": 1.430531
      }
     ]
    },
@@ -656,39 +656,39 @@
     "rows": [
      {
       "Sector": "Financials",
-      "Weight": 27.42071072586036
+      "Weight": 27.28847860699497
      },
      {
       "Sector": "Industrials",
-      "Weight": 26.27165384936144
+      "Weight": 26.37903379495265
      },
      {
       "Sector": "Utilities",
-      "Weight": 15.17080470363967
+      "Weight": 15.248951682807677
      },
      {
       "Sector": "Materials",
-      "Weight": 10.947874356033266
+      "Weight": 11.101708652613892
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 7.0337747455003266
+      "Weight": 7.049858651455128
      },
      {
       "Sector": "Real Estate",
-      "Weight": 4.423647091731878
+      "Weight": 4.424855926914996
      },
      {
       "Sector": "Health Care",
-      "Weight": 3.9789926748025435
+      "Weight": 3.8616513791737175
      },
      {
       "Sector": "Information Technology",
-      "Weight": 3.0128860114173937
+      "Weight": 3.037243259847637
      },
      {
       "Sector": "Communication Services",
-      "Weight": 1.4856953802490196
+      "Weight": 1.357531721355121
      }
     ]
    }

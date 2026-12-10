@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/REGL-psdlyhld.csv, as of Dec 09 2026)",
   "historySource": "official ProShares NAV history file (ByFund/REGL-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T04:21:39Z",
+  "catalogReadAt": "2026-12-10T14:50:29Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -725,11 +725,11 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 98.570909
+      "Weight": 98.572985
      },
      {
       "Country": "Bermuda",
-      "Weight": 1.429091
+      "Weight": 1.4270150000000001
      }
     ]
    },
@@ -747,43 +747,43 @@
     "rows": [
      {
       "Sector": "Financials",
-      "Weight": 29.52174458846224
+      "Weight": 29.284415803627944
      },
      {
       "Sector": "Industrials",
-      "Weight": 16.09966271640659
+      "Weight": 16.217995715313126
      },
      {
       "Sector": "Utilities",
-      "Weight": 14.450994920472764
+      "Weight": 14.450772581995738
      },
      {
       "Sector": "Materials",
-      "Weight": 14.218698071970131
+      "Weight": 14.310824671569339
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 8.031702973501899
+      "Weight": 8.150374261293772
      },
      {
       "Sector": "Real Estate",
-      "Weight": 7.922568387884138
+      "Weight": 7.8992209042078985
      },
      {
       "Sector": "Health Care",
-      "Weight": 3.3535674861723277
+      "Weight": 3.2781416941620187
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 3.085240913794324
-     },
-     {
-      "Sector": "Energy",
-      "Weight": 1.5022743597855046
+      "Weight": 3.0707270281880596
      },
      {
       "Sector": "Information Technology",
-      "Weight": 1.4888166143860906
+      "Weight": 1.517592646923559
+     },
+     {
+      "Sector": "Energy",
+      "Weight": 1.49069577949684
      }
     ]
    }
