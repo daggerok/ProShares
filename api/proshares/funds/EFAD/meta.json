@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=EFAD&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Dec 08 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Dec 09 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EFAD-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-09T06:43:42Z",
+  "catalogReadAt": "2026-12-10T04:21:39Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$46.46",
-  "value": 46.46,
-  "asOfDate": "Dec 08 2026"
+  "display": "$46.58",
+  "value": 46.58,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$46.45",
-  "value": 46.45,
-  "asOfDate": "Dec 08 2026"
+  "display": "$46.60",
+  "value": 46.6,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "-0.02%",
-  "value": -0.0215,
+  "display": "0.04%",
+  "value": 0.0429,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$66.44 M",
-  "value": 66436845.4593,
-  "asOfDate": "Dec 08 2026",
+  "display": "$66.61 M",
+  "value": 66611305.5813,
+  "asOfDate": "Dec 09 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": 2.43,
   "yield12MText": "2.43%",
-  "indicatedYield": 1.3987,
+  "indicatedYield": 1.3951,
   "indicatedYieldText": "1.40%",
   "secYield": 1.96,
   "secYieldText": "1.96%",
@@ -572,19 +572,18 @@
  },
  "holdings": {
   "pageSize": 250,
-  "totalRows": 77,
-  "asOfDate": "Dec 08 2026",
-  "asOf": "2026-12-08",
+  "totalRows": 75,
+  "asOfDate": "Dec 09 2026",
+  "asOf": "2026-12-09",
   "headers": [
    "Name",
    "Ticker",
    "Identifier",
    "Weight",
    "Market Value",
-   "Shares Held",
-   "Exposure Value"
+   "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Dec 08 2026)",
+  "source": "official ProShares daily holdings download (ByFund/EFAD-psdlyhld.csv, as of Dec 09 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -592,9 +591,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 3095,
-  "asOf": "Dec 08 2026",
-  "asOfDate": "Dec 08 2026",
+  "totalRows": 3096,
+  "asOf": "Dec 09 2026",
+  "asOfDate": "Dec 09 2026",
   "headers": [
    "Date",
    "NAV",

@@ -2,7 +2,7 @@
  "ticker": "ACQQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 82,
+ "totalRows": 83,
  "headers": [
   "Date",
   "NAV",
@@ -501,6 +501,12 @@
    "NAV": "19.1233",
    "Shares Outstanding": "1830000",
    "Total Net Assets": "34995658.1233"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "19.2173",
+   "Shares Outstanding": "1830000",
+   "Total Net Assets": "35167678.2173"
   }
  ]
 }

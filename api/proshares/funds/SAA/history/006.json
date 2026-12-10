@@ -2,7 +2,7 @@
  "ticker": "SAA",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5002,
+ "totalRows": 5003,
  "headers": [
   "Date",
   "NAV",
@@ -21,6 +21,12 @@
    "NAV": "31.1602",
    "Shares Outstanding": "785000",
    "Total Net Assets": "24460757"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "31.58",
+   "Shares Outstanding": "785000",
+   "Total Net Assets": "24790300"
   }
  ]
 }

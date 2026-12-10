@@ -2,7 +2,7 @@
  "ticker": "ANTY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 12,
+ "totalRows": 13,
  "headers": [
   "Date",
   "NAV",
@@ -81,6 +81,12 @@
    "NAV": "11.9531",
    "Shares Outstanding": "1775000",
    "Total Net Assets": "21216764.4531"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "11.6119",
+   "Shares Outstanding": "1675000",
+   "Total Net Assets": "19449944.1119"
   }
  ]
 }

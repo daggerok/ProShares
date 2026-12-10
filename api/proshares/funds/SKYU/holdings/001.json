@@ -17,44 +17,53 @@
    "Name": "ISE Cloud Computing Index SWAP BNP Paribas",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "51.0766109903",
+   "Weight": "51.9641383449",
    "Market Value": "—",
    "Shares Held": "865",
-   "Exposure Value": "1512314.1"
+   "Exposure Value": "1487012.85"
   },
   {
    "Name": "ISE Cloud Computing Index SWAP Bank of America NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "41.4517698441",
+   "Weight": "37.9067876250",
    "Market Value": "—",
-   "Shares Held": "702",
-   "Exposure Value": "1227334.68"
+   "Shares Held": "631",
+   "Exposure Value": "1084745.79"
   },
   {
    "Name": "ISE Cloud Computing Index SWAP UBS AG",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "28.1068980710",
+   "Weight": "28.5952946268",
    "Market Value": "—",
    "Shares Held": "476",
-   "Exposure Value": "832209.84"
+   "Exposure Value": "818286.84"
   },
   {
    "Name": "ISE Cloud Computing Index SWAP Goldman Sachs International",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "27.2211764931",
+   "Weight": "27.6941824011",
    "Market Value": "—",
    "Shares Held": "461",
-   "Exposure Value": "805984.74"
+   "Exposure Value": "792500.49"
+  },
+  {
+   "Name": "EVERPURE INC-A",
+   "Ticker": "P",
+   "Identifier": "BYZ62T3",
+   "Weight": "2.3909978622",
+   "Market Value": "68421.12",
+   "Shares Held": "604",
+   "Exposure Value": "—"
   },
   {
    "Name": "INTL BUSINESS MACHINES CORP",
    "Ticker": "IBM",
    "Identifier": "2005973",
-   "Weight": "2.3197744912",
-   "Market Value": "68685.6",
+   "Weight": "2.3784343211",
+   "Market Value": "68061.6",
    "Shares Held": "240",
    "Exposure Value": "—"
   },
@@ -62,44 +71,35 @@
    "Name": "NETSKOPE INC-CL A",
    "Ticker": "NTSK",
    "Identifier": "BQT3J26",
-   "Weight": "2.3035742071",
-   "Market Value": "68205.93",
+   "Weight": "2.1990002424",
+   "Market Value": "62926.89",
    "Shares Held": "1833",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "EVERPURE INC-A",
-   "Ticker": "P",
-   "Identifier": "BYZ62T3",
-   "Weight": "2.2935025189",
-   "Market Value": "67907.72",
-   "Shares Held": "604",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AMAZON.COM INC",
-   "Ticker": "AMZN",
-   "Identifier": "2000019",
-   "Weight": "1.8925790091",
-   "Market Value": "56036.88",
-   "Shares Held": "216",
    "Exposure Value": "—"
   },
   {
    "Name": "ARISTA NETWORKS INC",
    "Ticker": "ANET",
    "Identifier": "BL9XPM3",
-   "Weight": "1.8767748919",
-   "Market Value": "55568.94",
+   "Weight": "1.9557147757",
+   "Market Value": "55965",
    "Shares Held": "287",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AMAZON.COM INC",
+   "Ticker": "AMZN",
+   "Identifier": "2000019",
+   "Weight": "1.9440360502",
+   "Market Value": "55630.8",
+   "Shares Held": "216",
    "Exposure Value": "—"
   },
   {
    "Name": "MICROSOFT CORP",
    "Ticker": "MSFT",
    "Identifier": "2588173",
-   "Weight": "1.7877721180",
-   "Market Value": "52933.68",
+   "Weight": "1.7761234431",
+   "Market Value": "50825.79",
    "Shares Held": "111",
    "Exposure Value": "—"
   },
@@ -107,8 +107,8 @@
    "Name": "ALPHABET INC-CL A",
    "Ticker": "GOOGL",
    "Identifier": "BYVY8G0",
-   "Weight": "1.5857057694",
-   "Market Value": "46950.75",
+   "Weight": "1.6291193193",
+   "Market Value": "46619.1",
    "Shares Held": "165",
    "Exposure Value": "—"
   },
@@ -116,26 +116,17 @@
    "Name": "CLOUDFLARE INC - CLASS A",
    "Ticker": "NET",
    "Identifier": "BJXC5M2",
-   "Weight": "1.5619712235",
-   "Market Value": "46248",
+   "Weight": "1.5026766717",
+   "Market Value": "43000.8",
    "Shares Held": "123",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SENTINELONE INC -CLASS A",
-   "Ticker": "S",
-   "Identifier": "BP7L1B8",
-   "Weight": "1.4446274936",
-   "Market Value": "42773.6",
-   "Shares Held": "1270",
    "Exposure Value": "—"
   },
   {
    "Name": "DIGITALOCEAN HOLDINGS INC",
    "Ticker": "DOCN",
    "Identifier": "BNC23Q1",
-   "Weight": "1.3508588972",
-   "Market Value": "39997.23",
+   "Weight": "1.4296070581",
+   "Market Value": "40909.83",
    "Shares Held": "507",
    "Exposure Value": "—"
   },
@@ -143,53 +134,71 @@
    "Name": "CISCO SYSTEMS INC",
    "Ticker": "CSCO",
    "Identifier": "2198163",
-   "Weight": "1.3396851695",
-   "Market Value": "39666.39",
+   "Weight": "1.4283280594",
+   "Market Value": "40873.23",
    "Shares Held": "339",
    "Exposure Value": "—"
   },
   {
-   "Name": "NUTANIX INC - A",
-   "Ticker": "NTNX",
-   "Identifier": "BYQBFT8",
-   "Weight": "1.3244373069",
-   "Market Value": "39214.92",
-   "Shares Held": "818",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AKAMAI TECHNOLOGIES INC",
-   "Ticker": "AKAM",
-   "Identifier": "2507457",
-   "Weight": "1.3200588700",
-   "Market Value": "39085.28",
-   "Shares Held": "344",
+   "Name": "SENTINELONE INC -CLASS A",
+   "Ticker": "S",
+   "Identifier": "BP7L1B8",
+   "Weight": "1.4250596237",
+   "Market Value": "40779.7",
+   "Shares Held": "1270",
    "Exposure Value": "—"
   },
   {
    "Name": "APPLOVIN CORP-CLASS A",
    "Ticker": "APP",
    "Identifier": "BMV3LG4",
-   "Weight": "1.3173204894",
-   "Market Value": "39004.2",
+   "Weight": "1.3743993948",
+   "Market Value": "39330",
    "Shares Held": "90",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AKAMAI TECHNOLOGIES INC",
+   "Ticker": "AKAM",
+   "Identifier": "2507457",
+   "Weight": "1.3680113905",
+   "Market Value": "39147.2",
+   "Shares Held": "344",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NUTANIX INC - A",
+   "Ticker": "NTNX",
+   "Identifier": "BYQBFT8",
+   "Weight": "1.3629457171",
+   "Market Value": "39002.24",
+   "Shares Held": "818",
    "Exposure Value": "—"
   },
   {
    "Name": "ORACLE CORP",
    "Ticker": "ORCL",
    "Identifier": "2661568",
-   "Weight": "1.2340842561",
-   "Market Value": "36539.68",
+   "Weight": "1.3054033570",
+   "Market Value": "37355.6",
    "Shares Held": "376",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LUMEN TECHNOLOGIES INC",
+   "Ticker": "LUMN",
+   "Identifier": "BMDH249",
+   "Weight": "1.2184076844",
+   "Market Value": "34866.12",
+   "Shares Held": "7482",
    "Exposure Value": "—"
   },
   {
    "Name": "RUBRIK INC-A",
    "Ticker": "RBRK",
    "Identifier": "BSLQK57",
-   "Weight": "1.2218209852",
-   "Market Value": "36176.58",
+   "Weight": "1.1563454968",
+   "Market Value": "33090.14",
    "Shares Held": "302",
    "Exposure Value": "—"
   },
@@ -197,26 +206,17 @@
    "Name": "GITLAB INC-CL A",
    "Ticker": "GTLB",
    "Identifier": "BMTVT22",
-   "Weight": "1.1738736563",
-   "Market Value": "34756.92",
+   "Weight": "1.1193460920",
+   "Market Value": "32031.36",
    "Shares Held": "603",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LUMEN TECHNOLOGIES INC",
-   "Ticker": "LUMN",
-   "Identifier": "BMDH249",
-   "Weight": "1.0790104507",
-   "Market Value": "31948.14",
-   "Shares Held": "7482",
    "Exposure Value": "—"
   },
   {
    "Name": "RINGCENTRAL INC-CLASS A",
    "Ticker": "RNG",
    "Identifier": "BDZCRX3",
-   "Weight": "1.0606932242",
-   "Market Value": "31405.79",
+   "Weight": "1.0563630953",
+   "Market Value": "30229.03",
    "Shares Held": "403",
    "Exposure Value": "—"
   },
@@ -224,8 +224,8 @@
    "Name": "SHOPIFY INC - CLASS A",
    "Ticker": "SHOP",
    "Identifier": "BXDZ9Z0",
-   "Weight": "0.9680080916",
-   "Market Value": "28661.5",
+   "Weight": "1.0230312017",
+   "Market Value": "29275.2",
    "Shares Held": "190",
    "Exposure Value": "—"
   },
@@ -233,8 +233,8 @@
    "Name": "MONGODB INC",
    "Ticker": "MDB",
    "Identifier": "BF2FJ99",
-   "Weight": "0.9343099337",
-   "Market Value": "27663.74",
+   "Weight": "0.9741689095",
+   "Market Value": "27876.95",
    "Shares Held": "103",
    "Exposure Value": "—"
   },
@@ -242,125 +242,125 @@
    "Name": "NETAPP INC",
    "Ticker": "NTAP",
    "Identifier": "2630643",
-   "Weight": "0.8989497665",
-   "Market Value": "26616.77",
+   "Weight": "0.9541406988",
+   "Market Value": "27303.82",
    "Shares Held": "151",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FASTLY INC - CLASS A",
-   "Ticker": "FSLY",
-   "Identifier": "BJN4MY9",
-   "Weight": "0.8593668597",
-   "Market Value": "25444.77",
-   "Shares Held": "1231",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HEWLETT PACKARD ENTERPRISE",
-   "Ticker": "HPE",
-   "Identifier": "BYVYWS0",
-   "Weight": "0.8525985879",
-   "Market Value": "25244.37",
-   "Shares Held": "537",
    "Exposure Value": "—"
   },
   {
    "Name": "COREWEAVE INC-CL A",
    "Ticker": "CRWV",
    "Identifier": "BTTRKN7",
-   "Weight": "0.8350024323",
-   "Market Value": "24723.37",
+   "Weight": "0.9038236329",
+   "Market Value": "25863.94",
    "Shares Held": "551",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HEWLETT PACKARD ENTERPRISE",
+   "Ticker": "HPE",
+   "Identifier": "BYVYWS0",
+   "Weight": "0.8847997507",
+   "Market Value": "25319.55",
+   "Shares Held": "537",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FASTLY INC - CLASS A",
+   "Ticker": "FSLY",
+   "Identifier": "BJN4MY9",
+   "Weight": "0.8397052628",
+   "Market Value": "24029.12",
+   "Shares Held": "1231",
    "Exposure Value": "—"
   },
   {
    "Name": "WORKIVA INC",
    "Ticker": "WK",
    "Identifier": "BSS6HY8",
-   "Weight": "0.8184421194",
-   "Market Value": "24233.04",
+   "Weight": "0.8303951309",
+   "Market Value": "23762.7",
    "Shares Held": "351",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SERVICETITAN INC-A",
-   "Ticker": "TTAN",
-   "Identifier": "BPGN2Q7",
-   "Weight": "0.7468578509",
-   "Market Value": "22113.52",
-   "Shares Held": "286",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "TWILIO INC - A",
-   "Ticker": "TWLO",
-   "Identifier": "BD6P5Q0",
-   "Weight": "0.7414003408",
-   "Market Value": "21951.93",
-   "Shares Held": "119",
    "Exposure Value": "—"
   },
   {
    "Name": "DELL TECHNOLOGIES -C",
    "Ticker": "DELL",
    "Identifier": "BHKD3S6",
-   "Weight": "0.7161189543",
-   "Market Value": "21203.38",
+   "Weight": "0.7670015267",
+   "Market Value": "21948.62",
    "Shares Held": "62",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TWILIO INC - A",
+   "Ticker": "TWLO",
+   "Identifier": "BD6P5Q0",
+   "Weight": "0.7523545457",
+   "Market Value": "21529.48",
+   "Shares Held": "119",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SERVICETITAN INC-A",
+   "Ticker": "TTAN",
+   "Identifier": "BPGN2Q7",
+   "Weight": "0.7516759076",
+   "Market Value": "21510.06",
+   "Shares Held": "286",
    "Exposure Value": "—"
   },
   {
    "Name": "ADOBE INC",
    "Ticker": "ADBE",
    "Identifier": "2008154",
-   "Weight": "0.7151834198",
-   "Market Value": "21175.68",
+   "Weight": "0.6981236041",
+   "Market Value": "19977.6",
    "Shares Held": "96",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HUBSPOT INC",
-   "Ticker": "HUBS",
-   "Identifier": "BR4T3B3",
-   "Weight": "0.6836944068",
-   "Market Value": "20243.33",
-   "Shares Held": "107",
    "Exposure Value": "—"
   },
   {
    "Name": "ATLASSIAN CORP-CL A",
    "Ticker": "TEAM",
    "Identifier": "BQ1PC76",
-   "Weight": "0.6833066835",
-   "Market Value": "20231.85",
+   "Weight": "0.6769100482",
+   "Market Value": "19370.55",
    "Shares Held": "145",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SALESFORCE INC",
-   "Ticker": "CRM",
-   "Identifier": "2310525",
-   "Weight": "0.6750851246",
-   "Market Value": "19988.42",
-   "Shares Held": "109",
    "Exposure Value": "—"
   },
   {
    "Name": "APPIAN CORP-A",
    "Ticker": "APPN",
    "Identifier": "BYPBTB9",
-   "Weight": "0.6731964931",
-   "Market Value": "19932.5",
+   "Weight": "0.6768558830",
+   "Market Value": "19369",
    "Shares Held": "350",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HUBSPOT INC",
+   "Ticker": "HUBS",
+   "Identifier": "BR4T3B3",
+   "Weight": "0.6699059580",
+   "Market Value": "19170.12",
+   "Shares Held": "107",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SALESFORCE INC",
+   "Ticker": "CRM",
+   "Identifier": "2310525",
+   "Weight": "0.6657058801",
+   "Market Value": "19049.93",
+   "Shares Held": "109",
    "Exposure Value": "—"
   },
   {
    "Name": "FIVE9 INC",
    "Ticker": "FIVN",
    "Identifier": "BKY7X18",
-   "Weight": "0.6494781586",
-   "Market Value": "19230.23",
+   "Weight": "0.6366890345",
+   "Market Value": "18219.58",
    "Shares Held": "697",
    "Exposure Value": "—"
   },
@@ -368,8 +368,8 @@
    "Name": "SAP SE-SPONSORED ADR",
    "Ticker": "SAP",
    "Identifier": "2775135",
-   "Weight": "0.6001927113",
-   "Market Value": "17770.95",
+   "Weight": "0.6163480632",
+   "Market Value": "17637.5",
    "Shares Held": "85",
    "Exposure Value": "—"
   },
@@ -377,8 +377,8 @@
    "Name": "SERVICENOW INC",
    "Ticker": "NOW",
    "Identifier": "B80NXX8",
-   "Weight": "0.5529549702",
-   "Market Value": "16372.3",
+   "Weight": "0.5575944984",
+   "Market Value": "15956.2",
    "Shares Held": "190",
    "Exposure Value": "—"
   },
@@ -386,8 +386,8 @@
    "Name": "ZSCALER INC",
    "Ticker": "ZS",
    "Identifier": "BZ00V34",
-   "Weight": "0.4852621203",
-   "Market Value": "14368",
+   "Weight": "0.4806204444",
+   "Market Value": "13753.5",
    "Shares Held": "50",
    "Exposure Value": "—"
   },
@@ -395,8 +395,8 @@
    "Name": "WIX.COM LTD",
    "Ticker": "WIX",
    "Identifier": "BFZCHN7",
-   "Weight": "0.4568110617",
-   "Market Value": "13525.6",
+   "Weight": "0.4792498889",
+   "Market Value": "13714.28",
    "Shares Held": "212",
    "Exposure Value": "—"
   },
@@ -404,8 +404,8 @@
    "Name": "BOX INC - CLASS A",
    "Ticker": "BOX",
    "Identifier": "BVB3BV2",
-   "Weight": "0.4394259923",
-   "Market Value": "13010.85",
+   "Weight": "0.4418992837",
+   "Market Value": "12645.45",
    "Shares Held": "261",
    "Exposure Value": "—"
   },
@@ -413,8 +413,8 @@
    "Name": "QUALYS INC",
    "Ticker": "QLYS",
    "Identifier": "B7XJTN8",
-   "Weight": "0.4244523731",
-   "Market Value": "12567.5",
+   "Weight": "0.4230130860",
+   "Market Value": "12105",
    "Shares Held": "50",
    "Exposure Value": "—"
   },
@@ -422,8 +422,8 @@
    "Name": "DOCUSIGN INC",
    "Ticker": "DOCU",
    "Identifier": "BFYT7B7",
-   "Weight": "0.4226846518",
-   "Market Value": "12515.16",
+   "Weight": "0.4154690906",
+   "Market Value": "11889.12",
    "Shares Held": "141",
    "Exposure Value": "—"
   },
@@ -431,8 +431,8 @@
    "Name": "PALO ALTO NETWORKS INC",
    "Ticker": "PANW",
    "Identifier": "B87ZMX0",
-   "Weight": "0.3818683254",
-   "Market Value": "11306.64",
+   "Weight": "0.3823325413",
+   "Market Value": "10940.88",
    "Shares Held": "24",
    "Exposure Value": "—"
   },
@@ -440,89 +440,80 @@
    "Name": "PAYLOCITY HOLDING CORP",
    "Ticker": "PCTY",
    "Identifier": "BKM4N88",
-   "Weight": "0.3692294898",
-   "Market Value": "10932.42",
+   "Weight": "0.3783683443",
+   "Market Value": "10827.44",
    "Shares Held": "58",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "KLAVIYO INC-A",
-   "Ticker": "KVYO",
-   "Identifier": "BN4JNC6",
-   "Weight": "0.3649327855",
-   "Market Value": "10805.2",
-   "Shares Held": "454",
    "Exposure Value": "—"
   },
   {
    "Name": "TRADE DESK INC/THE -CLASS A",
    "Ticker": "TTD",
    "Identifier": "BD8FDD1",
-   "Weight": "0.3535678980",
-   "Market Value": "10468.7",
+   "Weight": "0.3705986021",
+   "Market Value": "10605.1",
    "Shares Held": "682",
    "Exposure Value": "—"
   },
   {
-   "Name": "DROPBOX INC-CLASS A",
-   "Ticker": "DBX",
-   "Identifier": "BG0T321",
-   "Weight": "0.3526154765",
-   "Market Value": "10440.5",
-   "Shares Held": "266",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BLACKBAUD INC",
-   "Ticker": "BLKB",
-   "Identifier": "2458878",
-   "Weight": "0.3475375840",
-   "Market Value": "10290.15",
-   "Shares Held": "195",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CROWDSTRIKE HOLDINGS INC - A",
-   "Ticker": "CRWD",
-   "Identifier": "BJJP138",
-   "Weight": "0.3475054989",
-   "Market Value": "10289.2",
-   "Shares Held": "40",
+   "Name": "KLAVIYO INC-A",
+   "Ticker": "KVYO",
+   "Identifier": "BN4JNC6",
+   "Weight": "0.3701345283",
+   "Market Value": "10591.82",
+   "Shares Held": "454",
    "Exposure Value": "—"
   },
   {
    "Name": "PAYCOM SOFTWARE INC",
    "Ticker": "PAYC",
    "Identifier": "BL95MY0",
-   "Weight": "0.3450744600",
-   "Market Value": "10217.22",
+   "Weight": "0.3561581480",
+   "Market Value": "10191.87",
    "Shares Held": "39",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BLACKBAUD INC",
+   "Ticker": "BLKB",
+   "Identifier": "2458878",
+   "Weight": "0.3551632547",
+   "Market Value": "10163.4",
+   "Shares Held": "195",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "DROPBOX INC-CLASS A",
+   "Ticker": "DBX",
+   "Identifier": "BG0T321",
+   "Weight": "0.3520188749",
+   "Market Value": "10073.42",
+   "Shares Held": "266",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CROWDSTRIKE HOLDINGS INC - A",
+   "Ticker": "CRWD",
+   "Identifier": "BJJP138",
+   "Weight": "0.3443791293",
+   "Market Value": "9854.8",
+   "Shares Held": "40",
    "Exposure Value": "—"
   },
   {
    "Name": "TOAST INC-CLASS A",
    "Ticker": "TOST",
    "Identifier": "BP6D7B7",
-   "Weight": "0.3215773440",
-   "Market Value": "9521.5",
+   "Weight": "0.3359873604",
+   "Market Value": "9614.66",
    "Shares Held": "274",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ZOOM COMMUNICATIONS INC",
-   "Ticker": "ZM",
-   "Identifier": "BGSP7M9",
-   "Weight": "0.3135189126",
-   "Market Value": "9282.9",
-   "Shares Held": "97",
    "Exposure Value": "—"
   },
   {
    "Name": "VEEVA SYSTEMS INC-CLASS A",
    "Ticker": "VEEV",
    "Identifier": "BFH3N85",
-   "Weight": "0.3115350389",
-   "Market Value": "9224.16",
+   "Weight": "0.3185356681",
+   "Market Value": "9115.26",
    "Shares Held": "33",
    "Exposure Value": "—"
   },
@@ -530,17 +521,26 @@
    "Name": "Q2 HOLDINGS INC",
    "Ticker": "QTWO",
    "Identifier": "BKM4KV0",
-   "Weight": "0.3073200673",
-   "Market Value": "9099.36",
+   "Weight": "0.3046952251",
+   "Market Value": "8719.2",
    "Shares Held": "144",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ZOOM COMMUNICATIONS INC",
+   "Ticker": "ZM",
+   "Identifier": "BGSP7M9",
+   "Weight": "0.3045641802",
+   "Market Value": "8715.45",
+   "Shares Held": "97",
    "Exposure Value": "—"
   },
   {
    "Name": "APPFOLIO INC - A",
    "Ticker": "APPF",
    "Identifier": "BYN7H48",
-   "Weight": "0.2962098343",
-   "Market Value": "8770.4",
+   "Weight": "0.2988104334",
+   "Market Value": "8550.8",
    "Shares Held": "40",
    "Exposure Value": "—"
   },
@@ -548,26 +548,17 @@
    "Name": "OPEN TEXT CORP",
    "Ticker": "OTEX",
    "Identifier": "2655657",
-   "Weight": "0.2879430186",
-   "Market Value": "8525.63",
+   "Weight": "0.2896093309",
+   "Market Value": "8287.5",
    "Shares Held": "375",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ASANA INC - CL A",
-   "Ticker": "ASAN",
-   "Identifier": "BLFDQC4",
-   "Weight": "0.2824517346",
-   "Market Value": "8363.04",
-   "Shares Held": "912",
    "Exposure Value": "—"
   },
   {
    "Name": "SNOWFLAKE INC",
    "Ticker": "SNOW",
    "Identifier": "BN134B7",
-   "Weight": "0.2820734679",
-   "Market Value": "8351.84",
+   "Weight": "0.2859477604",
+   "Market Value": "8182.72",
    "Shares Held": "28",
    "Exposure Value": "—"
   },
@@ -575,8 +566,8 @@
    "Name": "WORKDAY INC-CLASS A",
    "Ticker": "WDAY",
    "Identifier": "B8K6ZD1",
-   "Weight": "0.2800119145",
-   "Market Value": "8290.8",
+   "Weight": "0.2828921417",
+   "Market Value": "8095.28",
    "Shares Held": "47",
    "Exposure Value": "—"
   },
@@ -584,17 +575,35 @@
    "Name": "ELASTIC NV",
    "Ticker": "ESTC",
    "Identifier": "BFXCLC6",
-   "Weight": "0.2750755342",
-   "Market Value": "8144.64",
+   "Weight": "0.2806584369",
+   "Market Value": "8031.36",
    "Shares Held": "96",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ASANA INC - CL A",
+   "Ticker": "ASAN",
+   "Identifier": "BLFDQC4",
+   "Weight": "0.2782262427",
+   "Market Value": "7961.76",
+   "Shares Held": "912",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "INTUIT INC",
+   "Ticker": "INTU",
+   "Identifier": "2459020",
+   "Weight": "0.2584360097",
+   "Market Value": "7395.44",
+   "Shares Held": "26",
    "Exposure Value": "—"
   },
   {
    "Name": "BLACKLINE INC",
    "Ticker": "BL",
    "Identifier": "BD3WZS6",
-   "Weight": "0.2520107230",
-   "Market Value": "7461.72",
+   "Weight": "0.2529670673",
+   "Market Value": "7238.94",
    "Shares Held": "282",
    "Exposure Value": "—"
   },
@@ -602,26 +611,17 @@
    "Name": "DATADOG INC - CLASS A",
    "Ticker": "DDOG",
    "Identifier": "BKT9Y49",
-   "Weight": "0.2487887014",
-   "Market Value": "7366.32",
+   "Weight": "0.2518987889",
+   "Market Value": "7208.37",
    "Shares Held": "39",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INTUIT INC",
-   "Ticker": "INTU",
-   "Identifier": "2459020",
-   "Weight": "0.2485077033",
-   "Market Value": "7358",
-   "Shares Held": "26",
    "Exposure Value": "—"
   },
   {
    "Name": "FIGMA INC-CL A",
    "Ticker": "FIG",
    "Identifier": "BSML6T7",
-   "Weight": "0.2023321485",
-   "Market Value": "5990.8",
+   "Weight": "0.2026968281",
+   "Market Value": "5800.4",
    "Shares Held": "340",
    "Exposure Value": "—"
   },
@@ -629,8 +629,8 @@
    "Name": "RACKSPACE TECHNOLOGY INC",
    "Ticker": "RXT",
    "Identifier": "BN4RCJ0",
-   "Weight": "0.0811628591",
-   "Market Value": "2403.13",
+   "Weight": "0.0885039126",
+   "Market Value": "2532.64",
    "Shares Held": "1439",
    "Exposure Value": "—"
   },
@@ -639,8 +639,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "1416074.75",
-   "Shares Held": "1416074.75",
+   "Market Value": "1342572.27",
+   "Shares Held": "1342572.27",
    "Exposure Value": "—"
   }
  ]

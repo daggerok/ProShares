@@ -2,7 +2,7 @@
  "ticker": "RWM",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5002,
+ "totalRows": 5003,
  "headers": [
   "Date",
   "NAV",
@@ -21,6 +21,12 @@
    "NAV": "29.7002",
    "Shares Outstanding": "5558190",
    "Total Net Assets": "165079324.9378"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "29.5036",
+   "Shares Outstanding": "5258190",
+   "Total Net Assets": "155135504.9804"
   }
  ]
 }

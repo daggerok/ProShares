@@ -2,7 +2,7 @@
  "ticker": "QQXL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 333,
+ "totalRows": 334,
  "headers": [
   "Date",
   "NAV",
@@ -2007,6 +2007,12 @@
    "NAV": "41.0001",
    "Shares Outstanding": "100000",
    "Total Net Assets": "4100051.0001"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "41.4982",
+   "Shares Outstanding": "100000",
+   "Total Net Assets": "4149861.4982"
   }
  ]
 }
