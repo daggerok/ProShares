@@ -2,7 +2,7 @@
  "ticker": "UCC",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4999,
+ "totalRows": 5000,
  "headers": [
   "Date",
   "NAV",
@@ -6003,6 +6003,12 @@
    "NAV": "45.2663",
    "Shares Outstanding": "215000",
    "Total Net Assets": "9732254.5"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "43.4028",
+   "Shares Outstanding": "215000",
+   "Total Net Assets": "9331602"
   }
  ]
 }

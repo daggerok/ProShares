@@ -2,7 +2,7 @@
  "ticker": "URE",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4999,
+ "totalRows": 5000,
  "headers": [
   "Date",
   "NAV",
@@ -6003,6 +6003,12 @@
    "NAV": "67.7947",
    "Shares Outstanding": "788740",
    "Total Net Assets": "53472662.8568"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "65.2366",
+   "Shares Outstanding": "788740",
+   "Total Net Assets": "51454976.8304"
   }
  ]
 }

@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=TINY&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/TINY-psdlyhld.csv, as of Dec 09 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/TINY-psdlyhld.csv, as of Dec 10 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TINY-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T14:50:29Z",
+  "catalogReadAt": "2026-12-11T06:41:54Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$60.42",
-  "value": 60.42,
-  "asOfDate": "Dec 09 2026"
+  "display": "$58.08",
+  "value": 58.08,
+  "asOfDate": "Dec 10 2026"
  },
  "marketPrice": {
-  "display": "$60.54",
-  "value": 60.54,
-  "asOfDate": "Dec 09 2026"
+  "display": "$57.79",
+  "value": 57.79,
+  "asOfDate": "Dec 10 2026"
  },
  "premiumDiscount": {
-  "display": "0.20%",
-  "value": 0.1986,
+  "display": "-0.50%",
+  "value": -0.4993,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$9.06 M",
-  "value": 9063630.4238,
-  "asOfDate": "Dec 09 2026",
+  "display": "$8.71 M",
+  "value": 8712553.0833,
+  "asOfDate": "Dec 10 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 0.1,
   "yield12MText": "0.10%",
-  "indicatedYield": 0.0546,
-  "indicatedYieldText": "0.05%",
+  "indicatedYield": 0.0568,
+  "indicatedYieldText": "0.06%",
   "secYield": 0.34,
   "secYieldText": "0.34%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -294,8 +294,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 31,
-  "asOfDate": "Dec 09 2026",
-  "asOf": "2026-12-09",
+  "asOfDate": "Dec 10 2026",
+  "asOf": "2026-12-10",
   "headers": [
    "Name",
    "Ticker",
@@ -304,7 +304,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/TINY-psdlyhld.csv, as of Dec 09 2026)",
+  "source": "official ProShares daily holdings download (ByFund/TINY-psdlyhld.csv, as of Dec 10 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -312,9 +312,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 1287,
-  "asOf": "Dec 09 2026",
-  "asOfDate": "Dec 09 2026",
+  "totalRows": 1288,
+  "asOf": "Dec 10 2026",
+  "asOfDate": "Dec 10 2026",
   "headers": [
    "Date",
    "NAV",
@@ -354,43 +354,43 @@
     "rows": [
      {
       "Company": "LG CHEM LTD",
-      "Weight": 5.472299
+      "Weight": 5.73042
      },
      {
       "Company": "NLIGHT INC",
-      "Weight": 5.281782
-     },
-     {
-      "Company": "AXCELIS TECHNOLOGIES INC",
-      "Weight": 5.13803
+      "Weight": 5.259856
      },
      {
       "Company": "JEOL LTD",
-      "Weight": 5.072158
-     },
-     {
-      "Company": "BRUKER CORP",
-      "Weight": 4.928424
-     },
-     {
-      "Company": "VEECO INSTRUMENTS INC",
-      "Weight": 4.925967
-     },
-     {
-      "Company": "CABOT CORP",
-      "Weight": 4.775915
+      "Weight": 5.2467369999999995
      },
      {
       "Company": "JGC HOLDINGS CORP",
-      "Weight": 4.774902
+      "Weight": 5.040843
      },
      {
-      "Company": "ENTEGRIS INC",
-      "Weight": 4.704585
+      "Company": "AXCELIS TECHNOLOGIES INC",
+      "Weight": 4.943365
+     },
+     {
+      "Company": "BRUKER CORP",
+      "Weight": 4.906013
+     },
+     {
+      "Company": "NIKON CORP",
+      "Weight": 4.836103
+     },
+     {
+      "Company": "VEECO INSTRUMENTS INC",
+      "Weight": 4.813164
+     },
+     {
+      "Company": "CABOT CORP",
+      "Weight": 4.705887000000001
      },
      {
       "Company": "QNITY ELECTRONICS INC",
-      "Weight": 4.691468
+      "Weight": 4.543422
      }
     ]
    },
@@ -399,31 +399,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 55.401117
+      "Weight": 54.115276
      },
      {
       "Country": "Japan",
-      "Weight": 19.536786
+      "Weight": 20.311177999999998
      },
      {
       "Country": "South Korea",
-      "Weight": 9.58422
+      "Weight": 9.907570999999999
      },
      {
       "Country": "United Kingdom",
-      "Weight": 4.47092
+      "Weight": 4.47745
      },
      {
       "Country": "Netherlands",
-      "Weight": 4.0968160000000005
+      "Weight": 4.158271
      },
      {
       "Country": "France",
-      "Weight": 3.7241940000000002
+      "Weight": 3.666733
      },
      {
       "Country": "Hong Kong",
-      "Weight": 3.185947
+      "Weight": 3.363521
      }
     ]
    },
@@ -432,27 +432,27 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 55.40111716256524
+      "Weight": 54.11527611268402
      },
      {
       "Currency": "JPY",
-      "Weight": 19.536786300448526
+      "Weight": 20.31117754751743
      },
      {
       "Currency": "KRW",
-      "Weight": 9.584220189404796
+      "Weight": 9.90757116939298
      },
      {
       "Currency": "EUR",
-      "Weight": 7.821009885067712
+      "Weight": 7.825004198411184
      },
      {
       "Currency": "GBP",
-      "Weight": 4.4709197561335
+      "Weight": 4.4774497685601595
      },
      {
       "Currency": "HKD",
-      "Weight": 3.1859467063802214
+      "Weight": 3.3635212034342206
      }
     ]
    },
@@ -461,31 +461,31 @@
     "rows": [
      {
       "Sector": "Semiconductors & Semiconductor",
-      "Weight": 50.000198433630786
+      "Weight": 49.06898987537251
      },
      {
       "Sector": "Technology Hardware & Equipment",
-      "Weight": 17.032686352865014
+      "Weight": 17.19795487506262
      },
      {
       "Sector": "Pharmaceuticals, Biotechnology",
-      "Weight": 11.492034319637627
+      "Weight": 11.54210272837974
      },
      {
       "Sector": "Materials",
-      "Weight": 11.105362916734773
+      "Weight": 11.330709689626325
      },
      {
       "Sector": "Capital Goods",
-      "Weight": 4.7749018928296625
+      "Weight": 5.0408430192937805
      },
      {
       "Sector": "Consumer Durables & Apparel",
-      "Weight": 4.660342080977359
+      "Weight": 4.836102781721978
      },
      {
       "Sector": "Software & Services",
-      "Weight": 0.5332366782260518
+      "Weight": 0.566184462618481
      }
     ]
    }
