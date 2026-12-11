@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=EMDV&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 09 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 10 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EMDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-10T14:50:29Z",
+  "catalogReadAt": "2026-12-11T06:18:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$46.89",
-  "value": 46.89,
-  "asOfDate": "Dec 09 2026"
+  "display": "$46.74",
+  "value": 46.74,
+  "asOfDate": "Dec 10 2026"
  },
  "marketPrice": {
-  "display": "$46.94",
-  "value": 46.94,
-  "asOfDate": "Dec 09 2026"
+  "display": "$46.19",
+  "value": 46.19,
+  "asOfDate": "Dec 10 2026"
  },
  "premiumDiscount": {
-  "display": "0.11%",
-  "value": 0.1066,
+  "display": "-1.18%",
+  "value": -1.1767,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$7.27 M",
-  "value": 7268539.3935,
-  "asOfDate": "Dec 09 2026",
+  "display": "$7.25 M",
+  "value": 7245211.743,
+  "asOfDate": "Dec 10 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 2.35,
   "yield12MText": "2.35%",
-  "indicatedYield": 4.0939,
-  "indicatedYieldText": "4.09%",
+  "indicatedYield": 4.1071,
+  "indicatedYieldText": "4.11%",
   "secYield": 2.66,
   "secYieldText": "2.66%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -554,18 +554,19 @@
  },
  "holdings": {
   "pageSize": 250,
-  "totalRows": 44,
-  "asOfDate": "Dec 09 2026",
-  "asOf": "2026-12-09",
+  "totalRows": 45,
+  "asOfDate": "Dec 10 2026",
+  "asOf": "2026-12-10",
   "headers": [
    "Name",
    "Ticker",
    "Identifier",
    "Weight",
    "Market Value",
-   "Shares Held"
+   "Shares Held",
+   "Exposure Value"
   ],
-  "source": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 09 2026)",
+  "source": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 10 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -573,9 +574,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 2736,
-  "asOf": "Dec 09 2026",
-  "asOfDate": "Dec 09 2026",
+  "totalRows": 2737,
+  "asOf": "Dec 10 2026",
+  "asOfDate": "Dec 10 2026",
   "headers": [
    "Date",
    "NAV",
@@ -748,35 +749,35 @@
     "rows": [
      {
       "Country": "China",
-      "Weight": 43.434925
+      "Weight": 43.888796
      },
      {
       "Country": "India",
-      "Weight": 27.722971
+      "Weight": 27.520852
      },
      {
       "Country": "South Korea",
-      "Weight": 7.753702
+      "Weight": 7.806977
      },
      {
       "Country": "Taiwan",
-      "Weight": 6.9198319999999995
+      "Weight": 6.947241
      },
      {
       "Country": "South Africa",
-      "Weight": 4.856608
+      "Weight": 4.770168
      },
      {
       "Country": "Brazil",
-      "Weight": 4.666133
+      "Weight": 4.504618
      },
      {
       "Country": "Thailand",
-      "Weight": 2.327306
+      "Weight": 2.33562
      },
      {
       "Country": "Mexico",
-      "Weight": 2.318523
+      "Weight": 2.225728
      },
      {
       "Country": "Russian Federation",
@@ -789,43 +790,43 @@
     "rows": [
      {
       "Currency": "CNY",
-      "Weight": 26.76760437014223
+      "Weight": 27.029970631111432
      },
      {
       "Currency": "INR",
-      "Weight": 25.14776856877005
+      "Weight": 25.011610818006424
      },
      {
       "Currency": "HKD",
-      "Weight": 16.66732099985467
+      "Weight": 16.858825341737717
      },
      {
       "Currency": "KRW",
-      "Weight": 7.753701691796196
+      "Weight": 7.806976872550185
      },
      {
       "Currency": "TWD",
-      "Weight": 6.919831848645888
+      "Weight": 6.947240578474643
      },
      {
       "Currency": "ZAR",
-      "Weight": 4.856607920744641
+      "Weight": 4.770168408079902
      },
      {
       "Currency": "BRL",
-      "Weight": 4.666133107169773
+      "Weight": 4.5046177216271595
      },
      {
       "Currency": "USD",
-      "Weight": 2.575202897672538
+      "Weight": 2.509241597254016
      },
      {
       "Currency": "THB",
-      "Weight": 2.3273056110457513
+      "Weight": 2.335620273547457
      },
      {
       "Currency": "MXN",
-      "Weight": 2.318522984158261
+      "Weight": 2.225727757611066
      }
     ]
    },
@@ -834,39 +835,39 @@
     "rows": [
      {
       "Sector": "Information Technology",
-      "Weight": 22.845581312321308
+      "Weight": 22.702204300148576
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 19.752333137790842
+      "Weight": 19.82687928480387
      },
      {
       "Sector": "Financials",
-      "Weight": 18.937738626586025
+      "Weight": 19.083867736514286
      },
      {
       "Sector": "Industrials",
-      "Weight": 16.868864280761013
+      "Weight": 16.777361740812978
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 7.345345739660697
+      "Weight": 7.240227251504164
      },
      {
       "Sector": "Utilities",
-      "Weight": 4.65589393787879
+      "Weight": 4.648594226958296
      },
      {
       "Sector": "Communication Services",
-      "Weight": 4.568714518425699
+      "Weight": 4.588105102832421
      },
      {
       "Sector": "Materials",
-      "Weight": 2.4825053300874376
+      "Weight": 2.547972368120901
      },
      {
       "Sector": "Health Care",
-      "Weight": 2.408535172072138
+      "Weight": 2.413506252901201
      }
     ]
    }
