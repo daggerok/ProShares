@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T06:53:16Z",
+ "generatedAt": "2026-12-11T09:25:08Z",
  "source": {
   "provider": "ProShares Trust / ProShare Advisors LLC (US ETFs and geared ETFs)",
   "market": "us",
@@ -16,7 +16,7 @@
   "splits": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributions": "https://www.proshares.com/api/distributionsummary?fund=<TICKER>&year=<YYYY>",
   "exchange": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "catalogReadAt": "2026-12-11T06:41:54Z"
+  "catalogReadAt": "2026-12-11T09:13:48Z"
  },
  "counts": {
   "funds": 179,
@@ -2350,7 +2350,7 @@
     "maxDrawdown3y": -75.22,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": 65,
+    "vsSpy1y": 64.99,
     "vsSpy3y": -31.28,
     "vsSpy5y": null,
     "vsSpy10y": null,
@@ -10331,7 +10331,7 @@
     "stressReturnSpy": -2.55,
     "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
     "vsQqq1y": 1.13,
-    "vsQqq3y": -11.29,
+    "vsQqq3y": -11.3,
     "vsQqq5y": -4.05,
     "vsQqq10y": -13.88,
     "beta1yQqq": 0.1,
