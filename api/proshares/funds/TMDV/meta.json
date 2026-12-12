@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=TMDV&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/TMDV-psdlyhld.csv, as of Dec 10 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/TMDV-psdlyhld.csv, as of Dec 11 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TMDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-11T06:41:54Z",
+  "catalogReadAt": "2026-12-12T06:38:43Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,14 +42,14 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$52.94",
-  "value": 52.94,
-  "asOfDate": "Dec 10 2026"
+  "display": "$52.86",
+  "value": 52.86,
+  "asOfDate": "Dec 11 2026"
  },
  "marketPrice": {
-  "display": "$52.92",
-  "value": 52.92,
-  "asOfDate": "Dec 10 2026"
+  "display": "$52.84",
+  "value": 52.84,
+  "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
   "display": "-0.04%",
@@ -59,8 +59,8 @@
  },
  "aum": {
   "display": "$4.76 M",
-  "value": 4764265.9357,
-  "asOfDate": "Dec 10 2026",
+  "value": 4757056.8556,
+  "asOfDate": "Dec 11 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 2.45,
   "yield12MText": "2.45%",
-  "indicatedYield": 2.2915,
-  "indicatedYieldText": "2.29%",
+  "indicatedYield": 2.295,
+  "indicatedYieldText": "2.30%",
   "secYield": 2.34,
   "secYieldText": "2.34%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -438,8 +438,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 66,
-  "asOfDate": "Dec 10 2026",
-  "asOf": "2026-12-10",
+  "asOfDate": "Dec 11 2026",
+  "asOf": "2026-12-11",
   "headers": [
    "Name",
    "Ticker",
@@ -448,7 +448,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/TMDV-psdlyhld.csv, as of Dec 10 2026)",
+  "source": "official ProShares daily holdings download (ByFund/TMDV-psdlyhld.csv, as of Dec 11 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -456,9 +456,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 1784,
-  "asOf": "Dec 10 2026",
-  "asOfDate": "Dec 10 2026",
+  "totalRows": 1785,
+  "asOf": "Dec 11 2026",
+  "asOfDate": "Dec 11 2026",
   "headers": [
    "Date",
    "NAV",
@@ -585,11 +585,11 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 98.508517
+      "Weight": 98.466708
      },
      {
       "Country": "Ireland",
-      "Weight": 1.4914830000000001
+      "Weight": 1.5332919999999999
      }
     ]
    },
@@ -607,39 +607,39 @@
     "rows": [
      {
       "Sector": "Consumer Staples",
-      "Weight": 23.039592555753817
+      "Weight": 22.916508247062183
      },
      {
       "Sector": "Industrials",
-      "Weight": 21.144966458832002
+      "Weight": 20.407807694527957
      },
      {
       "Sector": "Financials",
-      "Weight": 14.41578211806917
+      "Weight": 14.612903772382992
      },
      {
       "Sector": "Utilities",
-      "Weight": 13.79279824960666
+      "Weight": 14.014094274951292
      },
      {
       "Sector": "Materials",
-      "Weight": 11.95063653277279
+      "Weight": 12.223529077388468
      },
      {
       "Sector": "Health Care",
-      "Weight": 6.0444285931475985
+      "Weight": 6.081931234869027
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 4.789293359004229
+      "Weight": 4.710064269412791
      },
      {
       "Sector": "Real Estate",
-      "Weight": 2.8170938551892433
+      "Weight": 3.0591304581080827
      },
      {
       "Sector": "Energy",
-      "Weight": 1.5301080960343316
+      "Weight": 1.4895007481581737
      }
     ]
    }

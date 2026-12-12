@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=FB&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/FB-psdlyhld.csv, as of Dec 10 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/FB-psdlyhld.csv, as of Dec 11 2026)",
   "historySource": "official ProShares NAV history file (ByFund/FB-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-11T06:41:54Z",
+  "catalogReadAt": "2026-12-12T06:38:43Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -42,32 +42,32 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$43.44",
-  "value": 43.44,
-  "asOfDate": "Dec 10 2026"
+  "display": "$43.47",
+  "value": 43.47,
+  "asOfDate": "Dec 11 2026"
  },
  "marketPrice": {
-  "display": "$43.39",
-  "value": 43.39,
-  "asOfDate": "Dec 10 2026"
+  "display": "$43.44",
+  "value": 43.44,
+  "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
-  "display": "-0.12%",
-  "value": -0.1151,
+  "display": "-0.07%",
+  "value": -0.069,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
   "display": "$3.91 M",
-  "value": 3909661.4402,
-  "asOfDate": "Dec 10 2026",
+  "value": 3912559.4724,
+  "asOfDate": "Dec 11 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
   "dividendYield": null,
   "dividendYieldText": "—",
   "dividendYieldKind": "official ProShares 12-Month Yield (sum of the last 12 months of dividends / the last month's NAV plus capital-gain distributions)",
-  "effectiveYield": 0.8361,
+  "effectiveYield": 0.8355,
   "effectiveYieldText": "0.84%",
   "effectiveYieldBasis": "indicated yield computed by the updater from the latest official distribution (ProShares publishes no 12-Month Yield for this fund)",
   "effectiveYieldBasisCode": "indicated",
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": null,
   "yield12MText": "—",
-  "indicatedYield": 0.8361,
+  "indicatedYield": 0.8355,
   "indicatedYieldText": "0.84%",
   "secYield": null,
   "secYieldText": "—",
@@ -231,8 +231,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 505,
-  "asOfDate": "Dec 10 2026",
-  "asOf": "2026-12-10",
+  "asOfDate": "Dec 11 2026",
+  "asOf": "2026-12-11",
   "headers": [
    "Name",
    "Ticker",
@@ -242,7 +242,7 @@
    "Shares Held",
    "Exposure Value"
   ],
-  "source": "official ProShares daily holdings download (ByFund/FB-psdlyhld.csv, as of Dec 10 2026)",
+  "source": "official ProShares daily holdings download (ByFund/FB-psdlyhld.csv, as of Dec 11 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json",
@@ -252,9 +252,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 370,
-  "asOf": "Dec 10 2026",
-  "asOfDate": "Dec 10 2026",
+  "totalRows": 371,
+  "asOf": "Dec 11 2026",
+  "asOfDate": "Dec 11 2026",
   "headers": [
    "Date",
    "NAV",
@@ -270,13 +270,13 @@
   "characteristics": {},
   "characteristicsAsOf": "—",
   "index": {
-   "Expiration Date 12/11/": "2026",
-   "Strike Price - Short Call": "7,180",
-   "Strike Price - Long Put": "7,115",
-   "Strike Price - Short Put": "6,960",
-   "FIGI - Short Call BBG026LN3JV": "1",
-   "FIGI - Long Put BBG026WP3PQ": "6",
-   "FIGI - Short Put BBG026LMX2J": "1",
+   "Expiration Date 12/14/": "2026",
+   "Strike Price - Short Call": "7,185",
+   "Strike Price - Long Put": "7,125",
+   "Strike Price - Short Put": "6,980",
+   "FIGI - Short Call BBG026ZGV1N": "8",
+   "FIGI - Long Put BBG026HNHM": "62",
+   "FIGI - Short Put BBG026WP2HH": "5",
    "Total Number of Holdings": "503",
    "Price/Earnings Ratio": "24.77",
    "Price/Book Ratio": "5.59",

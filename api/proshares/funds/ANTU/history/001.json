@@ -2,7 +2,7 @@
  "ticker": "ANTU",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 14,
+ "totalRows": 15,
  "headers": [
   "Date",
   "NAV",
@@ -93,6 +93,12 @@
    "NAV": "40.1889",
    "Shares Outstanding": "1110000",
    "Total Net Assets": "44609719.1889"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "43.8906",
+   "Shares Outstanding": "1145000",
+   "Total Net Assets": "50254780.8906"
   }
  ]
 }

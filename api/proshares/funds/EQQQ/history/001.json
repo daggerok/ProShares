@@ -2,7 +2,7 @@
  "ticker": "EQQQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 101,
+ "totalRows": 102,
  "headers": [
   "Date",
   "NAV",
@@ -615,6 +615,12 @@
    "NAV": "33.277",
    "Shares Outstanding": "140000",
    "Total Net Assets": "4658813.277"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "33.7271",
+   "Shares Outstanding": "140000",
+   "Total Net Assets": "4721827.7271"
   }
  ]
 }

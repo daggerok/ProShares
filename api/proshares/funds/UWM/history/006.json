@@ -2,7 +2,7 @@
  "ticker": "UWM",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5004,
+ "totalRows": 5005,
  "headers": [
   "Date",
   "NAV",
@@ -33,6 +33,12 @@
    "NAV": "50.1458",
    "Shares Outstanding": "3650000",
    "Total Net Assets": "183032170"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "49.8669",
+   "Shares Outstanding": "3600000",
+   "Total Net Assets": "179520840"
   }
  ]
 }

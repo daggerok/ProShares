@@ -2,7 +2,7 @@
  "ticker": "RB",
  "page": 6,
  "pageSize": 250,
- "totalRows": 1943,
+ "totalRows": 1961,
  "headers": [
   "Name",
   "Ticker",
@@ -14,236 +14,551 @@
  ],
  "rows": [
   {
-   "Name": "PONCE FINANCIAL GROUP INC",
-   "Ticker": "PDLB",
-   "Identifier": "BMF8HX4",
-   "Weight": "0.0125761942",
-   "Market Value": "143.29",
+   "Name": "ENERGY VAULT HOLDINGS INC",
+   "Ticker": "NRGV",
+   "Identifier": "BNYF0L2",
+   "Weight": "0.0133490762",
+   "Market Value": "152.11",
+   "Shares Held": "53",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ADARX PHARMACEUTICALS INC COMMON STOCK USD 0.0001",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0133315243",
+   "Market Value": "151.91",
+   "Shares Held": "11",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CITIZENS FINANCIAL SERVICES",
+   "Ticker": "CZFS",
+   "Identifier": "2651592",
+   "Weight": "0.0133201156",
+   "Market Value": "151.78",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PRA GROUP INC",
+   "Ticker": "PRAA",
+   "Identifier": "BSHZ3P9",
+   "Weight": "0.0132937878",
+   "Market Value": "151.48",
+   "Shares Held": "14",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PRIVATE BANCORP OF AMERICA INC COMMON STOCK USD",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0132937878",
+   "Market Value": "151.48",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CITIZENS & NORTHERN CORP",
+   "Ticker": "CZNC",
+   "Identifier": "2420662",
+   "Weight": "0.0132850119",
+   "Market Value": "151.38",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ACLARIS THERAPEUTICS INC",
+   "Ticker": "ACRS",
+   "Identifier": "BYV2W40",
+   "Weight": "0.0132692152",
+   "Market Value": "151.2",
+   "Shares Held": "42",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HONEST CO INC/THE",
+   "Ticker": "HNST",
+   "Identifier": "BMF1LH5",
+   "Weight": "0.0132639496",
+   "Market Value": "151.14",
+   "Shares Held": "33",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "MASTERCRAFT BOAT HOLDINGS IN",
+   "Ticker": "MCFT",
+   "Identifier": "BDTYR13",
+   "Weight": "0.0132446426",
+   "Market Value": "150.92",
    "Shares Held": "7",
    "Exposure Value": "—"
   },
   {
-   "Name": "ROCKY BRANDS INC",
-   "Ticker": "RCKY",
-   "Identifier": "2746915",
-   "Weight": "0.0125647844",
-   "Market Value": "143.16",
-   "Shares Held": "3",
+   "Name": "ROOT INC/OH -CLASS A",
+   "Ticker": "ROOT",
+   "Identifier": "BNV0HC0",
+   "Weight": "0.0132165596",
+   "Market Value": "150.6",
+   "Shares Held": "4",
    "Exposure Value": "—"
   },
   {
-   "Name": "ASP ISOTOPES INC",
-   "Ticker": "ASPI",
-   "Identifier": "BPBJFJ4",
-   "Weight": "0.0125331882",
-   "Market Value": "142.8",
-   "Shares Held": "51",
+   "Name": "COMMUNITY HEALTHCARE TRUST I",
+   "Ticker": "CHCT",
+   "Identifier": "BXC87C3",
+   "Weight": "0.0132077836",
+   "Market Value": "150.5",
+   "Shares Held": "10",
    "Exposure Value": "—"
   },
   {
-   "Name": "FIRST BANK/HAMILTON NJ",
-   "Ticker": "FRBA",
-   "Identifier": "B1VQ1H7",
-   "Weight": "0.0125191454",
-   "Market Value": "142.64",
+   "Name": "BRIDGEWATER BANCSHARES INC",
+   "Ticker": "BWB",
+   "Identifier": "BFMZC67",
+   "Weight": "0.0131990077",
+   "Market Value": "150.4",
    "Shares Held": "8",
    "Exposure Value": "—"
   },
   {
-   "Name": "AVIDIA BANCORP INC",
-   "Ticker": "AVBC",
-   "Identifier": "BPK5QM3",
-   "Weight": "0.0124840384",
-   "Market Value": "142.24",
+   "Name": "CONSOLIDATED WATER CO-ORD SH",
+   "Ticker": "CWCO",
+   "Identifier": "2099095",
+   "Weight": "0.0131481073",
+   "Market Value": "149.82",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GENIE ENERGY LTD-B",
+   "Ticker": "GNE",
+   "Identifier": "B725NJ1",
+   "Weight": "0.0131428417",
+   "Market Value": "149.76",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PACIFIC BIOSCIENCES OF CALIF",
+   "Ticker": "PACB",
+   "Identifier": "B4N8MH9",
+   "Weight": "0.0131165139",
+   "Market Value": "149.46",
+   "Shares Held": "106",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SIERRA BANCORP",
+   "Ticker": "BSRR",
+   "Identifier": "2586315",
+   "Weight": "0.0131077380",
+   "Market Value": "149.36",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ONE LIBERTY PROPERTIES INC",
+   "Ticker": "OLP",
+   "Identifier": "2659615",
+   "Weight": "0.0129620574",
+   "Market Value": "147.7",
    "Shares Held": "7",
    "Exposure Value": "—"
   },
   {
-   "Name": "WABASH NATIONAL CORP",
-   "Ticker": "WNC",
-   "Identifier": "2932048",
-   "Weight": "0.0124840384",
-   "Market Value": "142.24",
-   "Shares Held": "14",
+   "Name": "MEDIAALPHA INC-CLASS A",
+   "Ticker": "MAX",
+   "Identifier": "BLR8XV5",
+   "Weight": "0.0129550367",
+   "Market Value": "147.62",
+   "Shares Held": "11",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AQUESTIVE THERAPEUTICS INC",
+   "Ticker": "AQST",
+   "Identifier": "BYVQJ96",
+   "Weight": "0.0129532815",
+   "Market Value": "147.6",
+   "Shares Held": "36",
    "Exposure Value": "—"
   },
   {
    "Name": "DINE BRANDS GLOBAL INC",
    "Ticker": "DIN",
    "Identifier": "2456957",
-   "Weight": "0.0124173352",
-   "Market Value": "141.48",
+   "Weight": "0.0129041362",
+   "Market Value": "147.04",
    "Shares Held": "4",
    "Exposure Value": "—"
   },
   {
-   "Name": "XMAX INC",
-   "Ticker": "XMAX",
-   "Identifier": "BR1XW55",
-   "Weight": "0.0124155798",
-   "Market Value": "141.46",
-   "Shares Held": "22",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "COLONY BANKCORP",
-   "Ticker": "CBAN",
-   "Identifier": "2492917",
-   "Weight": "0.0124068031",
-   "Market Value": "141.36",
-   "Shares Held": "8",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SANDRIDGE ENERGY INC",
-   "Ticker": "SD",
-   "Identifier": "BD1XH30",
-   "Weight": "0.0123646747",
-   "Market Value": "140.88",
-   "Shares Held": "12",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CORMEDIX INC",
-   "Ticker": "CRMD",
-   "Identifier": "BJ0LT31",
-   "Weight": "0.0123225463",
-   "Market Value": "140.4",
-   "Shares Held": "27",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PRIME MEDICINE INC",
-   "Ticker": "PRME",
-   "Identifier": "BPBJFM7",
-   "Weight": "0.0122944608",
-   "Market Value": "140.08",
-   "Shares Held": "34",
+   "Name": "FORESTAR GROUP INC",
+   "Ticker": "FOR",
+   "Identifier": "BF16ZX9",
+   "Weight": "0.0128883396",
+   "Market Value": "146.86",
+   "Shares Held": "7",
    "Exposure Value": "—"
   },
   {
    "Name": "HUDSON PACIFIC PROPERTIES IN",
    "Ticker": "HPP",
    "Identifier": "BTTQTR1",
-   "Weight": "0.0122900724",
-   "Market Value": "140.03",
-   "Shares Held": "19",
+   "Weight": "0.0128830740",
+   "Market Value": "146.8",
+   "Shares Held": "20",
    "Exposure Value": "—"
   },
   {
-   "Name": "FULGENT GENETICS INC",
-   "Ticker": "FLGT",
-   "Identifier": "BYQBFQ5",
-   "Weight": "0.0122856840",
-   "Market Value": "139.98",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FRONTVIEW REIT INC",
-   "Ticker": "FVR",
-   "Identifier": "BRC3PL1",
-   "Weight": "0.0122593538",
-   "Market Value": "139.68",
-   "Shares Held": "8",
+   "Name": "CAPITAL BANCORP INC/MD",
+   "Ticker": "CBNK",
+   "Identifier": "BGQT8S6",
+   "Weight": "0.0128479702",
+   "Market Value": "146.4",
+   "Shares Held": "4",
    "Exposure Value": "—"
   },
   {
    "Name": "CYTOMX THERAPEUTICS INC",
    "Ticker": "CTMX",
    "Identifier": "BYWVTY5",
-   "Weight": "0.0122347789",
-   "Market Value": "139.4",
-   "Shares Held": "68",
+   "Weight": "0.0128374391",
+   "Market Value": "146.28",
+   "Shares Held": "69",
    "Exposure Value": "—"
   },
   {
-   "Name": "HEARTLAND EXPRESS INC",
-   "Ticker": "HTLD",
-   "Identifier": "2414018",
-   "Weight": "0.0122260022",
-   "Market Value": "139.3",
-   "Shares Held": "14",
+   "Name": "MAMA'S CREATIONS INC",
+   "Ticker": "MAMA",
+   "Identifier": "B8X64T7",
+   "Weight": "0.0127707420",
+   "Market Value": "145.52",
+   "Shares Held": "17",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ROCKY BRANDS INC",
+   "Ticker": "RCKY",
+   "Identifier": "2746915",
+   "Weight": "0.0127558229",
+   "Market Value": "145.35",
+   "Shares Held": "3",
    "Exposure Value": "—"
   },
   {
    "Name": "LIGHTPATH TECHNOLOGIES INC-A",
    "Ticker": "LPTH",
    "Identifier": "2449128",
-   "Weight": "0.0121926505",
-   "Market Value": "138.92",
-   "Shares Held": "23",
+   "Weight": "0.0127426590",
+   "Market Value": "145.2",
+   "Shares Held": "24",
    "Exposure Value": "—"
   },
   {
-   "Name": "I3 VERTICALS INC-CLASS A",
-   "Ticker": "IIIV",
-   "Identifier": "BF2G4D1",
-   "Weight": "0.0121707087",
-   "Market Value": "138.67",
-   "Shares Held": "7",
+   "Name": "STITCH FIX INC-CLASS A",
+   "Ticker": "SFIX",
+   "Identifier": "BF3FPW3",
+   "Weight": "0.0127163312",
+   "Market Value": "144.9",
+   "Shares Held": "42",
    "Exposure Value": "—"
   },
   {
-   "Name": "MALIBU BOATS INC - A",
-   "Ticker": "MBUU",
-   "Identifier": "BJ38KJ2",
-   "Weight": "0.0121461338",
-   "Market Value": "138.39",
-   "Shares Held": "7",
+   "Name": "ALECTOR INC",
+   "Ticker": "ALEC",
+   "Identifier": "BJ4LDC4",
+   "Weight": "0.0126768395",
+   "Market Value": "144.45",
+   "Shares Held": "45",
    "Exposure Value": "—"
   },
   {
-   "Name": "BRIGHTSPIRE CAPITAL INC",
-   "Ticker": "BRSP",
-   "Identifier": "BN7VBP8",
-   "Weight": "0.0121145375",
-   "Market Value": "138.03",
-   "Shares Held": "43",
+   "Name": "AMERICAN INTEGRITY INSURANCE",
+   "Ticker": "AII",
+   "Identifier": "BTRVNC1",
+   "Weight": "0.0126373478",
+   "Market Value": "144",
+   "Shares Held": "5",
    "Exposure Value": "—"
   },
   {
-   "Name": "N-ABLE INC",
-   "Ticker": "NABL",
-   "Identifier": "BMBR683",
-   "Weight": "0.0120943510",
-   "Market Value": "137.8",
-   "Shares Held": "26",
+   "Name": "WABASH NATIONAL CORP",
+   "Ticker": "WNC",
+   "Identifier": "2932048",
+   "Weight": "0.0126180407",
+   "Market Value": "143.78",
+   "Shares Held": "14",
    "Exposure Value": "—"
   },
   {
-   "Name": "GREENLIGHT CAPITAL RE LTD-A",
-   "Ticker": "GLRE",
-   "Identifier": "B1XRCZ3",
-   "Weight": "0.0120618771",
-   "Market Value": "137.43",
-   "Shares Held": "9",
+   "Name": "CORMEDIX INC",
+   "Ticker": "CRMD",
+   "Identifier": "BJ0LT31",
+   "Weight": "0.0125820594",
+   "Market Value": "143.37",
+   "Shares Held": "27",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CARRIAGE SERVICES INC",
+   "Ticker": "CSV",
+   "Identifier": "2177786",
+   "Weight": "0.0125759162",
+   "Market Value": "143.3",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FIRST BANK/HAMILTON NJ",
+   "Ticker": "FRBA",
+   "Identifier": "B1VQ1H7",
+   "Weight": "0.0125530988",
+   "Market Value": "143.04",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BANK OF MARIN BANCORP/CA",
+   "Ticker": "BMRC",
+   "Identifier": "2647375",
+   "Weight": "0.0125162399",
+   "Market Value": "142.62",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ALUMIS INC",
+   "Ticker": "ALMS",
+   "Identifier": "BPLQG36",
+   "Weight": "0.0125021984",
+   "Market Value": "142.46",
+   "Shares Held": "34",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FARMLAND PARTNERS INC",
+   "Ticker": "FPI",
+   "Identifier": "BKZH191",
+   "Weight": "0.0124706050",
+   "Market Value": "142.1",
+   "Shares Held": "14",
    "Exposure Value": "—"
   },
   {
    "Name": "PORTILLO'S INC-CL A",
    "Ticker": "PTLO",
    "Identifier": "BNV0RN1",
-   "Weight": "0.0120065836",
-   "Market Value": "136.8",
-   "Shares Held": "24",
+   "Weight": "0.0124398892",
+   "Market Value": "141.75",
+   "Shares Held": "25",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FRONTVIEW REIT INC",
+   "Ticker": "FVR",
+   "Identifier": "BRC3PL1",
+   "Weight": "0.0124337461",
+   "Market Value": "141.68",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PONCE FINANCIAL GROUP INC",
+   "Ticker": "PDLB",
+   "Identifier": "BMF8HX4",
+   "Weight": "0.0124153166",
+   "Market Value": "141.47",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "C4 THERAPEUTICS INC",
+   "Ticker": "CCCC",
+   "Identifier": "BKX9NQ0",
+   "Weight": "0.0124135614",
+   "Market Value": "141.45",
+   "Shares Held": "41",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CHAINCE DIGITAL HOLDINGS INC",
+   "Ticker": "CD",
+   "Identifier": "BQMRYT7",
+   "Weight": "0.0123846008",
+   "Market Value": "141.12",
+   "Shares Held": "36",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ACHIEVE LIFE SCIENCES INC",
+   "Ticker": "QUIT",
+   "Identifier": "BLD0Z08",
+   "Weight": "0.0123442315",
+   "Market Value": "140.66",
+   "Shares Held": "26",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RUM GROUP INC",
+   "Ticker": "RUM",
+   "Identifier": "BMGCGK5",
+   "Weight": "0.0123328228",
+   "Market Value": "140.53",
+   "Shares Held": "35",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HEARTLAND EXPRESS INC",
+   "Ticker": "HTLD",
+   "Identifier": "2414018",
+   "Weight": "0.0123108830",
+   "Market Value": "140.28",
+   "Shares Held": "14",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ASP ISOTOPES INC",
+   "Ticker": "ASPI",
+   "Identifier": "BPBJFJ4",
+   "Weight": "0.0122301444",
+   "Market Value": "139.36",
+   "Shares Held": "52",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "COLONY BANKCORP",
+   "Ticker": "CBAN",
+   "Identifier": "2492917",
+   "Weight": "0.0121107916",
+   "Market Value": "138",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "I3 VERTICALS INC-CLASS A",
+   "Ticker": "IIIV",
+   "Identifier": "BF2G4D1",
+   "Weight": "0.0120958725",
+   "Market Value": "137.83",
+   "Shares Held": "7",
    "Exposure Value": "—"
   },
   {
    "Name": "NATURAL GROCERS BY VITAMIN C",
    "Ticker": "NGVC",
    "Identifier": "B82C9Z7",
-   "Weight": "0.0119978069",
-   "Market Value": "136.7",
+   "Weight": "0.0120318082",
+   "Market Value": "137.1",
    "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GREENLIGHT CAPITAL RE LTD-A",
+   "Ticker": "GLRE",
+   "Identifier": "B1XRCZ3",
+   "Weight": "0.0120212771",
+   "Market Value": "136.98",
+   "Shares Held": "9",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "INDIE SEMICONDUCTOR INC-A",
+   "Ticker": "INDI",
+   "Identifier": "BP4W0C8",
+   "Weight": "0.0120133787",
+   "Market Value": "136.89",
+   "Shares Held": "81",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "OIL STATES INTERNATIONAL INC",
+   "Ticker": "OIS",
+   "Identifier": "2724472",
+   "Weight": "0.0119607231",
+   "Market Value": "136.29",
+   "Shares Held": "21",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "QUANTUM CORP COMMON STOCK USD 0.01",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0119580903",
+   "Market Value": "136.26",
+   "Shares Held": "9",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SAUL CENTERS INC",
+   "Ticker": "BFS",
+   "Identifier": "2777777",
+   "Weight": "0.0119572127",
+   "Market Value": "136.25",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "N-ABLE INC",
+   "Ticker": "NABL",
+   "Identifier": "BMBR683",
+   "Weight": "0.0119563352",
+   "Market Value": "136.24",
+   "Shares Held": "26",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "MALIBU BOATS INC - A",
+   "Ticker": "MBUU",
+   "Identifier": "BJ38KJ2",
+   "Weight": "0.0119300073",
+   "Market Value": "135.94",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ENERGY RECOVERY INC",
+   "Ticker": "ERII",
+   "Identifier": "B3B5J07",
+   "Weight": "0.0119221090",
+   "Market Value": "135.85",
+   "Shares Held": "19",
    "Exposure Value": "—"
   },
   {
    "Name": "ARDENT HEALTH INC",
    "Ticker": "ARDT",
    "Identifier": "BSF1W07",
-   "Weight": "0.0119574339",
-   "Market Value": "136.24",
+   "Weight": "0.0119071899",
+   "Market Value": "135.68",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AVALO THERAPEUTICS INC",
+   "Ticker": "AVTX",
+   "Identifier": "BSKSFB5",
+   "Weight": "0.0118554119",
+   "Market Value": "135.09",
+   "Shares Held": "19",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BRIGHTSPIRE CAPITAL INC",
+   "Ticker": "BRSP",
+   "Identifier": "BN7VBP8",
+   "Weight": "0.0118378600",
+   "Market Value": "134.89",
+   "Shares Held": "41",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TIPTREE INC",
+   "Ticker": "TIPT",
+   "Identifier": "BC30V41",
+   "Weight": "0.0118159202",
+   "Market Value": "134.64",
    "Shares Held": "8",
    "Exposure Value": "—"
   },
@@ -251,1124 +566,233 @@
    "Name": "RBB BANCORP",
    "Ticker": "RBB",
    "Identifier": "B8BBRW8",
-   "Weight": "0.0118959967",
-   "Market Value": "135.54",
+   "Weight": "0.0117264056",
+   "Market Value": "133.62",
    "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SAUL CENTERS INC",
-   "Ticker": "BFS",
-   "Identifier": "2777777",
-   "Weight": "0.0118529906",
-   "Market Value": "135.05",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "OCUGEN INC",
-   "Ticker": "OCGN",
-   "Identifier": "BK71M09",
-   "Weight": "0.0117669785",
-   "Market Value": "134.07",
-   "Shares Held": "123",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SHATTUCK LABS INC",
-   "Ticker": "STTK",
-   "Identifier": "BM8FWT3",
-   "Weight": "0.0116906209",
-   "Market Value": "133.2",
-   "Shares Held": "30",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BANKWELL FINANCIAL GROUP INC",
-   "Ticker": "BWFG",
-   "Identifier": "BCRXSS9",
-   "Weight": "0.0116800888",
-   "Market Value": "133.08",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CIVEO CORP",
-   "Ticker": "CVEO",
-   "Identifier": "BN0TDP3",
-   "Weight": "0.0116344497",
-   "Market Value": "132.56",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ENERGY RECOVERY INC",
-   "Ticker": "ERII",
-   "Identifier": "B3B5J07",
-   "Weight": "0.0116230400",
-   "Market Value": "132.43",
-   "Shares Held": "19",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "YESWAY INC-A",
-   "Ticker": "YSWY",
-   "Identifier": "BT5HF25",
-   "Weight": "0.0116063642",
-   "Market Value": "132.24",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FRANKLIN FINANCIAL SERVICES",
-   "Ticker": "FRAF",
-   "Identifier": "B019C32",
-   "Weight": "0.0115765232",
-   "Market Value": "131.9",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FIRST BANCORP INC/ME",
-   "Ticker": "FNLC",
-   "Identifier": "2353047",
-   "Weight": "0.0115537037",
-   "Market Value": "131.64",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "JEFFERSON CAPITAL INC",
-   "Ticker": "JCAP",
-   "Identifier": "BV4K5N0",
-   "Weight": "0.0115317618",
-   "Market Value": "131.39",
-   "Shares Held": "7",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GEVO INC",
-   "Ticker": "GEVO",
-   "Identifier": "BGDLVV9",
-   "Weight": "0.0114729577",
-   "Market Value": "130.72",
-   "Shares Held": "86",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CERENCE INC",
-   "Ticker": "CRNC",
-   "Identifier": "BJNPYY6",
-   "Weight": "0.0114589149",
-   "Market Value": "130.56",
-   "Shares Held": "16",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HAWKEYE 360 INC",
-   "Ticker": "HAWK",
-   "Identifier": "BX566N8",
-   "Weight": "0.0114580372",
-   "Market Value": "130.55",
-   "Shares Held": "7",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PROTHENA CORP PLC",
-   "Ticker": "PRTA",
-   "Identifier": "B91XRN2",
-   "Weight": "0.0114448721",
-   "Market Value": "130.4",
-   "Shares Held": "16",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "TEJON RANCH CO",
-   "Ticker": "TRC",
-   "Identifier": "2880448",
-   "Weight": "0.0114238079",
-   "Market Value": "130.16",
-   "Shares Held": "8",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INDIE SEMICONDUCTOR INC-A",
-   "Ticker": "INDI",
-   "Identifier": "BP4W0C8",
-   "Weight": "0.0114211749",
-   "Market Value": "130.13",
-   "Shares Held": "77",
    "Exposure Value": "—"
   },
   {
    "Name": "M-TRON INDUSTRIES INC",
    "Ticker": "MPTI",
    "Identifier": "BMQ67R1",
-   "Weight": "0.0114115205",
-   "Market Value": "130.02",
+   "Weight": "0.0117070986",
+   "Market Value": "133.4",
    "Shares Held": "2",
    "Exposure Value": "—"
   },
   {
-   "Name": "NORWOOD FINANCIAL CORP",
-   "Ticker": "NWFL",
-   "Identifier": "2549233",
-   "Weight": "0.0113079549",
-   "Market Value": "128.84",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FTAI INFRASTRUCTURE INC",
-   "Ticker": "FIP",
-   "Identifier": "BPSJQ05",
-   "Weight": "0.0112868907",
-   "Market Value": "128.6",
-   "Shares Held": "40",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "KARDIGAN INC",
-   "Ticker": "KARD",
-   "Identifier": "BXFJCF1",
-   "Weight": "0.0112781140",
-   "Market Value": "128.5",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "TIMBERLAND BANCORP INC",
-   "Ticker": "TSBK",
-   "Identifier": "2147734",
-   "Weight": "0.0112746033",
-   "Market Value": "128.46",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NEUROGENE INC",
-   "Ticker": "NGNE",
-   "Identifier": "BS2F741",
-   "Weight": "0.0112166768",
-   "Market Value": "127.8",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ADVANSIX INC",
-   "Ticker": "ASIX",
-   "Identifier": "BYMMZL7",
-   "Weight": "0.0111640163",
-   "Market Value": "127.2",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "REDWOOD TRUST INC",
-   "Ticker": "RWT",
-   "Identifier": "2730877",
-   "Weight": "0.0111376861",
-   "Market Value": "126.9",
-   "Shares Held": "45",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ETHAN ALLEN INTERIORS INC",
-   "Ticker": "ETD",
-   "Identifier": "2320825",
-   "Weight": "0.0111297870",
-   "Market Value": "126.81",
-   "Shares Held": "9",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SAVERS VALUE VILLAGE INC",
-   "Ticker": "SVV",
-   "Identifier": "BQLSDL6",
-   "Weight": "0.0110832703",
-   "Market Value": "126.28",
-   "Shares Held": "14",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "C4 THERAPEUTICS INC",
-   "Ticker": "CCCC",
-   "Identifier": "BKX9NQ0",
-   "Weight": "0.0110578178",
-   "Market Value": "125.99",
-   "Shares Held": "37",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ONE LIBERTY PROPERTIES INC",
-   "Ticker": "OLP",
-   "Identifier": "2659615",
-   "Weight": "0.0110534294",
-   "Market Value": "125.94",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ALAMAR BIOSCIENCES INC",
-   "Ticker": "ALMR",
-   "Identifier": "BVPYJ06",
-   "Weight": "0.0110455303",
-   "Market Value": "125.85",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AEBI SCHMIDT HOLDING AG",
-   "Ticker": "AEBI",
-   "Identifier": "BRJHSC8",
-   "Weight": "0.0109972582",
-   "Market Value": "125.3",
-   "Shares Held": "14",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AVALO THERAPEUTICS INC",
-   "Ticker": "AVTX",
-   "Identifier": "BSKSFB5",
-   "Weight": "0.0109955029",
-   "Market Value": "125.28",
-   "Shares Held": "18",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INVESTAR HOLDING CORP",
-   "Ticker": "ISTR",
-   "Identifier": "BNGY4R1",
-   "Weight": "0.0109358210",
-   "Market Value": "124.6",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "DIAMEDICA THERAPEUTICS INC",
-   "Ticker": "DMAC",
-   "Identifier": "BGT0PL8",
-   "Weight": "0.0108849159",
-   "Market Value": "124.02",
-   "Shares Held": "13",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "OPUS GENETICS INC",
-   "Ticker": "IRD",
-   "Identifier": "BKPSQY4",
-   "Weight": "0.0108831606",
-   "Market Value": "124",
-   "Shares Held": "25",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NEW ERA ENERGY & DIGITAL INC",
-   "Ticker": "NUAI",
-   "Identifier": "BSS9S00",
-   "Weight": "0.0108559527",
-   "Market Value": "123.69",
+   "Name": "SHATTUCK LABS INC",
+   "Ticker": "STTK",
+   "Identifier": "BM8FWT3",
+   "Weight": "0.0116983226",
+   "Market Value": "133.3",
    "Shares Held": "31",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INTREPID POTASH INC",
-   "Ticker": "IPI",
-   "Identifier": "BMDNMT2",
-   "Weight": "0.0108269894",
-   "Market Value": "123.36",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FIDELITY D&D BANCORP INC",
-   "Ticker": "FDBC",
-   "Identifier": "2610913",
-   "Weight": "0.0108252341",
-   "Market Value": "123.34",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "WORLD ACCEPTANCE CORP",
-   "Ticker": "WRLD",
-   "Identifier": "2981181",
-   "Weight": "0.0107883718",
-   "Market Value": "122.92",
-   "Shares Held": "1",
    "Exposure Value": "—"
   },
   {
    "Name": "AEVA TECHNOLOGIES INC",
    "Ticker": "AEVA",
    "Identifier": "BSB8D21",
-   "Weight": "0.0107822280",
-   "Market Value": "122.85",
-   "Shares Held": "13",
+   "Weight": "0.0116965675",
+   "Market Value": "133.28",
+   "Shares Held": "14",
    "Exposure Value": "—"
   },
   {
-   "Name": "PUMA BIOTECHNOLOGY INC",
-   "Ticker": "PBYI",
-   "Identifier": "B7F2TY6",
-   "Weight": "0.0107567755",
-   "Market Value": "122.56",
+   "Name": "CERENCE INC",
+   "Ticker": "CRNC",
+   "Identifier": "BJNPYY6",
+   "Weight": "0.0116965675",
+   "Market Value": "133.28",
    "Shares Held": "16",
    "Exposure Value": "—"
   },
   {
-   "Name": "NIOCORP DEVELOPMENTS LTD",
-   "Ticker": "NB",
-   "Identifier": "BMYD3L0",
-   "Weight": "0.0107453657",
-   "Market Value": "122.43",
-   "Shares Held": "53",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RADIANT LOGISTICS INC",
-   "Ticker": "RLGT",
-   "Identifier": "B065G33",
-   "Weight": "0.0107365890",
-   "Market Value": "122.33",
-   "Shares Held": "13",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "KELLY SERVICES INC -A",
-   "Ticker": "KELYA",
-   "Identifier": "2487117",
-   "Weight": "0.0107251792",
-   "Market Value": "122.2",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AEVEX CORP-CL A",
-   "Ticker": "AVEX",
-   "Identifier": "BVPKF40",
-   "Weight": "0.0107146471",
-   "Market Value": "122.08",
+   "Name": "JEFFERSON CAPITAL INC",
+   "Ticker": "JCAP",
+   "Identifier": "BV4K5N0",
+   "Weight": "0.0116904243",
+   "Market Value": "133.21",
    "Shares Held": "7",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HOVNANIAN ENTERPRISES-A",
-   "Ticker": "HOV",
-   "Identifier": "BJ5KPZ7",
-   "Weight": "0.0107111364",
-   "Market Value": "122.04",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HALLADOR ENERGY CO",
-   "Ticker": "HNRG",
-   "Identifier": "2404978",
-   "Weight": "0.0106909499",
-   "Market Value": "121.81",
-   "Shares Held": "13",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "MISTRAS GROUP INC",
-   "Ticker": "MG",
-   "Identifier": "B4WCCG1",
-   "Weight": "0.0106795402",
-   "Market Value": "121.68",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ATLANTA BRAVES HOLDINGS IN-A",
-   "Ticker": "BATRA",
-   "Identifier": "BRF2GC3",
-   "Weight": "0.0106760295",
-   "Market Value": "121.64",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GMR SOLUTIONS INC-A",
-   "Ticker": "GMRS",
-   "Identifier": "BX73DV4",
-   "Weight": "0.0106584760",
-   "Market Value": "121.44",
-   "Shares Held": "11",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NAVIENT HOLDINGS INC",
-   "Ticker": "NAVI",
-   "Identifier": "BVBR2D3",
-   "Weight": "0.0105777299",
-   "Market Value": "120.52",
-   "Shares Held": "23",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FLOTEK INDUSTRIES INC",
-   "Ticker": "FTK",
-   "Identifier": "BR56603",
-   "Weight": "0.0105628095",
-   "Market Value": "120.35",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "MIMEDX GROUP INC",
-   "Ticker": "MDXG",
-   "Identifier": "B1Z3TW5",
-   "Weight": "0.0105294579",
-   "Market Value": "119.97",
-   "Shares Held": "43",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NATURAL GAS SERVICES GROUP",
-   "Ticker": "NGS",
-   "Identifier": "2986153",
-   "Weight": "0.0105250695",
-   "Market Value": "119.92",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "VISTA GOLD CORP",
-   "Ticker": "VGZ",
-   "Identifier": "B1XFD43",
-   "Weight": "0.0104513449",
-   "Market Value": "119.08",
-   "Shares Held": "52",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CRITICAL METALS CORP",
-   "Ticker": "CRML",
-   "Identifier": "BSNX0D4",
-   "Weight": "0.0104294030",
-   "Market Value": "118.83",
-   "Shares Held": "51",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "REZOLUTE INC",
-   "Ticker": "RZLT",
-   "Identifier": "BMY7XX4",
-   "Weight": "0.0104197486",
-   "Market Value": "118.72",
-   "Shares Held": "28",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AMERISAFE INC",
-   "Ticker": "AMSF",
-   "Identifier": "B0PPHS6",
-   "Weight": "0.0103951737",
-   "Market Value": "118.44",
-   "Shares Held": "7",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ASSEMBLY BIOSCIENCES INC",
-   "Ticker": "ASMB",
-   "Identifier": "BSF1TH3",
-   "Weight": "0.0103477793",
-   "Market Value": "117.9",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "YORK SPACE SYSTEMS INC",
-   "Ticker": "YSS",
-   "Identifier": "BV4MN09",
-   "Weight": "0.0102819537",
-   "Market Value": "117.15",
-   "Shares Held": "33",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "STRATA CRITICAL MEDICAL INC",
-   "Ticker": "SRTA",
-   "Identifier": "BL9ZHM3",
-   "Weight": "0.0102687886",
-   "Market Value": "117",
-   "Shares Held": "25",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PURECYCLE TECHNOLOGIES INC",
-   "Ticker": "PCT",
-   "Identifier": "BLNB073",
-   "Weight": "0.0102319263",
-   "Market Value": "116.58",
-   "Shares Held": "58",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NEXXEN INTERNATIONAL LTD",
-   "Ticker": "NEXN",
-   "Identifier": "BP4YTP0",
-   "Weight": "0.0102161282",
-   "Market Value": "116.4",
-   "Shares Held": "12",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AMERICAN INTEGRITY INSURANCE",
-   "Ticker": "AII",
-   "Identifier": "BTRVNC1",
-   "Weight": "0.0102055961",
-   "Market Value": "116.28",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ODDITY TECH LTD-CL A",
-   "Ticker": "ODD",
-   "Identifier": "BM9HHR1",
-   "Weight": "0.0101897979",
-   "Market Value": "116.1",
-   "Shares Held": "9",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "VITAL FARMS INC",
-   "Ticker": "VITL",
-   "Identifier": "BL6JSP8",
-   "Weight": "0.0101432812",
-   "Market Value": "115.57",
-   "Shares Held": "13",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "MCGRAW HILL INC",
-   "Ticker": "MH",
-   "Identifier": "BTMJ5B3",
-   "Weight": "0.0101266054",
-   "Market Value": "115.38",
-   "Shares Held": "9",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "OXFORD INDUSTRIES INC",
-   "Ticker": "OXM",
-   "Identifier": "2665300",
-   "Weight": "0.0100888654",
-   "Market Value": "114.95",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PARKE BANCORP INC",
-   "Ticker": "PKBK",
-   "Identifier": "2095145",
-   "Weight": "0.0100862324",
-   "Market Value": "114.92",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PLUMAS BANCORP",
-   "Ticker": "PLBC",
-   "Identifier": "2025056",
-   "Weight": "0.0100651682",
-   "Market Value": "114.68",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ATN INTERNATIONAL INC",
-   "Ticker": "ATNI",
-   "Identifier": "BDC84D3",
-   "Weight": "0.0099984649",
-   "Market Value": "113.92",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BAYCOM CORP",
-   "Ticker": "BCML",
-   "Identifier": "BYSTY59",
-   "Weight": "0.0099493152",
-   "Market Value": "113.36",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NEXPOINT RESIDENTIAL",
-   "Ticker": "NXRT",
-   "Identifier": "BWC6PW6",
-   "Weight": "0.0099493152",
-   "Market Value": "113.36",
-   "Shares Held": "8",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GINKGO BIOWORKS HOLDINGS INC",
-   "Ticker": "DNA",
-   "Identifier": "BQ2JNX0",
-   "Weight": "0.0099221073",
-   "Market Value": "113.05",
-   "Shares Held": "17",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NEWSMAX INC",
-   "Ticker": "NMAX",
-   "Identifier": "BT9TQK2",
-   "Weight": "0.0099221073",
-   "Market Value": "113.05",
-   "Shares Held": "17",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SOLID POWER INC",
-   "Ticker": "SLDP",
-   "Identifier": "BMG79C3",
-   "Weight": "0.0098992878",
-   "Market Value": "112.79",
-   "Shares Held": "73",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "VANDA PHARMACEUTICALS INC",
-   "Ticker": "VNDA",
-   "Identifier": "B12W3P6",
-   "Weight": "0.0098562817",
-   "Market Value": "112.3",
-   "Shares Held": "20",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NANO NUCLEAR ENERGY INC",
-   "Ticker": "NNE",
-   "Identifier": "BPDH477",
-   "Weight": "0.0098439943",
-   "Market Value": "112.16",
-   "Shares Held": "16",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HAVERTY FURNITURE",
-   "Ticker": "HVT",
-   "Identifier": "2414245",
-   "Weight": "0.0098431166",
-   "Market Value": "112.15",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "TRUEBLUE INC",
-   "Ticker": "TBI",
-   "Identifier": "2519849",
-   "Weight": "0.0098387282",
-   "Market Value": "112.1",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LIBERTY LATIN AMERIC-CL A",
-   "Ticker": "LILA",
-   "Identifier": "BD9Q3P5",
-   "Weight": "0.0097992329",
-   "Market Value": "111.65",
-   "Shares Held": "11",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CALEDONIA MINING CORP PLC",
-   "Ticker": "CMCL",
-   "Identifier": "BF0XVC2",
-   "Weight": "0.0096526613",
-   "Market Value": "109.98",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "KARAT PACKAGING INC",
-   "Ticker": "KRT",
-   "Identifier": "BKDZ6W5",
-   "Weight": "0.0096500283",
-   "Market Value": "109.95",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PANGAEA LOGISTICS SOLUTIONS",
-   "Ticker": "PANL",
-   "Identifier": "BRGCNJ8",
-   "Weight": "0.0096368632",
-   "Market Value": "109.8",
-   "Shares Held": "12",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "B&G FOODS INC",
-   "Ticker": "BGS",
-   "Identifier": "B034L49",
-   "Weight": "0.0096333525",
-   "Market Value": "109.76",
-   "Shares Held": "28",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RELMADA THERAPEUTICS INC",
-   "Ticker": "RLMD",
-   "Identifier": "BK71LV3",
-   "Weight": "0.0095192548",
-   "Market Value": "108.46",
-   "Shares Held": "34",
    "Exposure Value": "—"
   },
   {
    "Name": "NORTHEAST COMMUNITY BANCORP",
    "Ticker": "NECB",
    "Identifier": "BL97CD5",
-   "Weight": "0.0095139888",
-   "Market Value": "108.4",
-   "Shares Held": "4",
+   "Weight": "0.0116807708",
+   "Market Value": "133.1",
+   "Shares Held": "5",
    "Exposure Value": "—"
   },
   {
-   "Name": "ASPEN AEROGELS INC",
-   "Ticker": "ASPN",
-   "Identifier": "BN65SM7",
-   "Weight": "0.0094999460",
-   "Market Value": "108.24",
-   "Shares Held": "24",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RAYONIER ADVANCED MATERIALS",
-   "Ticker": "RYAM",
-   "Identifier": "BN458W9",
-   "Weight": "0.0094999460",
-   "Market Value": "108.24",
-   "Shares Held": "22",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ALECTOR INC",
-   "Ticker": "ALEC",
-   "Identifier": "BJ4LDC4",
-   "Weight": "0.0094894139",
-   "Market Value": "108.12",
-   "Shares Held": "34",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "VIEMED HEALTHCARE INC",
-   "Ticker": "VMD",
-   "Identifier": "BFFK5Z9",
-   "Weight": "0.0094367534",
-   "Market Value": "107.52",
-   "Shares Held": "12",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RED CAT HOLDINGS INC",
-   "Ticker": "RCAT",
-   "Identifier": "BJBLT85",
-   "Weight": "0.0094349981",
-   "Market Value": "107.5",
-   "Shares Held": "50",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "UNITED STATES ANTIMONY CORP",
-   "Ticker": "UAMY",
-   "Identifier": "2910668",
-   "Weight": "0.0094349981",
-   "Market Value": "107.5",
-   "Shares Held": "50",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INDUSTRIAL LOGISTICS PROPERT",
-   "Ticker": "ILPT",
-   "Identifier": "BFFK7S6",
-   "Weight": "0.0094086679",
-   "Market Value": "107.2",
-   "Shares Held": "20",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FRIEDMAN INDUSTRIES",
-   "Ticker": "FRD",
-   "Identifier": "2352420",
-   "Weight": "0.0094077902",
-   "Market Value": "107.19",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SUMMIT MIDSTREAM CORP",
-   "Ticker": "SMC",
-   "Identifier": "BNM9H26",
-   "Weight": "0.0093840930",
-   "Market Value": "106.92",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ODYSSEY THERAPEUTICS INC",
-   "Ticker": "ODTX",
-   "Identifier": "BSLN3C6",
-   "Weight": "0.0093630288",
-   "Market Value": "106.68",
+   "Name": "YESWAY INC-A",
+   "Ticker": "YSWY",
+   "Identifier": "BT5HF25",
+   "Weight": "0.0116579533",
+   "Market Value": "132.84",
    "Shares Held": "6",
    "Exposure Value": "—"
   },
   {
-   "Name": "CITI TRENDS INC",
-   "Ticker": "CTRN",
-   "Identifier": "B06FLD8",
-   "Weight": "0.0093524967",
-   "Market Value": "106.56",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ISABELLA BANK CORP",
-   "Ticker": "ISBA",
-   "Identifier": "2521941",
-   "Weight": "0.0093156344",
-   "Market Value": "106.14",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PCB BANCORP",
-   "Ticker": "PCB",
-   "Identifier": "BKLTT20",
-   "Weight": "0.0092893042",
-   "Market Value": "105.84",
+   "Name": "FIRST BANCORP INC/ME",
+   "Ticker": "FNLC",
+   "Identifier": "2353047",
+   "Weight": "0.0116088081",
+   "Market Value": "132.28",
    "Shares Held": "4",
    "Exposure Value": "—"
   },
   {
-   "Name": "HACKETT GROUP INC/THE",
-   "Ticker": "HCKT",
-   "Identifier": "2249254",
-   "Weight": "0.0092682400",
-   "Market Value": "105.6",
+   "Name": "SANDRIDGE ENERGY INC",
+   "Ticker": "SD",
+   "Identifier": "BD1XH30",
+   "Weight": "0.0116052977",
+   "Market Value": "132.24",
+   "Shares Held": "12",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ODDITY TECH LTD-CL A",
+   "Ticker": "ODD",
+   "Identifier": "BM9HHR1",
+   "Weight": "0.0115842355",
+   "Market Value": "132",
+   "Shares Held": "11",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GEVO INC",
+   "Ticker": "GEVO",
+   "Identifier": "BGDLVV9",
+   "Weight": "0.0115596628",
+   "Market Value": "131.72",
+   "Shares Held": "89",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HAWKEYE 360 INC",
+   "Ticker": "HAWK",
+   "Identifier": "BX566N8",
+   "Weight": "0.0115429886",
+   "Market Value": "131.53",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CIVEO CORP",
+   "Ticker": "CVEO",
+   "Identifier": "BN0TDP3",
+   "Weight": "0.0115210487",
+   "Market Value": "131.28",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TEJON RANCH CO",
+   "Ticker": "TRC",
+   "Identifier": "2880448",
+   "Weight": "0.0114578620",
+   "Market Value": "130.56",
    "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FRANKLIN FINANCIAL SERVICES",
+   "Ticker": "FRAF",
+   "Identifier": "B019C32",
+   "Weight": "0.0113086711",
+   "Market Value": "128.86",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NEUROGENE INC",
+   "Ticker": "NGNE",
+   "Identifier": "BS2F741",
+   "Weight": "0.0112472395",
+   "Market Value": "128.16",
+   "Shares Held": "6",
    "Exposure Value": "—"
   },
   {
    "Name": "ORCHESTRA BIOMED HOLDINGS IN",
    "Ticker": "OBIO",
    "Identifier": "BPRB2N7",
-   "Weight": "0.0092524418",
-   "Market Value": "105.42",
-   "Shares Held": "14",
+   "Weight": "0.0111893184",
+   "Market Value": "127.5",
+   "Shares Held": "15",
    "Exposure Value": "—"
   },
   {
-   "Name": "CLEARFIELD INC",
-   "Ticker": "CLFD",
-   "Identifier": "2002059",
-   "Weight": "0.0092436651",
-   "Market Value": "105.32",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GENESCO INC",
-   "Ticker": "GCO",
-   "Identifier": "2367101",
-   "Weight": "0.0092296223",
-   "Market Value": "105.16",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BANK7 CORP",
-   "Ticker": "BSVN",
-   "Identifier": "BFMN421",
-   "Weight": "0.0092278670",
-   "Market Value": "105.14",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NRC HEALTH",
-   "Ticker": "NRC",
-   "Identifier": "B8W3QK4",
-   "Weight": "0.0092155795",
-   "Market Value": "105",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "JOHN MARSHALL BANCORP INC",
-   "Ticker": "JMSB",
-   "Identifier": "BF04JD2",
-   "Weight": "0.0092111912",
-   "Market Value": "104.95",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PRIMIS FINANCIAL CORP",
-   "Ticker": "FRST",
-   "Identifier": "BMTRDW8",
-   "Weight": "0.0091769619",
-   "Market Value": "104.56",
-   "Shares Held": "8",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GRANITE RIDGE RESOURCES INC",
-   "Ticker": "GRNT",
-   "Identifier": "BPJKCW1",
-   "Weight": "0.0091278121",
-   "Market Value": "104",
-   "Shares Held": "20",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CENTRAL GARDEN & PET CO",
-   "Ticker": "CENT",
-   "Identifier": "2183868",
-   "Weight": "0.0090865614",
-   "Market Value": "103.53",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "COMMUNITY BANCORP INC/VT",
-   "Ticker": "CMTV",
-   "Identifier": "2502098",
-   "Weight": "0.0090804177",
-   "Market Value": "103.46",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FERROGLOBE PLC",
-   "Ticker": "GSM",
-   "Identifier": "BYW6GV6",
-   "Weight": "0.0090558428",
-   "Market Value": "103.18",
-   "Shares Held": "44",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "W&T OFFSHORE INC",
-   "Ticker": "WTI",
-   "Identifier": "B01Z7M4",
-   "Weight": "0.0090312679",
-   "Market Value": "102.9",
-   "Shares Held": "35",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GENERATE BIOMEDICINES INC",
-   "Ticker": "GENB",
-   "Identifier": "BVN2WZ8",
-   "Weight": "0.0090286349",
-   "Market Value": "102.87",
-   "Shares Held": "9",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "DONEGAL GROUP INC-CL A",
-   "Ticker": "DGICA",
-   "Identifier": "2752730",
-   "Weight": "0.0090260019",
-   "Market Value": "102.84",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "WESTROCK COFFEE CO",
-   "Ticker": "WEST",
-   "Identifier": "BN4Q5D2",
-   "Weight": "0.0090189805",
-   "Market Value": "102.76",
-   "Shares Held": "14",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ATEA PHARMACEUTICALS INC",
-   "Ticker": "AVIR",
-   "Identifier": "BLN9Z50",
-   "Weight": "0.0089908949",
-   "Market Value": "102.44",
-   "Shares Held": "26",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "908 DEVICES INC",
-   "Ticker": "MASS",
-   "Identifier": "BM8GQP0",
-   "Weight": "0.0089882619",
-   "Market Value": "102.41",
+   "Name": "KELLY SERVICES INC -A",
+   "Ticker": "KELYA",
+   "Identifier": "2487117",
+   "Weight": "0.0111498266",
+   "Market Value": "127.05",
    "Shares Held": "11",
    "Exposure Value": "—"
   },
   {
-   "Name": "REPUBLIC AIRWAYS HOLDINGS IN",
-   "Ticker": "RJET",
-   "Identifier": "BTZ9W97",
-   "Weight": "0.0089873842",
-   "Market Value": "102.4",
-   "Shares Held": "5",
+   "Name": "OPUS GENETICS INC",
+   "Ticker": "IRD",
+   "Identifier": "BKPSQY4",
+   "Weight": "0.0111234988",
+   "Market Value": "126.75",
+   "Shares Held": "25",
    "Exposure Value": "—"
   },
   {
-   "Name": "LUMEXA IMAGING HOLDINGS INC",
-   "Ticker": "LMRI",
-   "Identifier": "BWH3RP9",
-   "Weight": "0.0089575433",
-   "Market Value": "102.06",
-   "Shares Held": "7",
+   "Name": "HIVE DIGITAL TECHNOLOGIES LTD COMMON STOCK CAD 0",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0110998038",
+   "Market Value": "126.48",
+   "Shares Held": "102",
    "Exposure Value": "—"
   },
   {
-   "Name": "RXSIGHT INC",
-   "Ticker": "RXST",
-   "Identifier": "BMJ0GR3",
-   "Weight": "0.0089452559",
-   "Market Value": "101.92",
+   "Name": "BANKWELL FINANCIAL GROUP INC",
+   "Ticker": "BWFG",
+   "Identifier": "BCRXSS9",
+   "Weight": "0.0110989262",
+   "Market Value": "126.47",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AEBI SCHMIDT HOLDING AG",
+   "Ticker": "AEBI",
+   "Identifier": "BRJHSC8",
+   "Weight": "0.0110822519",
+   "Market Value": "126.28",
    "Shares Held": "14",
    "Exposure Value": "—"
   },
   {
-   "Name": "BRIGHT MINDS BIOSCIENCES INC",
-   "Ticker": "DRUG",
-   "Identifier": "BMV2FD6",
-   "Weight": "0.0089443782",
-   "Market Value": "101.91",
-   "Shares Held": "3",
+   "Name": "YORK SPACE SYSTEMS INC",
+   "Ticker": "YSS",
+   "Identifier": "BV4MN09",
+   "Weight": "0.0110699656",
+   "Market Value": "126.14",
+   "Shares Held": "34",
    "Exposure Value": "—"
   },
   {
-   "Name": "CALERES INC",
-   "Ticker": "CAL",
-   "Identifier": "BWX4MD9",
-   "Weight": "0.0089312131",
-   "Market Value": "101.76",
-   "Shares Held": "12",
+   "Name": "HALLADOR ENERGY CO",
+   "Ticker": "HNRG",
+   "Identifier": "2404978",
+   "Weight": "0.0110576793",
+   "Market Value": "126",
+   "Shares Held": "14",
    "Exposure Value": "—"
   },
   {
-   "Name": "ASURE SOFTWARE INC",
-   "Ticker": "ASUR",
-   "Identifier": "2932037",
-   "Weight": "0.0089101489",
-   "Market Value": "101.52",
-   "Shares Held": "9",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "VILLAGE SUPER MARKET-CLASS A",
-   "Ticker": "VLGEA",
-   "Identifier": "2929211",
-   "Weight": "0.0089022498",
-   "Market Value": "101.43",
+   "Name": "TIMBERLAND BANCORP INC",
+   "Ticker": "TSBK",
+   "Identifier": "2147734",
+   "Weight": "0.0109971254",
+   "Market Value": "125.31",
    "Shares Held": "3",
    "Exposure Value": "—"
   },
@@ -1376,503 +800,512 @@
    "Name": "INNOVATIVE SOLUTIONS & SUPP",
    "Ticker": "IA",
    "Identifier": "2616397",
-   "Weight": "0.0088601215",
-   "Market Value": "100.95",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "C & F FINANCIAL CORP",
-   "Ticker": "CFFI",
-   "Identifier": "2494515",
-   "Weight": "0.0087951736",
-   "Market Value": "100.21",
-   "Shares Held": "1",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ALTIMMUNE INC",
-   "Ticker": "ALT",
-   "Identifier": "BFY7DC4",
-   "Weight": "0.0087811308",
-   "Market Value": "100.05",
-   "Shares Held": "69",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SMARTRENT INC",
-   "Ticker": "SMRT",
-   "Identifier": "BPCHD26",
-   "Weight": "0.0087609443",
-   "Market Value": "99.82",
-   "Shares Held": "62",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "COOPER-STANDARD HOLDING",
-   "Ticker": "CPS",
-   "Identifier": "B51JS17",
-   "Weight": "0.0087416354",
-   "Market Value": "99.6",
+   "Weight": "0.0109418370",
+   "Market Value": "124.68",
    "Shares Held": "6",
    "Exposure Value": "—"
   },
   {
-   "Name": "PERMA-PIPE INTERNATIONAL HOL",
-   "Ticker": "PPIH",
-   "Identifier": "BDD0V60",
-   "Weight": "0.0087311033",
-   "Market Value": "99.48",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "8X8 INC",
-   "Ticker": "EGHT",
-   "Identifier": "2037170",
-   "Weight": "0.0086837089",
-   "Market Value": "98.94",
-   "Shares Held": "51",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INFUSYSTEM HOLDINGS INC",
-   "Ticker": "INFU",
-   "Identifier": "B17FVR8",
-   "Weight": "0.0086810759",
-   "Market Value": "98.91",
-   "Shares Held": "7",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "STARZ ENTERTAINMENT CORP",
-   "Ticker": "STRZ",
-   "Identifier": "BVDGZ39",
-   "Weight": "0.0086538680",
-   "Market Value": "98.6",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CLEARWATER PAPER CORP",
-   "Ticker": "CLW",
-   "Identifier": "B3K9Z35",
-   "Weight": "0.0086363145",
-   "Market Value": "98.4",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CONTINEUM THERAPEUTICS INC-A",
-   "Ticker": "CTNM",
-   "Identifier": "BPRBTY7",
-   "Weight": "0.0086363145",
-   "Market Value": "98.4",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "JAKKS PACIFIC INC",
-   "Ticker": "JAKK",
-   "Identifier": "BN2R7Z3",
-   "Weight": "0.0086284155",
-   "Market Value": "98.31",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GREENE BANCORP INC",
-   "Ticker": "GCBC",
-   "Identifier": "2647751",
-   "Weight": "0.0085994522",
-   "Market Value": "97.98",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CAMPING WORLD HOLDINGS INC-A",
-   "Ticker": "CWH",
-   "Identifier": "BDCBXH9",
-   "Weight": "0.0085731220",
-   "Market Value": "97.68",
-   "Shares Held": "22",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "VOX ROYALTY CORP",
-   "Ticker": "VOXR",
-   "Identifier": "BMZ6F89",
-   "Weight": "0.0085590792",
-   "Market Value": "97.52",
-   "Shares Held": "23",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SATELLOGIC INC-A",
-   "Ticker": "SATL",
-   "Identifier": "BT8QHD4",
-   "Weight": "0.0085573238",
-   "Market Value": "97.5",
-   "Shares Held": "39",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "EDITAS MEDICINE INC",
-   "Ticker": "EDIT",
-   "Identifier": "BZ8FPH3",
-   "Weight": "0.0085546908",
-   "Market Value": "97.47",
-   "Shares Held": "57",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "DESIGN THERAPEUTICS INC",
-   "Ticker": "DSGN",
-   "Identifier": "BMFK3H6",
-   "Weight": "0.0085538131",
-   "Market Value": "97.46",
-   "Shares Held": "11",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AVIDBANK HOLDINGS INC",
-   "Ticker": "AVBH",
-   "Identifier": "B3XR1X8",
-   "Weight": "0.0084941313",
-   "Market Value": "96.78",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ALPINE INCOME PROPERTY TRUST",
-   "Ticker": "PINE",
-   "Identifier": "BKMQX40",
-   "Weight": "0.0084835992",
-   "Market Value": "96.66",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SEAPORT THERAPEUTICS INC",
-   "Ticker": "SPTX",
-   "Identifier": "BVVC863",
-   "Weight": "0.0084783332",
-   "Market Value": "96.6",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "OUTDOOR HOLDING CO",
-   "Ticker": "POWW",
-   "Identifier": "BD8GP05",
-   "Weight": "0.0084678011",
-   "Market Value": "96.48",
-   "Shares Held": "36",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SUNSHINE SILVER MINING & REF",
-   "Ticker": "SSMR",
-   "Identifier": "BV3PYS4",
-   "Weight": "0.0084537583",
-   "Market Value": "96.32",
-   "Shares Held": "8",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AMC GLOBAL MEDIA INC",
-   "Ticker": "AMCX",
-   "Identifier": "B4MG4Z6",
-   "Weight": "0.0084432262",
-   "Market Value": "96.2",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RMR GROUP INC/THE - A",
-   "Ticker": "RMR",
-   "Identifier": "BZ1N455",
-   "Weight": "0.0084309388",
-   "Market Value": "96.06",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NORTHPOINTE BANCSHARES INC",
-   "Ticker": "NPB",
-   "Identifier": "BSNQ293",
-   "Weight": "0.0084230397",
-   "Market Value": "95.97",
-   "Shares Held": "7",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AGENUS INC",
-   "Ticker": "AGEN",
-   "Identifier": "BRJF7G9",
-   "Weight": "0.0084046085",
-   "Market Value": "95.76",
-   "Shares Held": "14",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "POWERFLEET INC",
-   "Ticker": "AIOT",
-   "Identifier": "BKLX9J9",
-   "Weight": "0.0083975871",
-   "Market Value": "95.68",
-   "Shares Held": "46",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "POWER SOLUTIONS INTERNATIONA",
-   "Ticker": "PSIX",
-   "Identifier": "B6YVN56",
-   "Weight": "0.0083703792",
-   "Market Value": "95.37",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PRIORITY TECHNOLOGY HOLDINGS",
-   "Ticker": "PRTH",
-   "Identifier": "BZ9NRB4",
-   "Weight": "0.0083624802",
-   "Market Value": "95.28",
-   "Shares Held": "12",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SHOULDER INNOVATIONS INC",
-   "Ticker": "SI",
-   "Identifier": "BVPKHC2",
-   "Weight": "0.0083624802",
-   "Market Value": "95.28",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "EMERGENT BIOSOLUTIONS INC",
-   "Ticker": "EBS",
-   "Identifier": "B1HJLW5",
-   "Weight": "0.0083379053",
-   "Market Value": "95",
-   "Shares Held": "19",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "APPLIED AEROSPACE & DEFENSE",
-   "Ticker": "AADX",
-   "Identifier": "BT24ZK7",
-   "Weight": "0.0082641806",
-   "Market Value": "94.16",
-   "Shares Held": "11",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "KRISPY KREME INC",
-   "Ticker": "DNUT",
-   "Identifier": "BL97B49",
-   "Weight": "0.0082545262",
-   "Market Value": "94.05",
-   "Shares Held": "33",
+   "Name": "PROTHENA CORP PLC",
+   "Ticker": "PRTA",
+   "Identifier": "B91XRN2",
+   "Weight": "0.0109260403",
+   "Market Value": "124.5",
+   "Shares Held": "15",
    "Exposure Value": "—"
   },
   {
    "Name": "SURROZEN INC",
    "Ticker": "SRZN",
    "Identifier": "BPDHGT3",
-   "Weight": "0.0082518932",
-   "Market Value": "94.02",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RIMINI STREET INC",
-   "Ticker": "RMNI",
-   "Identifier": "BDD0HG2",
-   "Weight": "0.0082466272",
-   "Market Value": "93.96",
-   "Shares Held": "18",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HYLIION HOLDINGS CORP",
-   "Ticker": "HYLN",
-   "Identifier": "BLF8447",
-   "Weight": "0.0082360951",
-   "Market Value": "93.84",
-   "Shares Held": "46",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ORION GROUP HOLDINGS INC",
-   "Ticker": "ORN",
-   "Identifier": "B1WTHL1",
-   "Weight": "0.0082202969",
-   "Market Value": "93.66",
-   "Shares Held": "14",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BARNES & NOBLE EDUCATION INC",
-   "Ticker": "BNED",
-   "Identifier": "BNNRMX5",
-   "Weight": "0.0082150309",
-   "Market Value": "93.6",
-   "Shares Held": "6",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BOSTON OMAHA CORP-CL A",
-   "Ticker": "BOC",
-   "Identifier": "BZB2L51",
-   "Weight": "0.0082080095",
-   "Market Value": "93.52",
-   "Shares Held": "7",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GLADSTONE LAND CORP",
-   "Ticker": "LAND",
-   "Identifier": "B83TNY4",
-   "Weight": "0.0081887007",
-   "Market Value": "93.3",
-   "Shares Held": "15",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FULCRUM THERAPEUTICS INC",
-   "Ticker": "FULC",
-   "Identifier": "BJDX8Z9",
-   "Weight": "0.0081729025",
-   "Market Value": "93.12",
-   "Shares Held": "24",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LCNB CORPORATION",
-   "Ticker": "LCNB",
-   "Identifier": "2283917",
-   "Weight": "0.0081492053",
-   "Market Value": "92.85",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PHATHOM PHARMACEUTICALS INC",
-   "Ticker": "PHAT",
-   "Identifier": "BJLKVS6",
-   "Weight": "0.0081202421",
-   "Market Value": "92.52",
-   "Shares Held": "18",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "VIRGINIA NATIONAL BANKSHARES",
-   "Ticker": "VABK",
-   "Identifier": "BHBFXS1",
-   "Weight": "0.0081193644",
-   "Market Value": "92.51",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ENANTA PHARMACEUTICALS INC",
-   "Ticker": "ENTA",
-   "Identifier": "B9L5200",
-   "Weight": "0.0081009332",
-   "Market Value": "92.3",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ALUMIS INC",
-   "Ticker": "ALMS",
-   "Identifier": "BPLQG36",
-   "Weight": "0.0080851351",
-   "Market Value": "92.12",
-   "Shares Held": "28",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SPYGLASS PHARMA INC",
-   "Ticker": "SGP",
-   "Identifier": "BQGFD12",
-   "Weight": "0.0080781137",
-   "Market Value": "92.04",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "OAK VALLEY BANCORP",
-   "Ticker": "OVLY",
-   "Identifier": "B019FQ6",
-   "Weight": "0.0080702146",
-   "Market Value": "91.95",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "COMMERCIAL BANCGROUP INC",
-   "Ticker": "CBK",
-   "Identifier": "BTLP0D9",
-   "Weight": "0.0080465174",
-   "Market Value": "91.68",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "NERDWALLET INC-CL A",
-   "Ticker": "NRDS",
-   "Identifier": "BMTW8S4",
-   "Weight": "0.0080465174",
-   "Market Value": "91.68",
-   "Shares Held": "12",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PROTALIX BIOTHERAPEUTICS INC",
-   "Ticker": "PLX",
-   "Identifier": "BJ9RYW4",
-   "Weight": "0.0080430067",
-   "Market Value": "91.64",
-   "Shares Held": "29",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CLARITEV CORP",
-   "Ticker": "CTEV",
-   "Identifier": "BRQPHW8",
-   "Weight": "0.0080114105",
-   "Market Value": "91.28",
+   "Weight": "0.0109207747",
+   "Market Value": "124.44",
    "Shares Held": "4",
    "Exposure Value": "—"
   },
   {
-   "Name": "REGIONAL MANAGEMENT CORP",
-   "Ticker": "RM",
-   "Identifier": "B719DK5",
-   "Weight": "0.0080070221",
-   "Market Value": "91.23",
-   "Shares Held": "3",
+   "Name": "ADVANSIX INC",
+   "Ticker": "ASIX",
+   "Identifier": "BYMMZL7",
+   "Weight": "0.0109084884",
+   "Market Value": "124.3",
+   "Shares Held": "10",
    "Exposure Value": "—"
   },
   {
-   "Name": "WEYCO GROUP INC",
-   "Ticker": "WEYS",
-   "Identifier": "2947774",
-   "Weight": "0.0079921016",
-   "Market Value": "91.06",
+   "Name": "NORWOOD FINANCIAL CORP",
+   "Ticker": "NWFL",
+   "Identifier": "2549233",
+   "Weight": "0.0108997125",
+   "Market Value": "124.2",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ACCELEVATION HOLDINGS CORP COMMON STOCK USD 0.0001",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0108891813",
+   "Market Value": "124.08",
+   "Shares Held": "11",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FTAI INFRASTRUCTURE INC",
+   "Ticker": "FIP",
+   "Identifier": "BPSJQ05",
+   "Weight": "0.0108821606",
+   "Market Value": "124",
+   "Shares Held": "40",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "WORLD ACCEPTANCE CORP",
+   "Ticker": "WRLD",
+   "Identifier": "2981181",
+   "Weight": "0.0108751398",
+   "Market Value": "123.92",
+   "Shares Held": "1",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ATLANTA BRAVES HOLDINGS IN-A",
+   "Ticker": "BATRA",
+   "Identifier": "BRF2GC3",
+   "Weight": "0.0108681191",
+   "Market Value": "123.84",
    "Shares Held": "2",
    "Exposure Value": "—"
   },
   {
-   "Name": "STITCH FIX INC-CLASS A",
-   "Ticker": "SFIX",
-   "Identifier": "BF3FPW3",
-   "Weight": "0.0079885909",
-   "Market Value": "91.02",
+   "Name": "INVESTAR HOLDING CORP",
+   "Ticker": "ISTR",
+   "Identifier": "BNGY4R1",
+   "Weight": "0.0108295050",
+   "Market Value": "123.4",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RADIANT LOGISTICS INC",
+   "Ticker": "RLGT",
+   "Identifier": "B065G33",
+   "Weight": "0.0108154635",
+   "Market Value": "123.24",
+   "Shares Held": "13",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NAVIENT HOLDINGS INC",
+   "Ticker": "NAVI",
+   "Identifier": "BVBR2D3",
+   "Weight": "0.0107987892",
+   "Market Value": "123.05",
+   "Shares Held": "23",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "MIMEDX GROUP INC",
+   "Ticker": "MDXG",
+   "Identifier": "B1Z3TW5",
+   "Weight": "0.0107926460",
+   "Market Value": "122.98",
+   "Shares Held": "43",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "B&G FOODS INC",
+   "Ticker": "BGS",
+   "Identifier": "B034L49",
+   "Weight": "0.0107908909",
+   "Market Value": "122.96",
+   "Shares Held": "29",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "VISTA GOLD CORP",
+   "Ticker": "VGZ",
+   "Identifier": "B1XFD43",
+   "Weight": "0.0107908909",
+   "Market Value": "122.96",
+   "Shares Held": "53",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "OXFORD INDUSTRIES INC",
+   "Ticker": "OXM",
+   "Identifier": "2665300",
+   "Weight": "0.0107461336",
+   "Market Value": "122.45",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GINKGO BIOWORKS HOLDINGS INC",
+   "Ticker": "DNA",
+   "Identifier": "BQ2JNX0",
+   "Weight": "0.0106943556",
+   "Market Value": "121.86",
+   "Shares Held": "18",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "STARZ ENTERTAINMENT CORP",
+   "Ticker": "STRZ",
+   "Identifier": "BVDGZ39",
+   "Weight": "0.0106934780",
+   "Market Value": "121.85",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "REZOLUTE INC",
+   "Ticker": "RZLT",
+   "Identifier": "BMY7XX4",
+   "Weight": "0.0106890900",
+   "Market Value": "121.8",
+   "Shares Held": "29",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ASPEN AEROGELS INC",
+   "Ticker": "ASPN",
+   "Identifier": "BN65SM7",
+   "Weight": "0.0106864572",
+   "Market Value": "121.77",
+   "Shares Held": "27",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "MISTRAS GROUP INC",
+   "Ticker": "MG",
+   "Identifier": "B4WCCG1",
+   "Weight": "0.0106785589",
+   "Market Value": "121.68",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AVIDIA BANCORP INC",
+   "Ticker": "AVBC",
+   "Identifier": "BPK5QM3",
+   "Weight": "0.0106206377",
+   "Market Value": "121.02",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "INTREPID POTASH INC",
+   "Ticker": "IPI",
+   "Identifier": "BMDNMT2",
+   "Weight": "0.0106188825",
+   "Market Value": "121",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CRITICAL METALS CORP",
+   "Ticker": "CRML",
+   "Identifier": "BSNX0D4",
+   "Weight": "0.0106048410",
+   "Market Value": "120.84",
+   "Shares Held": "53",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CITY THERAPEUTICS INC COMMON STOCK USD",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0105881667",
+   "Market Value": "120.65",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FIDELITY D&D BANCORP INC",
+   "Ticker": "FDBC",
+   "Identifier": "2610913",
+   "Weight": "0.0105328783",
+   "Market Value": "120.02",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "STRATA CRITICAL MEDICAL INC",
+   "Ticker": "SRTA",
+   "Identifier": "BL9ZHM3",
+   "Weight": "0.0105311232",
+   "Market Value": "120",
+   "Shares Held": "25",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "DIAMEDICA THERAPEUTICS INC",
+   "Ticker": "DMAC",
+   "Identifier": "BGT0PL8",
+   "Weight": "0.0104617933",
+   "Market Value": "119.21",
+   "Shares Held": "13",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "INNOVAGE HOLDING CORP",
+   "Ticker": "INNV",
+   "Identifier": "BNKLRT1",
+   "Weight": "0.0104503845",
+   "Market Value": "119.08",
+   "Shares Held": "13",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GMR SOLUTIONS INC-A",
+   "Ticker": "GMRS",
+   "Identifier": "BX73DV4",
+   "Weight": "0.0104354655",
+   "Market Value": "118.91",
+   "Shares Held": "11",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "KARDIGAN INC",
+   "Ticker": "KARD",
+   "Identifier": "BXFJCF1",
+   "Weight": "0.0104170360",
+   "Market Value": "118.7",
+   "Shares Held": "10",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NIOCORP DEVELOPMENTS LTD",
+   "Ticker": "NB",
+   "Identifier": "BMYD3L0",
+   "Weight": "0.0103722787",
+   "Market Value": "118.19",
+   "Shares Held": "53",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PUMA BIOTECHNOLOGY INC",
+   "Ticker": "PBYI",
+   "Identifier": "B7F2TY6",
+   "Weight": "0.0103205007",
+   "Market Value": "117.6",
+   "Shares Held": "16",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NEWSMAX INC",
+   "Ticker": "NMAX",
+   "Identifier": "BT9TQK2",
+   "Weight": "0.0103152351",
+   "Market Value": "117.54",
+   "Shares Held": "18",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ASSEMBLY BIOSCIENCES INC",
+   "Ticker": "ASMB",
+   "Identifier": "BSF1TH3",
+   "Weight": "0.0103073368",
+   "Market Value": "117.45",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "VITAL FARMS INC",
+   "Ticker": "VITL",
+   "Identifier": "BL6JSP8",
+   "Weight": "0.0102792538",
+   "Market Value": "117.13",
+   "Shares Held": "13",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HOVNANIAN ENTERPRISES-A",
+   "Ticker": "HOV",
+   "Identifier": "BJ5KPZ7",
+   "Weight": "0.0102731106",
+   "Market Value": "117.06",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NEXXEN INTERNATIONAL LTD",
+   "Ticker": "NEXN",
+   "Identifier": "BP4YTP0",
+   "Weight": "0.0102678451",
+   "Market Value": "117",
+   "Shares Held": "12",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RXSIGHT INC",
+   "Ticker": "RXST",
+   "Identifier": "BMJ0GR3",
+   "Weight": "0.0102678451",
+   "Market Value": "117",
+   "Shares Held": "15",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FS BANCORP INC",
+   "Ticker": "FSBW",
+   "Identifier": "B4Z5FD5",
+   "Weight": "0.0102520484",
+   "Market Value": "116.82",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NEXPOINT RESIDENTIAL",
+   "Ticker": "NXRT",
+   "Identifier": "BWC6PW6",
+   "Weight": "0.0102432725",
+   "Market Value": "116.72",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NATURAL GAS SERVICES GROUP",
+   "Ticker": "NGS",
+   "Identifier": "2986153",
+   "Weight": "0.0102397621",
+   "Market Value": "116.68",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "VANDA PHARMACEUTICALS INC",
+   "Ticker": "VNDA",
+   "Identifier": "B12W3P6",
+   "Weight": "0.0102151895",
+   "Market Value": "116.4",
+   "Shares Held": "20",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "OFFICE PROPERTIES INCOME TRUST/MD REIT USD",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0101800857",
+   "Market Value": "116",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ATN INTERNATIONAL INC",
+   "Ticker": "ATNI",
+   "Identifier": "BDC84D3",
+   "Weight": "0.0101590235",
+   "Market Value": "115.76",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PURECYCLE TECHNOLOGIES INC",
+   "Ticker": "PCT",
+   "Identifier": "BLNB073",
+   "Weight": "0.0101484923",
+   "Market Value": "115.64",
+   "Shares Held": "59",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RAYONIER ADVANCED MATERIALS",
+   "Ticker": "RYAM",
+   "Identifier": "BN458W9",
+   "Weight": "0.0100923264",
+   "Market Value": "115",
+   "Shares Held": "23",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AMERISAFE INC",
+   "Ticker": "AMSF",
+   "Identifier": "B0PPHS6",
+   "Weight": "0.0100747745",
+   "Market Value": "114.8",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SOLID POWER INC",
+   "Ticker": "SLDP",
+   "Identifier": "BMG79C3",
+   "Weight": "0.0100703865",
+   "Market Value": "114.75",
+   "Shares Held": "75",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "MCGRAW HILL INC",
+   "Ticker": "MH",
+   "Identifier": "BTMJ5B3",
+   "Weight": "0.0100624882",
+   "Market Value": "114.66",
+   "Shares Held": "9",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "INDUSTRIAL LOGISTICS PROPERT",
+   "Ticker": "ILPT",
+   "Identifier": "BFFK7S6",
+   "Weight": "0.0100440587",
+   "Market Value": "114.45",
+   "Shares Held": "21",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PARKE BANCORP INC",
+   "Ticker": "PKBK",
+   "Identifier": "2095145",
+   "Weight": "0.0100221189",
+   "Market Value": "114.2",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SATELLOGIC INC-A",
+   "Ticker": "SATL",
+   "Identifier": "BT8QHD4",
+   "Weight": "0.0100115877",
+   "Market Value": "114.08",
+   "Shares Held": "46",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FLOTEK INDUSTRIES INC",
+   "Ticker": "FTK",
+   "Identifier": "BR56603",
+   "Weight": "0.0099782392",
+   "Market Value": "113.7",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GRANITE RIDGE RESOURCES INC",
+   "Ticker": "GRNT",
+   "Identifier": "BPJKCW1",
+   "Weight": "0.0099203180",
+   "Market Value": "113.04",
+   "Shares Held": "24",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CALERES INC",
+   "Ticker": "CAL",
+   "Identifier": "BWX4MD9",
+   "Weight": "0.0098992558",
+   "Market Value": "112.8",
+   "Shares Held": "12",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "REDWOOD TRUST INC",
+   "Ticker": "RWT",
+   "Identifier": "2730877",
+   "Weight": "0.0098948678",
+   "Market Value": "112.75",
    "Shares Held": "41",
    "Exposure Value": "—"
   },
@@ -1880,170 +1313,899 @@
    "Name": "CONTANGO SILVER & GOLD INC",
    "Ticker": "CTGO",
    "Identifier": "B3ZY290",
-   "Weight": "0.0079385635",
-   "Market Value": "90.45",
-   "Shares Held": "9",
+   "Weight": "0.0098755607",
+   "Market Value": "112.53",
+   "Shares Held": "11",
    "Exposure Value": "—"
   },
   {
-   "Name": "FIRST COMMUNITY CORP",
-   "Ticker": "FCCO",
-   "Identifier": "2863074",
-   "Weight": "0.0079385635",
-   "Market Value": "90.45",
+   "Name": "KARAT PACKAGING INC",
+   "Ticker": "KRT",
+   "Identifier": "BKDZ6W5",
+   "Weight": "0.0098518657",
+   "Market Value": "112.26",
    "Shares Held": "3",
    "Exposure Value": "—"
   },
   {
-   "Name": "EVERSPIN TECHNOLOGIES INC",
-   "Ticker": "MRAM",
-   "Identifier": "BDBBW73",
-   "Weight": "0.0079341751",
-   "Market Value": "90.4",
+   "Name": "ETHAN ALLEN INTERIORS INC",
+   "Ticker": "ETD",
+   "Identifier": "2320825",
+   "Weight": "0.0098430898",
+   "Market Value": "112.16",
    "Shares Held": "8",
    "Exposure Value": "—"
   },
   {
-   "Name": "NEUROPACE INC",
-   "Ticker": "NPCE",
-   "Identifier": "BNBW7R1",
-   "Weight": "0.0079166216",
-   "Market Value": "90.2",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SPIRE GLOBAL INC",
-   "Ticker": "SPIR",
-   "Identifier": "BRC45W5",
-   "Weight": "0.0078955575",
-   "Market Value": "89.96",
-   "Shares Held": "13",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "TWIN DISC INC",
-   "Ticker": "TWIN",
-   "Identifier": "2908685",
-   "Weight": "0.0078780040",
-   "Market Value": "89.76",
-   "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FUNKO INC-CLASS A",
-   "Ticker": "FNKO",
-   "Identifier": "BF329J9",
-   "Weight": "0.0078727379",
-   "Market Value": "89.7",
-   "Shares Held": "15",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AMES NATIONAL CORP",
-   "Ticker": "ATLO",
-   "Identifier": "B00MZ00",
-   "Weight": "0.0078595728",
-   "Market Value": "89.55",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "REFORMATION INC",
-   "Ticker": "REF",
-   "Identifier": "C04JJC6",
-   "Weight": "0.0078551845",
-   "Market Value": "89.5",
+   "Name": "HAVERTY FURNITURE",
+   "Ticker": "HVT",
+   "Identifier": "2414245",
+   "Weight": "0.0098422122",
+   "Market Value": "112.15",
    "Shares Held": "5",
    "Exposure Value": "—"
   },
   {
-   "Name": "TITAN AMERICA SA",
-   "Ticker": "TTAM",
-   "Identifier": "BNM4XQ7",
-   "Weight": "0.0078437747",
-   "Market Value": "89.37",
-   "Shares Held": "9",
+   "Name": "LIBERTY LATIN AMERIC-CL A",
+   "Ticker": "LILA",
+   "Identifier": "BD9Q3P5",
+   "Weight": "0.0098079860",
+   "Market Value": "111.76",
+   "Shares Held": "11",
    "Exposure Value": "—"
   },
   {
-   "Name": "ARCTURUS THERAPEUTICS HOLDIN",
-   "Ticker": "ARCT",
-   "Identifier": "BKC9SX3",
-   "Weight": "0.0078025240",
-   "Market Value": "88.9",
-   "Shares Held": "10",
+   "Name": "908 DEVICES INC",
+   "Ticker": "MASS",
+   "Identifier": "BM8GQP0",
+   "Weight": "0.0098044757",
+   "Market Value": "111.72",
+   "Shares Held": "12",
    "Exposure Value": "—"
   },
   {
-   "Name": "NU SKIN ENTERPRISES INC - A",
-   "Ticker": "NUS",
-   "Identifier": "2616870",
-   "Weight": "0.0077884812",
-   "Market Value": "88.74",
-   "Shares Held": "17",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "DREAM FINDERS HOMES INC - A",
-   "Ticker": "DFH",
-   "Identifier": "BMFZ3F9",
-   "Weight": "0.0077498635",
-   "Market Value": "88.3",
-   "Shares Held": "10",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "IDAHO STRATEGIC RESOURCES IN",
-   "Ticker": "IDR",
-   "Identifier": "BMB5CZ6",
-   "Weight": "0.0077463528",
-   "Market Value": "88.26",
+   "Name": "CALEDONIA MINING CORP PLC",
+   "Ticker": "CMCL",
+   "Identifier": "BF0XVC2",
+   "Weight": "0.0097886790",
+   "Market Value": "111.54",
    "Shares Held": "6",
    "Exposure Value": "—"
   },
   {
-   "Name": "TECTONIC THERAPEUTIC INC",
-   "Ticker": "TECX",
-   "Identifier": "BPBPCG8",
-   "Weight": "0.0076989584",
-   "Market Value": "87.72",
+   "Name": "NN INC",
+   "Ticker": "NNBR",
+   "Identifier": "2620558",
+   "Weight": "0.0097886790",
+   "Market Value": "111.54",
+   "Shares Held": "33",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RELMADA THERAPEUTICS INC",
+   "Ticker": "RLMD",
+   "Identifier": "BK71LV3",
+   "Weight": "0.0097676167",
+   "Market Value": "111.3",
+   "Shares Held": "35",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PLUMAS BANCORP",
+   "Ticker": "PLBC",
+   "Identifier": "2025056",
+   "Weight": "0.0097465545",
+   "Market Value": "111.06",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BARNES & NOBLE EDUCATION INC",
+   "Ticker": "BNED",
+   "Identifier": "BNNRMX5",
+   "Weight": "0.0097369010",
+   "Market Value": "110.95",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NANO NUCLEAR ENERGY INC",
+   "Ticker": "NNE",
+   "Identifier": "BPDH477",
+   "Weight": "0.0097167163",
+   "Market Value": "110.72",
+   "Shares Held": "16",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BAYCOM CORP",
+   "Ticker": "BCML",
+   "Identifier": "BYSTY59",
+   "Weight": "0.0096535296",
+   "Market Value": "110",
    "Shares Held": "4",
    "Exposure Value": "—"
   },
   {
-   "Name": "AMERICAN COASTAL INSURANCE C",
-   "Ticker": "ACIC",
-   "Identifier": "B292PW7",
-   "Weight": "0.0076936924",
-   "Market Value": "87.66",
-   "Shares Held": "9",
+   "Name": "CITI TRENDS INC",
+   "Ticker": "CTRN",
+   "Identifier": "B06FLD8",
+   "Weight": "0.0096122827",
+   "Market Value": "109.53",
+   "Shares Held": "3",
    "Exposure Value": "—"
   },
   {
-   "Name": "XPERI INC",
-   "Ticker": "XPER",
-   "Identifier": "BQV3RS6",
-   "Weight": "0.0076840380",
-   "Market Value": "87.55",
-   "Shares Held": "17",
+   "Name": "VIEMED HEALTHCARE INC",
+   "Ticker": "VMD",
+   "Identifier": "BFFK5Z9",
+   "Weight": "0.0095938532",
+   "Market Value": "109.32",
+   "Shares Held": "12",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FULCRUM THERAPEUTICS INC",
+   "Ticker": "FULC",
+   "Identifier": "BJDX8Z9",
+   "Weight": "0.0095587495",
+   "Market Value": "108.92",
+   "Shares Held": "28",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FRIEDMAN INDUSTRIES",
+   "Ticker": "FRD",
+   "Identifier": "2352420",
+   "Weight": "0.0095385648",
+   "Market Value": "108.69",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RED CAT HOLDINGS INC",
+   "Ticker": "RCAT",
+   "Identifier": "BJBLT85",
+   "Weight": "0.0095376872",
+   "Market Value": "108.68",
+   "Shares Held": "52",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TRUEBLUE INC",
+   "Ticker": "TBI",
+   "Identifier": "2519849",
+   "Weight": "0.0095306665",
+   "Market Value": "108.6",
+   "Shares Held": "10",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ATTOVIA THERAPEUTICS INC COMMON STOCK USD 0.0001",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0095280337",
+   "Market Value": "108.57",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CPI CARD GROUP INC",
+   "Ticker": "PMTS",
+   "Identifier": "BD9GDZ5",
+   "Weight": "0.0095025835",
+   "Market Value": "108.28",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "8X8 INC",
+   "Ticker": "EGHT",
+   "Identifier": "2037170",
+   "Weight": "0.0094885420",
+   "Market Value": "108.12",
+   "Shares Held": "53",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NORTHPOINTE BANCSHARES INC",
+   "Ticker": "NPB",
+   "Identifier": "BSNQ293",
+   "Weight": "0.0094499278",
+   "Market Value": "107.68",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SKY HARBOUR GROUP CORP",
+   "Ticker": "SKYH",
+   "Identifier": "BPNXSS4",
+   "Weight": "0.0094165793",
+   "Market Value": "107.3",
+   "Shares Held": "10",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GENESCO INC",
+   "Ticker": "GCO",
+   "Identifier": "2367101",
+   "Weight": "0.0093726996",
+   "Market Value": "106.8",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BOSTON OMAHA CORP-CL A",
+   "Ticker": "BOC",
+   "Identifier": "BZB2L51",
+   "Weight": "0.0093516374",
+   "Market Value": "106.56",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CLEARFIELD INC",
+   "Ticker": "CLFD",
+   "Identifier": "2002059",
+   "Weight": "0.0092989817",
+   "Market Value": "105.96",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "COOPER-STANDARD HOLDING",
+   "Ticker": "CPS",
+   "Identifier": "B51JS17",
+   "Weight": "0.0092884506",
+   "Market Value": "105.84",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ATEA PHARMACEUTICALS INC",
+   "Ticker": "AVIR",
+   "Identifier": "BLN9Z50",
+   "Weight": "0.0092866954",
+   "Market Value": "105.82",
+   "Shares Held": "26",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CONTINEUM THERAPEUTICS INC-A",
+   "Ticker": "CTNM",
+   "Identifier": "BPRBTY7",
+   "Weight": "0.0092673884",
+   "Market Value": "105.6",
+   "Shares Held": "11",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CENTRAL GARDEN & PET CO",
+   "Ticker": "CENT",
+   "Identifier": "2183868",
+   "Weight": "0.0092305294",
+   "Market Value": "105.18",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LUMEXA IMAGING HOLDINGS INC",
+   "Ticker": "LMRI",
+   "Identifier": "BWH3RP9",
+   "Weight": "0.0092208759",
+   "Market Value": "105.07",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "REPUBLIC AIRWAYS HOLDINGS IN",
+   "Ticker": "RJET",
+   "Identifier": "BTZ9W97",
+   "Weight": "0.0092147328",
+   "Market Value": "105",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BANK7 CORP",
+   "Ticker": "BSVN",
+   "Identifier": "BFMN421",
+   "Weight": "0.0091638323",
+   "Market Value": "104.42",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ISABELLA BANK CORP",
+   "Ticker": "ISBA",
+   "Identifier": "2521941",
+   "Weight": "0.0091489132",
+   "Market Value": "104.25",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PCB BANCORP",
+   "Ticker": "PCB",
+   "Identifier": "BKLTT20",
+   "Weight": "0.0091094215",
+   "Market Value": "103.8",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "JOHN MARSHALL BANCORP INC",
+   "Ticker": "JMSB",
+   "Identifier": "BF04JD2",
+   "Weight": "0.0091006456",
+   "Market Value": "103.7",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PANGAEA LOGISTICS SOLUTIONS",
+   "Ticker": "PANL",
+   "Identifier": "BRGCNJ8",
+   "Weight": "0.0090988904",
+   "Market Value": "103.68",
+   "Shares Held": "12",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AMC GLOBAL MEDIA INC",
+   "Ticker": "AMCX",
+   "Identifier": "B4MG4Z6",
+   "Weight": "0.0090936248",
+   "Market Value": "103.62",
+   "Shares Held": "11",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SMARTRENT INC",
+   "Ticker": "SMRT",
+   "Identifier": "BPCHD26",
+   "Weight": "0.0090866041",
+   "Market Value": "103.54",
+   "Shares Held": "62",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PRIMIS FINANCIAL CORP",
+   "Ticker": "FRST",
+   "Identifier": "BMTRDW8",
+   "Weight": "0.0090778282",
+   "Market Value": "103.44",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FACTORIAL ENERGY INC COMMON STOCK USD 0.0001",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0090743178",
+   "Market Value": "103.4",
+   "Shares Held": "22",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NRC HEALTH",
+   "Ticker": "NRC",
+   "Identifier": "B8W3QK4",
+   "Weight": "0.0090708074",
+   "Market Value": "103.36",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "COMMUNITY BANCORP INC/VT",
+   "Ticker": "CMTV",
+   "Identifier": "2502098",
+   "Weight": "0.0090532555",
+   "Market Value": "103.16",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "UNITED STATES ANTIMONY CORP",
+   "Ticker": "UAMY",
+   "Identifier": "2910668",
+   "Weight": "0.0090409692",
+   "Market Value": "103.02",
+   "Shares Held": "51",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "INFUSYSTEM HOLDINGS INC",
+   "Ticker": "INFU",
+   "Identifier": "B17FVR8",
+   "Weight": "0.0090242950",
+   "Market Value": "102.83",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "DONEGAL GROUP INC-CL A",
+   "Ticker": "DGICA",
+   "Identifier": "2752730",
+   "Weight": "0.0090041103",
+   "Market Value": "102.6",
+   "Shares Held": "6",
    "Exposure Value": "—"
   },
   {
    "Name": "TABOOLA.COM LTD",
    "Ticker": "TBLA",
    "Identifier": "BMC4ZR5",
-   "Weight": "0.0076708729",
-   "Market Value": "87.4",
-   "Shares Held": "46",
+   "Weight": "0.0089769049",
+   "Market Value": "102.29",
+   "Shares Held": "53",
    "Exposure Value": "—"
   },
   {
-   "Name": "HAMILTON BEACH BRAND-A",
-   "Ticker": "HBB",
-   "Identifier": "BF22688",
-   "Weight": "0.0075962706",
-   "Market Value": "86.55",
+   "Name": "OUTDOOR HOLDING CO",
+   "Ticker": "POWW",
+   "Identifier": "BD8GP05",
+   "Weight": "0.0089409236",
+   "Market Value": "101.88",
+   "Shares Held": "36",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "WESTROCK COFFEE CO",
+   "Ticker": "WEST",
+   "Identifier": "BN4Q5D2",
+   "Weight": "0.0089321476",
+   "Market Value": "101.78",
+   "Shares Held": "14",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SUMMIT MIDSTREAM CORP",
+   "Ticker": "SMC",
+   "Identifier": "BNM9H26",
+   "Weight": "0.0089277597",
+   "Market Value": "101.73",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ASURE SOFTWARE INC",
+   "Ticker": "ASUR",
+   "Identifier": "2932037",
+   "Weight": "0.0089093302",
+   "Market Value": "101.52",
+   "Shares Held": "9",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HACKETT GROUP INC/THE",
+   "Ticker": "HCKT",
+   "Identifier": "2249254",
+   "Weight": "0.0089023094",
+   "Market Value": "101.44",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "APPLIED AEROSPACE & DEFENSE",
+   "Ticker": "AADX",
+   "Identifier": "BT24ZK7",
+   "Weight": "0.0088672057",
+   "Market Value": "101.04",
+   "Shares Held": "12",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CORE LABORATORIES INC",
+   "Ticker": "CLB",
+   "Identifier": "BNKT9M2",
+   "Weight": "0.0088672057",
+   "Market Value": "101.04",
+   "Shares Held": "12",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "JAKKS PACIFIC INC",
+   "Ticker": "JAKK",
+   "Identifier": "BN2R7Z3",
+   "Weight": "0.0088593074",
+   "Market Value": "100.95",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CLEARWATER PAPER CORP",
+   "Ticker": "CLW",
+   "Identifier": "B3K9Z35",
+   "Weight": "0.0087987534",
+   "Market Value": "100.26",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FERROGLOBE PLC",
+   "Ticker": "GSM",
+   "Identifier": "BYW6GV6",
+   "Weight": "0.0087654048",
+   "Market Value": "99.88",
+   "Shares Held": "44",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "VILLAGE SUPER MARKET-CLASS A",
+   "Ticker": "VLGEA",
+   "Identifier": "2929211",
+   "Weight": "0.0087408322",
+   "Market Value": "99.6",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SEAPORT THERAPEUTICS INC",
+   "Ticker": "SPTX",
+   "Identifier": "BVVC863",
+   "Weight": "0.0087364443",
+   "Market Value": "99.55",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "DESIGN THERAPEUTICS INC",
+   "Ticker": "DSGN",
+   "Identifier": "BMFK3H6",
+   "Weight": "0.0087171372",
+   "Market Value": "99.33",
+   "Shares Held": "11",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BRIGHT MINDS BIOSCIENCES INC",
+   "Ticker": "DRUG",
+   "Identifier": "BMV2FD6",
+   "Weight": "0.0086881766",
+   "Market Value": "99",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CAMPING WORLD HOLDINGS INC-A",
+   "Ticker": "CWH",
+   "Identifier": "BDCBXH9",
+   "Weight": "0.0086881766",
+   "Market Value": "99",
+   "Shares Held": "22",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "C & F FINANCIAL CORP",
+   "Ticker": "CFFI",
+   "Identifier": "2494515",
+   "Weight": "0.0086574608",
+   "Market Value": "98.65",
+   "Shares Held": "1",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FUNKO INC-CLASS A",
+   "Ticker": "FNKO",
+   "Identifier": "BF329J9",
+   "Weight": "0.0086486849",
+   "Market Value": "98.55",
+   "Shares Held": "15",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "QVC GROUP INC COMMON STOCK USD",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0086478073",
+   "Market Value": "98.54",
+   "Shares Held": "13",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RMR GROUP INC/THE - A",
+   "Ticker": "RMR",
+   "Identifier": "BZ1N455",
+   "Weight": "0.0086144587",
+   "Market Value": "98.16",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ALTIMMUNE INC",
+   "Ticker": "ALT",
+   "Identifier": "BFY7DC4",
+   "Weight": "0.0086004172",
+   "Market Value": "98",
+   "Shares Held": "70",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "VOX ROYALTY CORP",
+   "Ticker": "VOXR",
+   "Identifier": "BMZ6F89",
+   "Weight": "0.0085986621",
+   "Market Value": "97.98",
+   "Shares Held": "23",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PERMA-PIPE INTERNATIONAL HOL",
+   "Ticker": "PPIH",
+   "Identifier": "BDD0V60",
+   "Weight": "0.0085907637",
+   "Market Value": "97.89",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SUNSHINE SILVER MINING & REF",
+   "Ticker": "SSMR",
+   "Identifier": "BV3PYS4",
+   "Weight": "0.0085863757",
+   "Market Value": "97.84",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PROTALIX BIOTHERAPEUTICS INC",
+   "Ticker": "PLX",
+   "Identifier": "BJ9RYW4",
+   "Weight": "0.0085767222",
+   "Market Value": "97.73",
+   "Shares Held": "29",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "POWER SOLUTIONS INTERNATIONA",
+   "Ticker": "PSIX",
+   "Identifier": "B6YVN56",
+   "Weight": "0.0085539048",
+   "Market Value": "97.47",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GREENE BANCORP INC",
+   "Ticker": "GCBC",
+   "Identifier": "2647751",
+   "Weight": "0.0085512720",
+   "Market Value": "97.44",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PHATHOM PHARMACEUTICALS INC",
+   "Ticker": "PHAT",
+   "Identifier": "BJLKVS6",
+   "Weight": "0.0084986164",
+   "Market Value": "96.84",
+   "Shares Held": "18",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SHOULDER INNOVATIONS INC",
+   "Ticker": "SI",
+   "Identifier": "BVPKHC2",
+   "Weight": "0.0084494711",
+   "Market Value": "96.28",
+   "Shares Held": "4",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BGIN BLOCKCHAIN LTD COMMON STOCK USD 0.0001",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0084389400",
+   "Market Value": "96.16",
+   "Shares Held": "16",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ALPINE INCOME PROPERTY TRUST",
+   "Ticker": "PINE",
+   "Identifier": "BKMQX40",
+   "Weight": "0.0084354296",
+   "Market Value": "96.12",
+   "Shares Held": "6",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "REAL REMAX GROUP INC",
+   "Ticker": "REAX",
+   "Identifier": "BWH9S65",
+   "Weight": "0.0084161226",
+   "Market Value": "95.9",
+   "Shares Held": "10",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "POWERFLEET INC",
+   "Ticker": "AIOT",
+   "Identifier": "BKLX9J9",
+   "Weight": "0.0084143674",
+   "Market Value": "95.88",
+   "Shares Held": "47",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LCNB CORPORATION",
+   "Ticker": "LCNB",
+   "Identifier": "2283917",
+   "Weight": "0.0083985707",
+   "Market Value": "95.7",
+   "Shares Held": "5",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AGENUS INC",
+   "Ticker": "AGEN",
+   "Identifier": "BRJF7G9",
+   "Weight": "0.0083669773",
+   "Market Value": "95.34",
+   "Shares Held": "14",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "XPERI INC",
+   "Ticker": "XPER",
+   "Identifier": "BQV3RS6",
+   "Weight": "0.0083546910",
+   "Market Value": "95.2",
+   "Shares Held": "17",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "VIRGINIA NATIONAL BANKSHARES",
+   "Ticker": "VABK",
+   "Identifier": "BHBFXS1",
+   "Weight": "0.0083441599",
+   "Market Value": "95.08",
+   "Shares Held": "2",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NU SKIN ENTERPRISES INC - A",
+   "Ticker": "NUS",
+   "Identifier": "2616870",
+   "Weight": "0.0083406495",
+   "Market Value": "95.04",
+   "Shares Held": "18",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "EMERGENT BIOSOLUTIONS INC",
+   "Ticker": "EBS",
+   "Identifier": "B1HJLW5",
+   "Weight": "0.0083371392",
+   "Market Value": "95",
+   "Shares Held": "19",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GROUPON INC",
+   "Ticker": "GRPN",
+   "Identifier": "BMTD360",
+   "Weight": "0.0083195873",
+   "Market Value": "94.8",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "AVIDBANK HOLDINGS INC",
+   "Ticker": "AVBH",
+   "Identifier": "B3XR1X8",
+   "Weight": "0.0083169545",
+   "Market Value": "94.77",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CAPSOVISION INC",
+   "Ticker": "CV",
+   "Identifier": "BN2T823",
+   "Weight": "0.0082537678",
+   "Market Value": "94.05",
+   "Shares Held": "15",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "JACK IN THE BOX INC",
+   "Ticker": "JACK",
+   "Identifier": "2344922",
+   "Weight": "0.0082441142",
+   "Market Value": "93.94",
+   "Shares Held": "7",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LATIGO BIOTHERAPEUTICS INC COMMON STOCK USD 0.0001",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "0.0082423591",
+   "Market Value": "93.92",
+   "Shares Held": "8",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SPYGLASS PHARMA INC",
+   "Ticker": "SGP",
+   "Identifier": "BQGFD12",
+   "Weight": "0.0082221744",
+   "Market Value": "93.69",
+   "Shares Held": "3",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "W&T OFFSHORE INC",
+   "Ticker": "WTI",
+   "Identifier": "B01Z7M4",
+   "Weight": "0.0082151537",
+   "Market Value": "93.61",
+   "Shares Held": "37",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GLADSTONE LAND CORP",
+   "Ticker": "LAND",
+   "Identifier": "B83TNY4",
+   "Weight": "0.0082142761",
+   "Market Value": "93.6",
+   "Shares Held": "15",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ENANTA PHARMACEUTICALS INC",
+   "Ticker": "ENTA",
+   "Identifier": "B9L5200",
+   "Weight": "0.0082055001",
+   "Market Value": "93.5",
+   "Shares Held": "10",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HYLIION HOLDINGS CORP",
+   "Ticker": "HYLN",
+   "Identifier": "BLF8447",
+   "Weight": "0.0081668860",
+   "Market Value": "93.06",
+   "Shares Held": "47",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "KRISPY KREME INC",
+   "Ticker": "DNUT",
+   "Identifier": "BL97B49",
+   "Weight": "0.0081458238",
+   "Market Value": "92.82",
+   "Shares Held": "34",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TITAN AMERICA SA",
+   "Ticker": "TTAM",
+   "Identifier": "BNM4XQ7",
+   "Weight": "0.0081273943",
+   "Market Value": "92.61",
+   "Shares Held": "9",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ORION GROUP HOLDINGS INC",
+   "Ticker": "ORN",
+   "Identifier": "B1WTHL1",
+   "Weight": "0.0080966785",
+   "Market Value": "92.26",
+   "Shares Held": "14",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "OAK VALLEY BANCORP",
+   "Ticker": "OVLY",
+   "Identifier": "B019FQ6",
+   "Weight": "0.0080747387",
+   "Market Value": "92.01",
    "Shares Held": "3",
    "Exposure Value": "—"
   },
@@ -2051,216 +2213,54 @@
    "Name": "ARKO CORP",
    "Ticker": "ARKO",
    "Identifier": "BMH73N1",
-   "Weight": "0.0075831054",
-   "Market Value": "86.4",
+   "Weight": "0.0080563092",
+   "Market Value": "91.8",
    "Shares Held": "27",
    "Exposure Value": "—"
   },
   {
-   "Name": "ORTHOFIX MEDICAL INC",
-   "Ticker": "OFIX",
-   "Identifier": "BGGJFT6",
-   "Weight": "0.0075831054",
-   "Market Value": "86.4",
-   "Shares Held": "15",
+   "Name": "EDITAS MEDICINE INC",
+   "Ticker": "EDIT",
+   "Identifier": "BZ8FPH3",
+   "Weight": "0.0080317366",
+   "Market Value": "91.52",
+   "Shares Held": "52",
    "Exposure Value": "—"
   },
   {
-   "Name": "REPAY HOLDINGS CORP",
-   "Ticker": "RPAY",
-   "Identifier": "BK5TLP3",
-   "Weight": "0.0075831054",
-   "Market Value": "86.4",
-   "Shares Held": "24",
+   "Name": "REGIONAL MANAGEMENT CORP",
+   "Ticker": "RM",
+   "Identifier": "B719DK5",
+   "Weight": "0.0080299814",
+   "Market Value": "91.5",
+   "Shares Held": "3",
    "Exposure Value": "—"
   },
   {
-   "Name": "COMMERCE.COM INC",
-   "Ticker": "CMRC",
-   "Identifier": "BMDCDP2",
-   "Weight": "0.0075594082",
-   "Market Value": "86.13",
-   "Shares Held": "27",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "KKR REAL ESTATE FINANCE TRUS",
-   "Ticker": "KREF",
-   "Identifier": "BF0YMC2",
-   "Weight": "0.0075199129",
-   "Market Value": "85.68",
+   "Name": "RIMINI STREET INC",
+   "Ticker": "RMNI",
+   "Identifier": "BDD0HG2",
+   "Weight": "0.0080247158",
+   "Market Value": "91.44",
    "Shares Held": "18",
    "Exposure Value": "—"
   },
   {
-   "Name": "KEROS THERAPEUTICS INC",
-   "Ticker": "KROS",
-   "Identifier": "BM7V485",
-   "Weight": "0.0075076255",
-   "Market Value": "85.54",
-   "Shares Held": "7",
+   "Name": "WEYCO GROUP INC",
+   "Ticker": "WEYS",
+   "Identifier": "2947774",
+   "Weight": "0.0080106743",
+   "Market Value": "91.28",
+   "Shares Held": "2",
    "Exposure Value": "—"
   },
   {
-   "Name": "CHAINCE DIGITAL HOLDINGS INC",
-   "Ticker": "CD",
-   "Identifier": "BQMRYT7",
-   "Weight": "0.0074988487",
-   "Market Value": "85.44",
-   "Shares Held": "24",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LEGACY HOUSING CORP",
-   "Ticker": "LEGH",
-   "Identifier": "BG5HXX1",
-   "Weight": "0.0074883166",
-   "Market Value": "85.32",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "MNTN INC-A",
-   "Ticker": "MNTN",
-   "Identifier": "BMV9M81",
-   "Weight": "0.0074514543",
-   "Market Value": "84.9",
-   "Shares Held": "15",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SKY HARBOUR GROUP CORP",
-   "Ticker": "SKYH",
-   "Identifier": "BPNXSS4",
-   "Weight": "0.0074496990",
-   "Market Value": "84.88",
-   "Shares Held": "8",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RING ENERGY INC",
-   "Ticker": "REI",
-   "Identifier": "B1TGYD6",
-   "Weight": "0.0074461883",
-   "Market Value": "84.84",
-   "Shares Held": "84",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BLUE RIDGE BANKSHARES INC",
-   "Ticker": "BRBS",
-   "Identifier": "2920805",
-   "Weight": "0.0074356562",
-   "Market Value": "84.72",
-   "Shares Held": "24",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FIRST WESTERN FINANCIAL INC",
-   "Ticker": "MYFW",
-   "Identifier": "BDD1B52",
-   "Weight": "0.0074356562",
-   "Market Value": "84.72",
-   "Shares Held": "3",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "WATERSTONE FINANCIAL INC",
-   "Ticker": "WSBF",
-   "Identifier": "BJ7BVV6",
-   "Weight": "0.0074339008",
-   "Market Value": "84.7",
-   "Shares Held": "5",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "MVB FINANCIAL CORP",
-   "Ticker": "MVBF",
-   "Identifier": "B00BYZ5",
-   "Weight": "0.0073865064",
-   "Market Value": "84.16",
+   "Name": "TWIN DISC INC",
+   "Ticker": "TWIN",
+   "Identifier": "2908685",
+   "Weight": "0.0079931225",
+   "Market Value": "91.08",
    "Shares Held": "4",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "JOHNSON OUTDOORS INC-A",
-   "Ticker": "JOUT",
-   "Identifier": "2476847",
-   "Weight": "0.0073847511",
-   "Market Value": "84.14",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "T1 ENERGY INC",
-   "Ticker": "TE",
-   "Identifier": "BSKPBK7",
-   "Weight": "0.0073724636",
-   "Market Value": "84",
-   "Shares Held": "75",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "RAMACO RESOURCES INC-A",
-   "Ticker": "METC",
-   "Identifier": "BRXYZ91",
-   "Weight": "0.0073592985",
-   "Market Value": "83.85",
-   "Shares Held": "15",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "EAGLE FINANCIAL SERVICES INC",
-   "Ticker": "EFSI",
-   "Identifier": "2600301",
-   "Weight": "0.0073443780",
-   "Market Value": "83.68",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "EW SCRIPPS CO/THE-A",
-   "Ticker": "SSP",
-   "Identifier": "2862532",
-   "Weight": "0.0073356013",
-   "Market Value": "83.58",
-   "Shares Held": "21",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "FIRST UNITED CORP",
-   "Ticker": "FUNC",
-   "Identifier": "2420736",
-   "Weight": "0.0073320906",
-   "Market Value": "83.54",
-   "Shares Held": "2",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "REALLOYS INC",
-   "Ticker": "ALOY",
-   "Identifier": "BSRFQG1",
-   "Weight": "0.0073180478",
-   "Market Value": "83.38",
-   "Shares Held": "22",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SPOK HOLDINGS INC",
-   "Ticker": "SPOK",
-   "Identifier": "BNZB473",
-   "Weight": "0.0073022497",
-   "Market Value": "83.2",
-   "Shares Held": "8",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INFORMATION SERVICES GROUP",
-   "Ticker": "III",
-   "Identifier": "B1R0CV4",
-   "Weight": "0.0072908399",
-   "Market Value": "83.07",
-   "Shares Held": "13",
    "Exposure Value": "—"
   }
  ]

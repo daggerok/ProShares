@@ -2,403 +2,351 @@
  "ticker": "EMDV",
  "page": 1,
  "pageSize": 250,
- "totalRows": 45,
+ "totalRows": 44,
  "headers": [
   "Name",
   "Ticker",
   "Identifier",
   "Weight",
   "Market Value",
-  "Shares Held",
-  "Exposure Value"
+  "Shares Held"
  ],
  "rows": [
-  {
-   "Name": "MEXICO PESO CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "MXN/USD",
-   "Weight": "-0.0179212056",
-   "Market Value": "—",
-   "Shares Held": "-26000",
-   "Exposure Value": "-1298.41"
-  },
   {
    "Name": "SUZHOU TFC OPTICAL COMMUNI-A",
    "Ticker": "-",
    "Identifier": "BL5P4J3",
-   "Weight": "3.0669444848",
-   "Market Value": "222203.32",
-   "Shares Held": "10700",
-   "Exposure Value": "—"
+   "Weight": "2.9934234226",
+   "Market Value": "215772.06",
+   "Shares Held": "10700"
   },
   {
    "Name": "LIG DEFENSE&AEROSPACE CO LTD",
    "Ticker": "-",
    "Identifier": "BZ0RDZ1",
-   "Weight": "2.9629716513",
-   "Market Value": "214670.38",
-   "Shares Held": "665",
-   "Exposure Value": "—"
+   "Weight": "2.8838683899",
+   "Market Value": "207875.11",
+   "Shares Held": "665"
   },
   {
    "Name": "LTM LTD",
    "Ticker": "-",
    "Identifier": "BD6F8V6",
-   "Weight": "2.6790383942",
-   "Market Value": "194099.12",
-   "Shares Held": "4019",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CHINA RESOURCES BEER HOLDING",
-   "Ticker": "-",
-   "Identifier": "6972459",
-   "Weight": "2.6213025776",
-   "Market Value": "189916.1",
-   "Shares Held": "64569",
-   "Exposure Value": "—"
+   "Weight": "2.6753670700",
+   "Market Value": "192845.91",
+   "Shares Held": "4019"
   },
   {
    "Name": "PERSISTENT SYSTEMS LTD",
    "Ticker": "-",
    "Identifier": "BLC87W9",
-   "Weight": "2.6187775621",
-   "Market Value": "189733.16",
-   "Shares Held": "2797",
-   "Exposure Value": "—"
+   "Weight": "2.6704816643",
+   "Market Value": "192493.76",
+   "Shares Held": "2797"
   },
   {
-   "Name": "INNER MONGOLIA YILI INDUS-A",
+   "Name": "CHINA RESOURCES BEER HOLDING",
    "Ticker": "-",
-   "Identifier": "BP3R2V7",
-   "Weight": "2.5803038567",
-   "Market Value": "186945.7",
-   "Shares Held": "36100",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "TSINGTAO BREWERY CO LTD-H",
-   "Ticker": "-",
-   "Identifier": "6905808",
-   "Weight": "2.5684040967",
-   "Market Value": "186083.55",
-   "Shares Held": "33463",
-   "Exposure Value": "—"
+   "Identifier": "6972459",
+   "Weight": "2.6586275321",
+   "Market Value": "191639.29",
+   "Shares Held": "64569"
   },
   {
    "Name": "PIDILITE INDUSTRIES LTD",
    "Ticker": "-",
    "Identifier": "B0JJV59",
-   "Weight": "2.5479723681",
-   "Market Value": "184603.25",
-   "Shares Held": "10704",
-   "Exposure Value": "—"
+   "Weight": "2.6316718569",
+   "Market Value": "189696.27",
+   "Shares Held": "10704"
+  },
+  {
+   "Name": "INNER MONGOLIA YILI INDUS-A",
+   "Ticker": "-",
+   "Identifier": "BP3R2V7",
+   "Weight": "2.6022570391",
+   "Market Value": "187575.99",
+   "Shares Held": "36100"
+  },
+  {
+   "Name": "TSINGTAO BREWERY CO LTD-H",
+   "Ticker": "-",
+   "Identifier": "6905808",
+   "Weight": "2.5896723505",
+   "Market Value": "186668.86",
+   "Shares Held": "33463"
   },
   {
    "Name": "KWEICHOW MOUTAI CO LTD-A",
    "Ticker": "-",
    "Identifier": "BP3R2F1",
-   "Weight": "2.5247797406",
-   "Market Value": "182922.92",
-   "Shares Held": "800",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INFOSYS LTD-SP ADR",
-   "Ticker": "INFY",
-   "Identifier": "2398822",
-   "Weight": "2.5049437247",
-   "Market Value": "181485.78",
-   "Shares Held": "13939",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "MPHASIS LTD",
-   "Ticker": "-",
-   "Identifier": "6151593",
-   "Weight": "2.5000740914",
-   "Market Value": "181132.97",
-   "Shares Held": "6833",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "POLYCAB INDIA LTD",
-   "Ticker": "-",
-   "Identifier": "BHKDY38",
-   "Weight": "2.4841685918",
-   "Market Value": "179980.6",
-   "Shares Held": "2241",
-   "Exposure Value": "—"
+   "Weight": "2.5626416219",
+   "Market Value": "184720.43",
+   "Shares Held": "800"
   },
   {
    "Name": "ITC LTD",
    "Ticker": "-",
    "Identifier": "B0JGGP5",
-   "Weight": "2.4740797098",
-   "Market Value": "179249.65",
-   "Shares Held": "55223",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HDFC ASSET MANAGEMENT CO LTD",
-   "Ticker": "-",
-   "Identifier": "BG0R3M5",
-   "Weight": "2.4642798506",
-   "Market Value": "178539.64",
-   "Shares Held": "6183",
-   "Exposure Value": "—"
+   "Weight": "2.5322287747",
+   "Market Value": "182528.21",
+   "Shares Held": "55223"
   },
   {
    "Name": "SHOPRITE HOLDINGS LTD",
    "Ticker": "-",
    "Identifier": "6801575",
-   "Weight": "2.4296490162",
-   "Market Value": "176030.6",
-   "Shares Held": "8925",
-   "Exposure Value": "—"
+   "Weight": "2.5020535733",
+   "Market Value": "180353.12",
+   "Shares Held": "8925"
   },
   {
-   "Name": "HUAXIA BANK CO LTD-A",
+   "Name": "POLYCAB INDIA LTD",
    "Ticker": "-",
-   "Identifier": "BP3R2T5",
-   "Weight": "2.4289143131",
-   "Market Value": "175977.37",
-   "Shares Held": "171900",
-   "Exposure Value": "—"
+   "Identifier": "BHKDY38",
+   "Weight": "2.4985353598",
+   "Market Value": "180099.52",
+   "Shares Held": "2241"
   },
   {
-   "Name": "DIXON TECHNOLOGIES INDIA LTD",
-   "Ticker": "-",
-   "Identifier": "BNC5412",
-   "Weight": "2.4238254973",
-   "Market Value": "175608.68",
-   "Shares Held": "1298",
-   "Exposure Value": "—"
+   "Name": "INFOSYS LTD-SP ADR",
+   "Ticker": "INFY",
+   "Identifier": "2398822",
+   "Weight": "2.4906942940",
+   "Market Value": "179534.32",
+   "Shares Held": "13939"
   },
   {
-   "Name": "CHINA STATE CONSTRUCTION -A",
+   "Name": "HDFC ASSET MANAGEMENT CO LTD",
    "Ticker": "-",
-   "Identifier": "BP3R2Q2",
-   "Weight": "2.4177324172",
-   "Market Value": "175167.23",
-   "Shares Held": "247600",
-   "Exposure Value": "—"
+   "Identifier": "BG0R3M5",
+   "Weight": "2.4894919140",
+   "Market Value": "179447.65",
+   "Shares Held": "6183"
   },
   {
-   "Name": "HANKOOK TIRE & TECHNOLOGY CO",
+   "Name": "MPHASIS LTD",
    "Ticker": "-",
-   "Identifier": "B7T5KQ0",
-   "Weight": "2.4171270428",
-   "Market Value": "175123.37",
-   "Shares Held": "3793",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "YUHAN CORP",
-   "Ticker": "-",
-   "Identifier": "6988337",
-   "Weight": "2.4135062529",
-   "Market Value": "174861.04",
-   "Shares Held": "2917",
-   "Exposure Value": "—"
+   "Identifier": "6151593",
+   "Weight": "2.4624947582",
+   "Market Value": "177501.64",
+   "Shares Held": "6833"
   },
   {
    "Name": "SUNDARAM FINANCE LTD",
    "Ticker": "-",
    "Identifier": "B0L4LR4",
-   "Weight": "2.4098684860",
-   "Market Value": "174597.48",
-   "Shares Held": "3813",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CHINA MENGNIU DAIRY CO",
-   "Ticker": "-",
-   "Identifier": "B01B1L9",
-   "Weight": "2.4064447946",
-   "Market Value": "174349.43",
-   "Shares Held": "59848",
-   "Exposure Value": "—"
+   "Weight": "2.4273786589",
+   "Market Value": "174970.4",
+   "Shares Held": "3813"
   },
   {
    "Name": "MIDEA GROUP CO LTD-A",
    "Ticker": "-",
    "Identifier": "BD5CPP1",
-   "Weight": "2.3992747113",
-   "Market Value": "173829.95",
-   "Shares Held": "12500",
-   "Exposure Value": "—"
+   "Weight": "2.4229906031",
+   "Market Value": "174654.1",
+   "Shares Held": "12500"
   },
   {
-   "Name": "FOXCONN INDUSTRIAL INTERNE-A",
+   "Name": "CHINA MENGNIU DAIRY CO",
    "Ticker": "-",
-   "Identifier": "BG20N99",
-   "Weight": "2.3913595731",
-   "Market Value": "173256.49",
-   "Shares Held": "30800",
-   "Exposure Value": "—"
+   "Identifier": "B01B1L9",
+   "Weight": "2.4218266516",
+   "Market Value": "174570.2",
+   "Shares Held": "59848"
+  },
+  {
+   "Name": "DIXON TECHNOLOGIES INDIA LTD",
+   "Ticker": "-",
+   "Identifier": "BNC5412",
+   "Weight": "2.4199310337",
+   "Market Value": "174433.56",
+   "Shares Held": "1298"
+  },
+  {
+   "Name": "HUAXIA BANK CO LTD-A",
+   "Ticker": "-",
+   "Identifier": "BP3R2T5",
+   "Weight": "2.4139934934",
+   "Market Value": "174005.57",
+   "Shares Held": "171900"
+  },
+  {
+   "Name": "CHINA STATE CONSTRUCTION -A",
+   "Ticker": "-",
+   "Identifier": "BP3R2Q2",
+   "Weight": "2.4123316370",
+   "Market Value": "173885.78",
+   "Shares Held": "247600"
   },
   {
    "Name": "CHINA MERCHANTS BANK-A",
    "Ticker": "-",
    "Identifier": "BP3R273",
-   "Weight": "2.3810425371",
-   "Market Value": "172509.01",
-   "Shares Held": "27100",
-   "Exposure Value": "—"
+   "Weight": "2.3931720787",
+   "Market Value": "172504.72",
+   "Shares Held": "27100"
   },
   {
    "Name": "IND & COMM BK OF CHINA-A",
    "Ticker": "-",
    "Identifier": "BP3R217",
-   "Weight": "2.3805108677",
-   "Market Value": "172470.49",
-   "Shares Held": "129000",
-   "Exposure Value": "—"
+   "Weight": "2.3930660884",
+   "Market Value": "172497.08",
+   "Shares Held": "129000"
   },
   {
    "Name": "SUPREME INDUSTRIES LTD",
    "Ticker": "SI",
    "Identifier": "6136073",
-   "Weight": "2.3666859455",
-   "Market Value": "171468.86",
-   "Shares Held": "5198",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "AGRICULTURAL BANK OF CHINA-A",
-   "Ticker": "-",
-   "Identifier": "BP3R228",
-   "Weight": "2.3581844804",
-   "Market Value": "170852.92",
-   "Shares Held": "152800",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "TAIWAN SEMICONDUCTOR MANUFAC",
-   "Ticker": "-",
-   "Identifier": "6889106",
-   "Weight": "2.3444092469",
-   "Market Value": "169854.89",
-   "Shares Held": "2660",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "WISTRON CORP",
-   "Ticker": "-",
-   "Identifier": "6672481",
-   "Weight": "2.3344559047",
-   "Market Value": "169133.76",
-   "Shares Held": "35711",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "REINET INVESTMENTS SCA",
-   "Ticker": "-",
-   "Identifier": "BF52QF2",
-   "Weight": "2.3323489647",
-   "Market Value": "168981.11",
-   "Shares Held": "6542",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GULF DEVELOPMENT PCL-NVDR",
-   "Ticker": "-",
-   "Identifier": "BMY3G88",
-   "Weight": "2.3316197826",
-   "Market Value": "168928.28",
-   "Shares Held": "96353",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "CHONGQING RURAL COMMERCIAL-H",
-   "Ticker": "-",
-   "Identifier": "B4Q1Y57",
-   "Weight": "2.3287182370",
-   "Market Value": "168718.06",
-   "Shares Held": "206503",
-   "Exposure Value": "—"
+   "Weight": "2.3819619350",
+   "Market Value": "171696.67",
+   "Shares Held": "5198"
   },
   {
    "Name": "ENN ENERGY HOLDINGS LTD",
    "Ticker": "-",
    "Identifier": "6333937",
-   "Weight": "2.3169744443",
-   "Market Value": "167867.21",
-   "Shares Held": "26705",
-   "Exposure Value": "—"
+   "Weight": "2.3798955395",
+   "Market Value": "171547.72",
+   "Shares Held": "26705"
+  },
+  {
+   "Name": "HANKOOK TIRE & TECHNOLOGY CO",
+   "Ticker": "-",
+   "Identifier": "B7T5KQ0",
+   "Weight": "2.3741894023",
+   "Market Value": "171136.41",
+   "Shares Held": "3793"
+  },
+  {
+   "Name": "AGRICULTURAL BANK OF CHINA-A",
+   "Ticker": "-",
+   "Identifier": "BP3R228",
+   "Weight": "2.3711414862",
+   "Market Value": "170916.71",
+   "Shares Held": "152800"
+  },
+  {
+   "Name": "FOXCONN INDUSTRIAL INTERNE-A",
+   "Ticker": "-",
+   "Identifier": "BG20N99",
+   "Weight": "2.3660893260",
+   "Market Value": "170552.54",
+   "Shares Held": "30800"
   },
   {
    "Name": "CHINA TOWER CORP LTD-H",
    "Ticker": "-",
    "Identifier": "BTVMCY5",
-   "Weight": "2.3169741683",
-   "Market Value": "167867.19",
-   "Shares Held": "150884",
-   "Exposure Value": "—"
+   "Weight": "2.3551383315",
+   "Market Value": "169763.17",
+   "Shares Held": "150884"
   },
   {
-   "Name": "TENCENT HOLDINGS LTD",
+   "Name": "GULF DEVELOPMENT PCL-NVDR",
    "Ticker": "-",
-   "Identifier": "BMMV2K8",
-   "Weight": "2.2711309345",
-   "Market Value": "164545.8",
-   "Shares Held": "3689",
-   "Exposure Value": "—"
+   "Identifier": "BMY3G88",
+   "Weight": "2.3260896244",
+   "Market Value": "167669.28",
+   "Shares Held": "96353"
   },
   {
-   "Name": "ASIA VITAL COMPONENTS",
+   "Name": "YUHAN CORP",
    "Ticker": "-",
-   "Identifier": "6544892",
-   "Weight": "2.2564760726",
-   "Market Value": "163484.04",
-   "Shares Held": "2131",
-   "Exposure Value": "—"
+   "Identifier": "6988337",
+   "Weight": "2.3257694337",
+   "Market Value": "167646.2",
+   "Shares Held": "2917"
   },
   {
-   "Name": "WEG SA",
+   "Name": "CHONGQING RURAL COMMERCIAL-H",
    "Ticker": "-",
-   "Identifier": "2945422",
-   "Weight": "2.2492625116",
-   "Market Value": "162961.41",
-   "Shares Held": "19800",
-   "Exposure Value": "—"
+   "Identifier": "B4Q1Y57",
+   "Weight": "2.3250871555",
+   "Market Value": "167597.02",
+   "Shares Held": "206503"
+  },
+  {
+   "Name": "REINET INVESTMENTS SCA",
+   "Ticker": "-",
+   "Identifier": "BF52QF2",
+   "Weight": "2.3226485452",
+   "Market Value": "167421.24",
+   "Shares Held": "6542"
   },
   {
    "Name": "LOCALIZA RENT A CAR",
    "Ticker": "-",
    "Identifier": "B08K3S0",
-   "Weight": "2.2476396226",
-   "Market Value": "162843.83",
-   "Shares Held": "34625",
-   "Exposure Value": "—"
+   "Weight": "2.3047178645",
+   "Market Value": "166128.76",
+   "Shares Held": "34625"
+  },
+  {
+   "Name": "TENCENT HOLDINGS LTD",
+   "Ticker": "-",
+   "Identifier": "BMMV2K8",
+   "Weight": "2.2692674239",
+   "Market Value": "163573.42",
+   "Shares Held": "3689"
+  },
+  {
+   "Name": "WEG SA",
+   "Ticker": "-",
+   "Identifier": "2945422",
+   "Weight": "2.2664047135",
+   "Market Value": "163367.07",
+   "Shares Held": "19800"
   },
   {
    "Name": "COCA-COLA FEMSA SAB DE CV",
    "Ticker": "-",
    "Identifier": "BHHP0S4",
-   "Weight": "2.2219154925",
-   "Market Value": "160980.09",
-   "Shares Held": "14548",
-   "Exposure Value": "—"
+   "Weight": "2.2609753442",
+   "Market Value": "162975.71",
+   "Shares Held": "14548"
+  },
+  {
+   "Name": "TAIWAN SEMICONDUCTOR MANUFAC",
+   "Ticker": "-",
+   "Identifier": "6889106",
+   "Weight": "2.2396829384",
+   "Market Value": "161440.91",
+   "Shares Held": "2660"
+  },
+  {
+   "Name": "WISTRON CORP",
+   "Ticker": "-",
+   "Identifier": "6672481",
+   "Weight": "2.2289335197",
+   "Market Value": "160666.07",
+   "Shares Held": "35711"
   },
   {
    "Name": "CONTEMPORARY AMPEREX TECHN-A",
    "Ticker": "-",
    "Identifier": "BHQPSY7",
-   "Weight": "2.0489010007",
-   "Market Value": "148445.01",
-   "Shares Held": "4900",
-   "Exposure Value": "—"
+   "Weight": "2.1003565497",
+   "Market Value": "151397.98",
+   "Shares Held": "4900"
+  },
+  {
+   "Name": "ASIA VITAL COMPONENTS",
+   "Ticker": "-",
+   "Identifier": "6544892",
+   "Weight": "2.0397572640",
+   "Market Value": "147029.86",
+   "Shares Held": "2131"
   },
   {
    "Name": "NAURA TECHNOLOGY GROUP CO-A",
    "Ticker": "-",
    "Identifier": "BD5LYF1",
-   "Weight": "0.0057252456",
-   "Market Value": "414.8",
-   "Shares Held": "5",
-   "Exposure Value": "—"
+   "Weight": "0.0054218778",
+   "Market Value": "390.82",
+   "Shares Held": "5"
   },
   {
    "Name": "POLYUS PJSC-REG S-GDR",
@@ -406,17 +354,15 @@
    "Identifier": "BYXL3S6",
    "Weight": "0.0000000000",
    "Market Value": "0",
-   "Shares Held": "3949",
-   "Exposure Value": "—"
+   "Shares Held": "3949"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "12409.54",
-   "Shares Held": "12409.54",
-   "Exposure Value": "—"
+   "Market Value": "15012.66",
+   "Shares Held": "15012.66"
   }
  ]
 }
