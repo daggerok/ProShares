@@ -2,7 +2,7 @@
  "ticker": "EQQQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 99,
+ "totalRows": 102,
  "headers": [
   "Date",
   "NAV",
@@ -603,6 +603,24 @@
    "NAV": "35.1322",
    "Shares Outstanding": "140000",
    "Total Net Assets": "4918543.1322"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "NAV": "35.6207",
+   "Shares Outstanding": "140000",
+   "Total Net Assets": "4986933.6207"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "NAV": "33.277",
+   "Shares Outstanding": "140000",
+   "Total Net Assets": "4658813.277"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "NAV": "33.7271",
+   "Shares Outstanding": "140000",
+   "Total Net Assets": "4721827.7271"
   }
  ]
 }

@@ -2,927 +2,1060 @@
  "ticker": "TOLZ",
  "page": 1,
  "pageSize": 250,
- "totalRows": 114,
+ "totalRows": 116,
  "headers": [
   "Name",
   "Ticker",
   "Identifier",
   "Weight",
   "Market Value",
-  "Shares Held"
+  "Shares Held",
+  "Exposure Value"
  ],
  "rows": [
+  {
+   "Name": "HONG KONG DOLLAR CURRENCY CONTRACT - USD",
+   "Ticker": "-",
+   "Identifier": "HKD/USD",
+   "Weight": "0.0491227328",
+   "Market Value": "—",
+   "Shares Held": "695900",
+   "Exposure Value": "88873.28"
+  },
+  {
+   "Name": "EUROPEAN EURO CURRENCY CONTRACT - USD",
+   "Ticker": "-",
+   "Identifier": "EUR/USD",
+   "Weight": "0.0103109106",
+   "Market Value": "—",
+   "Shares Held": "17300",
+   "Exposure Value": "18654.59"
+  },
   {
    "Name": "ENBRIDGE INC",
    "Ticker": "ENB",
    "Identifier": "2466149",
-   "Weight": "5.6634262707",
-   "Market Value": "10231888.47",
-   "Shares Held": "210146"
+   "Weight": "5.5917155507",
+   "Market Value": "10116580.92",
+   "Shares Held": "216428",
+   "Exposure Value": "—"
   },
   {
    "Name": "NATIONAL GRID PLC",
    "Ticker": "-",
    "Identifier": "BDR05C0",
-   "Weight": "5.4511152015",
-   "Market Value": "9848314.45",
-   "Shares Held": "596902"
+   "Weight": "5.5175247106",
+   "Market Value": "9982354.2",
+   "Shares Held": "614749",
+   "Exposure Value": "—"
   },
   {
    "Name": "VINCI SA",
    "Ticker": "-",
    "Identifier": "B1XH026",
-   "Weight": "4.1619324826",
-   "Market Value": "7519198.97",
-   "Shares Held": "58440"
-  },
-  {
-   "Name": "WILLIAMS COS INC",
-   "Ticker": "WMB",
-   "Identifier": "2967181",
-   "Weight": "4.1563042475",
-   "Market Value": "7509030.66",
-   "Shares Held": "102122"
+   "Weight": "4.2579162598",
+   "Market Value": "7703459.52",
+   "Shares Held": "60186",
+   "Exposure Value": "—"
   },
   {
    "Name": "AMERICAN TOWER CORP",
    "Ticker": "AMT",
    "Identifier": "B7FBFL2",
-   "Weight": "4.0215216574",
-   "Market Value": "7265524.28",
-   "Shares Held": "38903"
+   "Weight": "4.1897368872",
+   "Market Value": "7580108.8",
+   "Shares Held": "40064",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "WILLIAMS COS INC",
+   "Ticker": "WMB",
+   "Identifier": "2967181",
+   "Weight": "3.9901833132",
+   "Market Value": "7219074.72",
+   "Shares Held": "105173",
+   "Exposure Value": "—"
   },
   {
    "Name": "TC ENERGY CORP",
    "Ticker": "TRP",
    "Identifier": "BJMY6G0",
-   "Weight": "3.6482918533",
-   "Market Value": "6591224.74",
-   "Shares Held": "98502"
-  },
-  {
-   "Name": "TARGA RESOURCES CORP",
-   "Ticker": "TRGP",
-   "Identifier": "B55PZY3",
-   "Weight": "3.1176340532",
-   "Market Value": "5632506.26",
-   "Shares Held": "17902"
-  },
-  {
-   "Name": "CHENIERE ENERGY INC",
-   "Ticker": "LNG",
-   "Identifier": "2654364",
-   "Weight": "3.1093816505",
-   "Market Value": "5617596.97",
-   "Shares Held": "17243"
+   "Weight": "3.5943301290",
+   "Market Value": "6502893.66",
+   "Shares Held": "101445",
+   "Exposure Value": "—"
   },
   {
    "Name": "E.ON SE",
    "Ticker": "-",
    "Identifier": "4942904",
-   "Weight": "3.0663881603",
-   "Market Value": "5539922.33",
-   "Shares Held": "263459"
+   "Weight": "3.1122397781",
+   "Market Value": "5630691.56",
+   "Shares Held": "271334",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CHENIERE ENERGY INC",
+   "Ticker": "LNG",
+   "Identifier": "2654364",
+   "Weight": "3.0346595669",
+   "Market Value": "5490332.76",
+   "Shares Held": "17756",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TARGA RESOURCES CORP",
+   "Ticker": "TRGP",
+   "Identifier": "B55PZY3",
+   "Weight": "2.9629996784",
+   "Market Value": "5360685.06",
+   "Shares Held": "18433",
+   "Exposure Value": "—"
   },
   {
    "Name": "KINDER MORGAN INC",
    "Ticker": "KMI",
    "Identifier": "B3NQ4P8",
-   "Weight": "3.0128175084",
-   "Market Value": "5443138.35",
-   "Shares Held": "163605"
+   "Weight": "2.8898305114",
+   "Market Value": "5228306.76",
+   "Shares Held": "168492",
+   "Exposure Value": "—"
   },
   {
    "Name": "ENERGY TRANSFER LP",
    "Ticker": "ET",
    "Identifier": "B0WHXD2",
-   "Weight": "2.7281415533",
-   "Market Value": "4928825.55",
-   "Shares Held": "258731"
+   "Weight": "2.7570994958",
+   "Market Value": "4988168.64",
+   "Shares Held": "266462",
+   "Exposure Value": "—"
   },
   {
    "Name": "ONEOK INC",
    "Ticker": "OKE",
    "Identifier": "BWJJFW8",
-   "Weight": "2.7263792687",
-   "Market Value": "4925641.7",
-   "Shares Held": "52630"
+   "Weight": "2.6134640616",
+   "Market Value": "4728302.15",
+   "Shares Held": "54205",
+   "Exposure Value": "—"
   },
   {
    "Name": "ENTERPRISE PRODUCTS PARTNERS",
    "Ticker": "EPD",
    "Identifier": "2285388",
-   "Weight": "2.4972970738",
-   "Market Value": "4511767.95",
-   "Shares Held": "120797"
+   "Weight": "2.4768308375",
+   "Market Value": "4481104.12",
+   "Shares Held": "124406",
+   "Exposure Value": "—"
   },
   {
    "Name": "SEMPRA",
    "Ticker": "SRE",
    "Identifier": "2138158",
-   "Weight": "2.4437445825",
-   "Market Value": "4415016.78",
-   "Shares Held": "54594"
+   "Weight": "2.3822873326",
+   "Market Value": "4310055.18",
+   "Shares Held": "56223",
+   "Exposure Value": "—"
   },
   {
    "Name": "EXELON CORP",
    "Ticker": "EXC",
    "Identifier": "2670519",
-   "Weight": "2.1605918356",
-   "Market Value": "3903455.9",
-   "Shares Held": "86074"
+   "Weight": "2.1363221445",
+   "Market Value": "3865052.8",
+   "Shares Held": "88648",
+   "Exposure Value": "—"
   },
   {
    "Name": "TRANSURBAN GROUP",
    "Ticker": "-",
    "Identifier": "6200882",
-   "Weight": "2.0539446147",
-   "Market Value": "3710780.58",
-   "Shares Held": "370503"
+   "Weight": "2.0830789641",
+   "Market Value": "3768724.77",
+   "Shares Held": "381582",
+   "Exposure Value": "—"
   },
   {
    "Name": "CONSOLIDATED EDISON INC",
    "Ticker": "ED",
    "Identifier": "2216850",
-   "Weight": "2.0474339947",
-   "Market Value": "3699018.1",
-   "Shares Held": "30838"
+   "Weight": "2.0464903899",
+   "Market Value": "3702528.4",
+   "Shares Held": "31765",
+   "Exposure Value": "—"
   },
   {
    "Name": "FORTIS INC",
    "Ticker": "FTS",
    "Identifier": "2347200",
-   "Weight": "2.0015353211",
-   "Market Value": "3616094.78",
-   "Shares Held": "60585"
+   "Weight": "2.0310537083",
+   "Market Value": "3674600.22",
+   "Shares Held": "62394",
+   "Exposure Value": "—"
   },
   {
    "Name": "FERROVIAL NV",
    "Ticker": "FER",
    "Identifier": "BRS7CF0",
-   "Weight": "1.8838643689",
-   "Market Value": "3403503.32",
-   "Shares Held": "56310"
+   "Weight": "1.9888441466",
+   "Market Value": "3598234.31",
+   "Shares Held": "58832",
+   "Exposure Value": "—"
   },
   {
    "Name": "CROWN CASTLE INC",
    "Ticker": "CCI",
    "Identifier": "BTGQCX1",
-   "Weight": "1.6722213056",
-   "Market Value": "3021136.16",
-   "Shares Held": "35476"
+   "Weight": "1.7289426179",
+   "Market Value": "3128018.18",
+   "Shares Held": "36538",
+   "Exposure Value": "—"
   },
   {
    "Name": "PEMBINA PIPELINE CORP",
    "Ticker": "-",
    "Identifier": "B4PT2P8",
-   "Weight": "1.5819432920",
-   "Market Value": "2858034.44",
-   "Shares Held": "54901"
+   "Weight": "1.5549026498",
+   "Market Value": "2813143.54",
+   "Shares Held": "56548",
+   "Exposure Value": "—"
   },
   {
    "Name": "AENA SME SA",
    "Ticker": "-",
    "Identifier": "BTMKJR0",
-   "Weight": "1.5045586307",
-   "Market Value": "2718226.63",
-   "Shares Held": "87277"
-  },
-  {
-   "Name": "P G & E CORP",
-   "Ticker": "PCG",
-   "Identifier": "2689560",
-   "Weight": "1.4535630338",
-   "Market Value": "2626094.9",
-   "Shares Held": "183643"
+   "Weight": "1.5332657385",
+   "Market Value": "2773997.85",
+   "Shares Held": "89887",
+   "Exposure Value": "—"
   },
   {
    "Name": "AMERICAN WATER WORKS CO INC",
    "Ticker": "AWK",
    "Identifier": "B2R3PV1",
-   "Weight": "1.4448921905",
-   "Market Value": "2610429.63",
-   "Shares Held": "16571"
+   "Weight": "1.4893531119",
+   "Market Value": "2694550.74",
+   "Shares Held": "17066",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "P G & E CORP",
+   "Ticker": "PCG",
+   "Identifier": "2689560",
+   "Weight": "1.4207535336",
+   "Market Value": "2570439.78",
+   "Shares Held": "189142",
+   "Exposure Value": "—"
   },
   {
    "Name": "ATMOS ENERGY CORP",
    "Ticker": "ATO",
    "Identifier": "2315359",
-   "Weight": "1.3305121277",
-   "Market Value": "2403783.69",
-   "Shares Held": "14091"
+   "Weight": "1.3199878171",
+   "Market Value": "2388133.56",
+   "Shares Held": "14514",
+   "Exposure Value": "—"
   },
   {
    "Name": "CENTERPOINT ENERGY INC",
    "Ticker": "CNP",
    "Identifier": "2440637",
-   "Weight": "1.2586636034",
-   "Market Value": "2273977.8",
-   "Shares Held": "54927"
+   "Weight": "1.2364166997",
+   "Market Value": "2236935.96",
+   "Shares Held": "56574",
+   "Exposure Value": "—"
   },
   {
    "Name": "EVERSOURCE ENERGY",
    "Ticker": "ES",
    "Identifier": "BVVN4Q8",
-   "Weight": "1.2424745960",
-   "Market Value": "2244729.76",
-   "Shares Held": "31408"
+   "Weight": "1.2201791598",
+   "Market Value": "2207558.86",
+   "Shares Held": "32344",
+   "Exposure Value": "—"
   },
   {
    "Name": "EDISON INTERNATIONAL",
    "Ticker": "EIX",
    "Identifier": "2829515",
-   "Weight": "1.1269320459",
-   "Market Value": "2035983.6",
-   "Shares Held": "32088"
+   "Weight": "1.1074186861",
+   "Market Value": "2003551.62",
+   "Shares Held": "33051",
+   "Exposure Value": "—"
   },
   {
    "Name": "CELLNEX TELECOM SA",
    "Ticker": "-",
    "Identifier": "BX90C05",
-   "Weight": "1.0268702683",
-   "Market Value": "1855205.94",
-   "Shares Held": "65636"
+   "Weight": "1.0358260757",
+   "Market Value": "1874025.64",
+   "Shares Held": "67598",
+   "Exposure Value": "—"
   },
   {
    "Name": "UNITED UTILITIES GROUP PLC",
    "Ticker": "-",
    "Identifier": "B39J2M4",
-   "Weight": "1.0251595705",
-   "Market Value": "1852115.29",
-   "Shares Held": "88211"
+   "Weight": "1.0186617936",
+   "Market Value": "1842971.87",
+   "Shares Held": "90848",
+   "Exposure Value": "—"
   },
   {
    "Name": "MPLX LP",
    "Ticker": "MPLX",
    "Identifier": "B847R56",
-   "Weight": "0.9953973488",
-   "Market Value": "1798345.06",
-   "Shares Held": "30434"
+   "Weight": "0.9921539299",
+   "Market Value": "1795013.61",
+   "Shares Held": "31343",
+   "Exposure Value": "—"
   },
   {
    "Name": "NISOURCE INC",
    "Ticker": "NI",
    "Identifier": "2645409",
-   "Weight": "0.9893743799",
-   "Market Value": "1787463.6",
-   "Shares Held": "39988"
+   "Weight": "0.9565472545",
+   "Market Value": "1730593.7",
+   "Shares Held": "41185",
+   "Exposure Value": "—"
   },
   {
    "Name": "TERNA-RETE ELETTRICA NAZIONA",
    "Ticker": "-",
    "Identifier": "B01BN57",
-   "Weight": "0.9376018080",
-   "Market Value": "1693928.14",
-   "Shares Held": "167072"
+   "Weight": "0.9434878884",
+   "Market Value": "1706966.58",
+   "Shares Held": "172067",
+   "Exposure Value": "—"
   },
   {
    "Name": "NATURGY ENERGY GROUP SA",
    "Ticker": "-",
    "Identifier": "5650422",
-   "Weight": "0.9332899796",
-   "Market Value": "1686138.13",
-   "Shares Held": "48579"
+   "Weight": "0.9392357423",
+   "Market Value": "1699273.56",
+   "Shares Held": "50028",
+   "Exposure Value": "—"
   },
   {
    "Name": "SBA COMMUNICATIONS CORP",
    "Ticker": "SBAC",
    "Identifier": "BZ6TS23",
-   "Weight": "0.8789396074",
-   "Market Value": "1587945.46",
-   "Shares Held": "8846"
+   "Weight": "0.9075746868",
+   "Market Value": "1641992.1",
+   "Shares Held": "9107",
+   "Exposure Value": "—"
   },
   {
    "Name": "HYDRO ONE LTD",
    "Ticker": "-",
    "Identifier": "BYYXJY9",
-   "Weight": "0.8432986276",
-   "Market Value": "1523554.31",
-   "Shares Held": "37719"
-  },
-  {
-   "Name": "CIA SANEAMENTO BASICO DE-ADR",
-   "Ticker": "SBS",
-   "Identifier": "2945927",
-   "Weight": "0.7595559371",
-   "Market Value": "1372259.7",
-   "Shares Held": "280053"
+   "Weight": "0.8715882543",
+   "Market Value": "1576885.13",
+   "Shares Held": "38844",
+   "Exposure Value": "—"
   },
   {
    "Name": "SEVERN TRENT PLC",
    "Ticker": "-",
    "Identifier": "B1FH8J7",
-   "Weight": "0.7577114788",
-   "Market Value": "1368927.39",
-   "Shares Held": "31562"
+   "Weight": "0.7610079546",
+   "Market Value": "1376822.28",
+   "Shares Held": "32507",
+   "Exposure Value": "—"
   },
   {
-   "Name": "SNAM SPA",
-   "Ticker": "-",
-   "Identifier": "7251470",
-   "Weight": "0.7143484947",
-   "Market Value": "1290585.2",
-   "Shares Held": "193802"
+   "Name": "CIA SANEAMENTO BASICO DE-ADR",
+   "Ticker": "SBS",
+   "Identifier": "2945927",
+   "Weight": "0.7588600765",
+   "Market Value": "1372936.32",
+   "Shares Held": "288432",
+   "Exposure Value": "—"
   },
   {
    "Name": "BROOKFIELD INFRASTRUCT-CL A",
    "Ticker": "BIP",
    "Identifier": "BVMJGD6",
-   "Weight": "0.7090142108",
-   "Market Value": "1280947.96",
-   "Shares Held": "26843"
+   "Weight": "0.7251701672",
+   "Market Value": "1311984.24",
+   "Shares Held": "27644",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SNAM SPA",
+   "Ticker": "-",
+   "Identifier": "7251470",
+   "Weight": "0.7240008052",
+   "Market Value": "1309868.62",
+   "Shares Held": "199598",
+   "Exposure Value": "—"
   },
   {
    "Name": "TOKYO GAS CO LTD",
    "Ticker": "-",
    "Identifier": "6895448",
-   "Weight": "0.7006677892",
-   "Market Value": "1265868.81",
-   "Shares Held": "28498"
+   "Weight": "0.7105101234",
+   "Market Value": "1285461.16",
+   "Shares Held": "29353",
+   "Exposure Value": "—"
   },
   {
    "Name": "ESSENTIAL UTILITIES INC",
    "Ticker": "WTRG",
    "Identifier": "BLCF3J9",
-   "Weight": "0.6224023758",
-   "Market Value": "1124469.78",
-   "Shares Held": "23693"
-  },
-  {
-   "Name": "KEYERA CORP",
-   "Ticker": "-",
-   "Identifier": "B3SGMV5",
-   "Weight": "0.6074775794",
-   "Market Value": "1097505.74",
-   "Shares Held": "27704"
+   "Weight": "0.6417956441",
+   "Market Value": "1161142.32",
+   "Shares Held": "24404",
+   "Exposure Value": "—"
   },
   {
    "Name": "GRUPO AEROPORTUARIO PAC-ADR",
    "Ticker": "PAC",
    "Identifier": "B0YFC60",
-   "Weight": "0.6007641763",
-   "Market Value": "1085376.9",
-   "Shares Held": "4845"
-  },
-  {
-   "Name": "DT MIDSTREAM INC",
-   "Ticker": "DTM",
-   "Identifier": "BN7L880",
-   "Weight": "0.5764080174",
-   "Market Value": "1041373.59",
-   "Shares Held": "8517"
+   "Weight": "0.6074075235",
+   "Market Value": "1098927.03",
+   "Shares Held": "4989",
+   "Exposure Value": "—"
   },
   {
    "Name": "ELIA GROUP SA/NV",
    "Ticker": "-",
    "Identifier": "B09M9F4",
-   "Weight": "0.5755395421",
-   "Market Value": "1039804.55",
-   "Shares Held": "6820"
+   "Weight": "0.6005788313",
+   "Market Value": "1086572.5",
+   "Shares Held": "7027",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "KEYERA CORP",
+   "Ticker": "-",
+   "Identifier": "B3SGMV5",
+   "Weight": "0.5960045554",
+   "Market Value": "1078296.68",
+   "Shares Held": "28532",
+   "Exposure Value": "—"
   },
   {
    "Name": "AUCKLAND INTL AIRPORT LTD",
    "Ticker": "-",
    "Identifier": "BKX3XG2",
-   "Weight": "0.5481033136",
-   "Market Value": "990236.6",
-   "Shares Held": "201861"
+   "Weight": "0.5622052834",
+   "Market Value": "1017146.74",
+   "Shares Held": "207891",
+   "Exposure Value": "—"
   },
   {
-   "Name": "PLAINS ALL AMER PIPELINE LP",
-   "Ticker": "PAA",
-   "Identifier": "2311960",
-   "Weight": "0.5272354747",
-   "Market Value": "952535.5",
-   "Shares Held": "38879"
+   "Name": "DT MIDSTREAM INC",
+   "Ticker": "DTM",
+   "Identifier": "BN7L880",
+   "Weight": "0.5529309420",
+   "Market Value": "1000367.52",
+   "Shares Held": "8769",
+   "Exposure Value": "—"
   },
   {
    "Name": "APA GROUP",
    "Ticker": "-",
    "Identifier": "6247306",
-   "Weight": "0.5237024977",
-   "Market Value": "946152.61",
-   "Shares Held": "125136"
+   "Weight": "0.5344109458",
+   "Market Value": "966860.98",
+   "Shares Held": "128880",
+   "Exposure Value": "—"
   },
   {
    "Name": "HONG KONG & CHINA GAS",
    "Ticker": "-",
    "Identifier": "6436557",
-   "Weight": "0.5169915522",
-   "Market Value": "934028.21",
-   "Shares Held": "1023094"
+   "Weight": "0.5329162537",
+   "Market Value": "964156.77",
+   "Shares Held": "1053676",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PLAINS ALL AMER PIPELINE LP",
+   "Ticker": "PAA",
+   "Identifier": "2311960",
+   "Weight": "0.5203050116",
+   "Market Value": "941340.4",
+   "Shares Held": "40040",
+   "Exposure Value": "—"
   },
   {
    "Name": "WESTERN MIDSTREAM PARTNERS L",
    "Ticker": "WES",
    "Identifier": "BJ552C8",
-   "Weight": "0.5044888545",
-   "Market Value": "911440.08",
-   "Shares Held": "21732"
+   "Weight": "0.5077904803",
+   "Market Value": "918699",
+   "Shares Held": "22380",
+   "Exposure Value": "—"
   },
   {
    "Name": "REDEIA CORP SA",
    "Ticker": "-",
    "Identifier": "BD6FXN3",
-   "Weight": "0.4921638492",
-   "Market Value": "889172.98",
-   "Shares Held": "48188"
+   "Weight": "0.5054983624",
+   "Market Value": "914552.08",
+   "Shares Held": "49628",
+   "Exposure Value": "—"
   },
   {
    "Name": "GETLINK SE",
    "Ticker": "-",
    "Identifier": "B292JQ9",
-   "Weight": "0.4506960524",
-   "Market Value": "814254.75",
-   "Shares Held": "35920"
+   "Weight": "0.4532836978",
+   "Market Value": "820084.85",
+   "Shares Held": "36991",
+   "Exposure Value": "—"
   },
   {
    "Name": "SOUTH BOW CORP",
    "Ticker": "SOBO",
    "Identifier": "BMZMBC3",
-   "Weight": "0.3924603736",
-   "Market Value": "709042.65",
-   "Shares Held": "19718"
+   "Weight": "0.3822757297",
+   "Market Value": "691616.61",
+   "Shares Held": "20303",
+   "Exposure Value": "—"
   },
   {
    "Name": "ADP",
    "Ticker": "-",
    "Identifier": "B164FY1",
-   "Weight": "0.3405775540",
-   "Market Value": "615308.01",
-   "Shares Held": "4695"
+   "Weight": "0.3561832520",
+   "Market Value": "644409.87",
+   "Shares Held": "4839",
+   "Exposure Value": "—"
   },
   {
    "Name": "ITALGAS SPA",
    "Ticker": "-",
    "Identifier": "BD2Z8S7",
-   "Weight": "0.3339194464",
-   "Market Value": "603279.07",
-   "Shares Held": "60003"
-  },
-  {
-   "Name": "ANTERO MIDSTREAM CORP",
-   "Ticker": "AM",
-   "Identifier": "BJBT0Q4",
-   "Weight": "0.3273156268",
-   "Market Value": "591348.21",
-   "Shares Held": "27543"
+   "Weight": "0.3391522326",
+   "Market Value": "613597.2",
+   "Shares Held": "61812",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHINA TOWER CORP LTD-H",
    "Ticker": "-",
    "Identifier": "BTVMCY5",
-   "Weight": "0.3222835856",
-   "Market Value": "582257.02",
-   "Shares Held": "520859"
+   "Weight": "0.3335983075",
+   "Market Value": "603548.99",
+   "Shares Held": "536429",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ANTERO MIDSTREAM CORP",
+   "Ticker": "AM",
+   "Identifier": "BJBT0Q4",
+   "Weight": "0.3147265111",
+   "Market Value": "569405.97",
+   "Shares Held": "28371",
+   "Exposure Value": "—"
   },
   {
    "Name": "FLUGHAFEN ZURICH AG-REG",
    "Ticker": "-",
    "Identifier": "BYQ8481",
-   "Weight": "0.3091780740",
-   "Market Value": "558579.81",
-   "Shares Held": "2257"
-  },
-  {
-   "Name": "SOUTHWEST GAS HOLDINGS INC",
-   "Ticker": "SWX",
-   "Identifier": "2831888",
-   "Weight": "0.2951130019",
-   "Market Value": "533169",
-   "Shares Held": "6045"
+   "Weight": "0.3045441484",
+   "Market Value": "550983.95",
+   "Shares Held": "2329",
+   "Exposure Value": "—"
   },
   {
    "Name": "GRUPO AEROPORTUARIO SUR-ADR",
    "Ticker": "ASR",
    "Identifier": "2639361",
-   "Weight": "0.2912429886",
-   "Market Value": "526177.2",
-   "Shares Held": "2040"
+   "Weight": "0.2982102747",
+   "Market Value": "539524.65",
+   "Shares Held": "2103",
+   "Exposure Value": "—"
   },
   {
-   "Name": "NEW JERSEY RESOURCES CORP",
-   "Ticker": "NJR",
-   "Identifier": "2630513",
-   "Weight": "0.2576688222",
-   "Market Value": "465520.08",
-   "Shares Held": "8412"
+   "Name": "SOUTHWEST GAS HOLDINGS INC",
+   "Ticker": "SWX",
+   "Identifier": "2831888",
+   "Weight": "0.2856838598",
+   "Market Value": "516861.75",
+   "Shares Held": "6225",
+   "Exposure Value": "—"
   },
   {
    "Name": "JAPAN AIRPORT TERMINAL CO",
    "Ticker": "-",
    "Identifier": "6472175",
-   "Weight": "0.2549139493",
-   "Market Value": "460542.96",
-   "Shares Held": "11052"
+   "Weight": "0.2581534054",
+   "Market Value": "467053.41",
+   "Shares Held": "11385",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NEW JERSEY RESOURCES CORP",
+   "Ticker": "NJR",
+   "Identifier": "2630513",
+   "Weight": "0.2548617290",
+   "Market Value": "461098.08",
+   "Shares Held": "8664",
+   "Exposure Value": "—"
   },
   {
    "Name": "ENAGAS SA",
    "Ticker": "-",
    "Identifier": "7383072",
-   "Weight": "0.2534282191",
-   "Market Value": "457858.75",
-   "Shares Held": "22269"
-  },
-  {
-   "Name": "ONE GAS INC",
-   "Ticker": "OGS",
-   "Identifier": "BJ0KXV4",
-   "Weight": "0.2456215282",
-   "Market Value": "443754.71",
-   "Shares Held": "5209"
-  },
-  {
-   "Name": "PLAINS GP HOLDINGS LP",
-   "Ticker": "PAGP",
-   "Identifier": "BDGHN95",
-   "Weight": "0.2381614713",
-   "Market Value": "430276.92",
-   "Shares Held": "16404"
+   "Weight": "0.2547977397",
+   "Market Value": "460982.31",
+   "Shares Held": "22935",
+   "Exposure Value": "—"
   },
   {
    "Name": "ENN ENERGY HOLDINGS LTD",
    "Ticker": "-",
    "Identifier": "6333937",
-   "Weight": "0.2380296037",
-   "Market Value": "430038.68",
-   "Shares Held": "67985"
+   "Weight": "0.2486425131",
+   "Market Value": "449846.22",
+   "Shares Held": "70028",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ONE GAS INC",
+   "Ticker": "OGS",
+   "Identifier": "BJ0KXV4",
+   "Weight": "0.2475600731",
+   "Market Value": "447887.86",
+   "Shares Held": "5362",
+   "Exposure Value": "—"
   },
   {
    "Name": "GRUPO AEROPORTUARIO CEN-ADR",
    "Ticker": "OMAB",
    "Identifier": "B1JB4F3",
-   "Weight": "0.2375423622",
-   "Market Value": "429158.4",
-   "Shares Held": "4191"
+   "Weight": "0.2389227891",
+   "Market Value": "432261.21",
+   "Shares Held": "4317",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PLAINS GP HOLDINGS LP",
+   "Ticker": "PAGP",
+   "Identifier": "BDGHN95",
+   "Weight": "0.2352883827",
+   "Market Value": "425685.81",
+   "Shares Held": "16899",
+   "Exposure Value": "—"
   },
   {
    "Name": "SPIRE INC",
    "Ticker": "SR",
    "Identifier": "BYXJQG9",
-   "Weight": "0.2269365565",
-   "Market Value": "409997.31",
-   "Shares Held": "4899"
-  },
-  {
-   "Name": "3I INFRASTRUCTURE PLC",
-   "Ticker": "-",
-   "Identifier": "BF5FX16",
-   "Weight": "0.2208866429",
-   "Market Value": "399067.17",
-   "Shares Held": "77712"
+   "Weight": "0.2237172307",
+   "Market Value": "404751.18",
+   "Shares Held": "5043",
+   "Exposure Value": "—"
   },
   {
    "Name": "HICL INFRASTRUCTURE PLC",
    "Ticker": "-",
    "Identifier": "BJLP1Y7",
-   "Weight": "0.2204709699",
-   "Market Value": "398316.19",
-   "Shares Held": "220777"
+   "Weight": "0.2233134575",
+   "Market Value": "404020.67",
+   "Shares Held": "227383",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "3I INFRASTRUCTURE PLC",
+   "Ticker": "-",
+   "Identifier": "BF5FX16",
+   "Weight": "0.2224950998",
+   "Market Value": "402540.09",
+   "Shares Held": "80034",
+   "Exposure Value": "—"
   },
   {
    "Name": "GIBSON ENERGY INC",
    "Ticker": "-",
    "Identifier": "B44WH97",
-   "Weight": "0.2159226111",
-   "Market Value": "390098.85",
-   "Shares Held": "16192"
+   "Weight": "0.2133659047",
+   "Market Value": "386023.47",
+   "Shares Held": "16678",
+   "Exposure Value": "—"
   },
   {
    "Name": "PENNON GROUP PLC",
    "Ticker": "-",
    "Identifier": "BNNTLN4",
-   "Weight": "0.2099973252",
-   "Market Value": "379393.87",
-   "Shares Held": "81459"
-  },
-  {
-   "Name": "HELIOS TOWERS PLC",
-   "Ticker": "-",
-   "Identifier": "BJVQC70",
-   "Weight": "0.2015191800",
-   "Market Value": "364076.74",
-   "Shares Held": "115863"
+   "Weight": "0.2127434447",
+   "Market Value": "384897.31",
+   "Shares Held": "83916",
+   "Exposure Value": "—"
   },
   {
    "Name": "KUNLUN ENERGY CO LTD",
    "Ticker": "-",
    "Identifier": "6340078",
-   "Weight": "0.1911033381",
-   "Market Value": "345258.85",
-   "Shares Held": "356728"
+   "Weight": "0.2058252216",
+   "Market Value": "372380.8",
+   "Shares Held": "367465",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HELIOS TOWERS PLC",
+   "Ticker": "-",
+   "Identifier": "BJVQC70",
+   "Weight": "0.2028722236",
+   "Market Value": "367038.21",
+   "Shares Held": "119328",
+   "Exposure Value": "—"
   },
   {
    "Name": "VOPAK",
    "Ticker": "-",
    "Identifier": "5809428",
-   "Weight": "0.1851990965",
-   "Market Value": "334591.89",
-   "Shares Held": "5304"
-  },
-  {
-   "Name": "HESS MIDSTREAM LP - CLASS A",
-   "Ticker": "HESM",
-   "Identifier": "BKPK695",
-   "Weight": "0.1780762695",
-   "Market Value": "321723.36",
-   "Shares Held": "10639"
+   "Weight": "0.1874847182",
+   "Market Value": "339199",
+   "Shares Held": "5466",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHINA MERCHANTS PORT HOLDING",
    "Ticker": "-",
    "Identifier": "6416139",
-   "Weight": "0.1765893106",
-   "Market Value": "319036.93",
-   "Shares Held": "138582"
+   "Weight": "0.1809849543",
+   "Market Value": "327439.57",
+   "Shares Held": "142758",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "HESS MIDSTREAM LP - CLASS A",
+   "Ticker": "HESM",
+   "Identifier": "BKPK695",
+   "Weight": "0.1781509143",
+   "Market Value": "322312.2",
+   "Shares Held": "10963",
+   "Exposure Value": "—"
   },
   {
    "Name": "AMERICAN STATES WATER CO",
    "Ticker": "AWR",
    "Identifier": "2267171",
-   "Weight": "0.1635669690",
-   "Market Value": "295509.98",
-   "Shares Held": "3286"
+   "Weight": "0.1725046893",
+   "Market Value": "312097",
+   "Shares Held": "3385",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHESAPEAKE UTILITIES CORP",
    "Ticker": "CPK",
    "Identifier": "2190750",
-   "Weight": "0.1514045953",
-   "Market Value": "273536.7",
-   "Shares Held": "2001"
+   "Weight": "0.1546053069",
+   "Market Value": "279713.28",
+   "Shares Held": "2064",
+   "Exposure Value": "—"
   },
   {
    "Name": "FRAPORT AG FRANKFURT AIRPORT",
    "Ticker": "-",
    "Identifier": "7107551",
-   "Weight": "0.1460810992",
-   "Market Value": "263918.95",
-   "Shares Held": "3705"
+   "Weight": "0.1483989751",
+   "Market Value": "268484.73",
+   "Shares Held": "3813",
+   "Exposure Value": "—"
   },
   {
    "Name": "WATERMARK UTILITIES",
    "Ticker": "CWT",
    "Identifier": "2165383",
-   "Weight": "0.1433263204",
-   "Market Value": "258942",
-   "Shares Held": "5150"
+   "Weight": "0.1476109787",
+   "Market Value": "267059.08",
+   "Shares Held": "5303",
+   "Exposure Value": "—"
   },
   {
    "Name": "INFRASTRUTTURE WIRELESS ITAL",
    "Ticker": "-",
    "Identifier": "BZ0P4R4",
-   "Weight": "0.1412434720",
-   "Market Value": "255179",
-   "Shares Held": "31102"
+   "Weight": "0.1471799560",
+   "Market Value": "266279.27",
+   "Shares Held": "32029",
+   "Exposure Value": "—"
   },
   {
    "Name": "TOHO GAS CO LTD",
    "Ticker": "-",
    "Identifier": "6895222",
-   "Weight": "0.1381262565",
-   "Market Value": "249547.25",
-   "Shares Held": "31556"
+   "Weight": "0.1396161745",
+   "Market Value": "252594.81",
+   "Shares Held": "32510",
+   "Exposure Value": "—"
   },
   {
    "Name": "JIANGSU EXPRESS CO LTD-H",
    "Ticker": "-",
    "Identifier": "6005504",
-   "Weight": "0.1084471605",
-   "Market Value": "195927.2",
-   "Shares Held": "144081"
+   "Weight": "0.1100055235",
+   "Market Value": "199022.96",
+   "Shares Held": "148419",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHENIERE ENERGY PARTNERS LP",
    "Ticker": "CQP",
    "Identifier": "B1VNH36",
-   "Weight": "0.1073297619",
-   "Market Value": "193908.44",
-   "Shares Held": "3212"
+   "Weight": "0.1070597828",
+   "Market Value": "193693.5",
+   "Shares Held": "3311",
+   "Exposure Value": "—"
   },
   {
    "Name": "SES",
    "Ticker": "-",
    "Identifier": "B00ZQQ2",
-   "Weight": "0.1011786560",
-   "Market Value": "182795.48",
-   "Shares Held": "37051"
+   "Weight": "0.1045696059",
+   "Market Value": "189188.25",
+   "Shares Held": "38158",
+   "Exposure Value": "—"
   },
   {
    "Name": "BEIJING ENTERPRISES HLDGS",
    "Ticker": "-",
    "Identifier": "6081690",
-   "Weight": "0.1008473320",
-   "Market Value": "182196.89",
-   "Shares Held": "44872"
+   "Weight": "0.1044081486",
+   "Market Value": "188896.14",
+   "Shares Held": "46222",
+   "Exposure Value": "—"
   },
   {
    "Name": "H2O AMERICA",
    "Ticker": "HTO",
    "Identifier": "2811932",
-   "Weight": "0.0993799340",
-   "Market Value": "179545.8",
-   "Shares Held": "3038"
+   "Weight": "0.1011598446",
+   "Market Value": "183019.28",
+   "Shares Held": "3128",
+   "Exposure Value": "—"
   },
   {
    "Name": "NORTHWEST NATURAL HOLDING CO",
    "Ticker": "NWN",
    "Identifier": "BFNR303",
-   "Weight": "0.0993483840",
-   "Market Value": "179488.8",
-   "Shares Held": "3492"
+   "Weight": "0.0993517172",
+   "Market Value": "179748",
+   "Shares Held": "3600",
+   "Exposure Value": "—"
   },
   {
    "Name": "REDES ENERGETICAS NACIONAIS",
    "Ticker": "-",
    "Identifier": "B233HR5",
-   "Weight": "0.0960431255",
-   "Market Value": "173517.32",
-   "Shares Held": "40119"
+   "Weight": "0.0975346577",
+   "Market Value": "176460.56",
+   "Shares Held": "41325",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHINA RESOURCES GAS GROUP LT",
    "Ticker": "-",
    "Identifier": "6535517",
-   "Weight": "0.0932747858",
-   "Market Value": "168515.87",
-   "Shares Held": "82538"
+   "Weight": "0.0974659758",
+   "Market Value": "176336.3",
+   "Shares Held": "85022",
+   "Exposure Value": "—"
   },
   {
    "Name": "CHINA GAS HOLDINGS LTD",
    "Ticker": "-",
    "Identifier": "6460794",
-   "Weight": "0.0876500544",
-   "Market Value": "158353.89",
-   "Shares Held": "247051"
+   "Weight": "0.0913296967",
+   "Market Value": "165234.49",
+   "Shares Held": "254440",
+   "Exposure Value": "—"
   },
   {
    "Name": "ATLAS ARTERIA",
    "Ticker": "-",
    "Identifier": "BZ03TZ1",
-   "Weight": "0.0826312641",
-   "Market Value": "149286.64",
-   "Shares Held": "56154"
+   "Weight": "0.0850329995",
+   "Market Value": "153842.45",
+   "Shares Held": "57801",
+   "Exposure Value": "—"
   },
   {
    "Name": "ACEA SPA",
    "Ticker": "-",
    "Identifier": "5728125",
-   "Weight": "0.0715022999",
-   "Market Value": "129180.38",
-   "Shares Held": "6065"
-  },
-  {
-   "Name": "WESTSHORE TERMINALS INVESTME",
-   "Ticker": "-",
-   "Identifier": "B8KB138",
-   "Weight": "0.0686039247",
-   "Market Value": "123944",
-   "Shares Held": "3790"
-  },
-  {
-   "Name": "GENESIS ENERGY L.P.",
-   "Ticker": "GEL",
-   "Identifier": "2372257",
-   "Weight": "0.0667039993",
-   "Market Value": "120511.48",
-   "Shares Held": "9572"
-  },
-  {
-   "Name": "COSCO SHIPPING PORTS LTD",
-   "Ticker": "-",
-   "Identifier": "6354251",
-   "Weight": "0.0660487960",
-   "Market Value": "119327.75",
-   "Shares Held": "137333"
+   "Weight": "0.0725801692",
+   "Market Value": "131312.68",
+   "Shares Held": "6245",
+   "Exposure Value": "—"
   },
   {
    "Name": "HUTCHISON PORT HOLDINGS TR-U",
    "Ticker": "-",
    "Identifier": "B56ZM74",
-   "Weight": "0.0620720942",
-   "Market Value": "112143.2",
-   "Shares Held": "560716"
+   "Weight": "0.0686912869",
+   "Market Value": "124276.88",
+   "Shares Held": "578032",
+   "Exposure Value": "—"
   },
   {
-   "Name": "WATERBRIDGE INFRASTRUC-CL A",
-   "Ticker": "WBI",
-   "Identifier": "BMVFC45",
-   "Weight": "0.0503152090",
-   "Market Value": "90902.5",
-   "Shares Held": "3250"
-  },
-  {
-   "Name": "EUTELSAT COMMUNICATIONS",
+   "Name": "WESTSHORE TERMINALS INVESTME",
    "Ticker": "-",
-   "Identifier": "B0M7KJ7",
-   "Weight": "0.0487874178",
-   "Market Value": "88142.3",
-   "Shares Held": "47544"
+   "Identifier": "B8KB138",
+   "Weight": "0.0672551011",
+   "Market Value": "121678.52",
+   "Shares Held": "3907",
+   "Exposure Value": "—"
   },
   {
-   "Name": "CORP AMERICA AIRPORTS SA",
-   "Ticker": "CAAP",
-   "Identifier": "BD45SN0",
-   "Weight": "0.0480549835",
-   "Market Value": "86819.04",
-   "Shares Held": "3654"
+   "Name": "GENESIS ENERGY L.P.",
+   "Ticker": "GEL",
+   "Identifier": "2372257",
+   "Weight": "0.0648537641",
+   "Market Value": "117334",
+   "Shares Held": "9860",
+   "Exposure Value": "—"
   },
   {
-   "Name": "UNITIL CORP",
-   "Ticker": "UTL",
-   "Identifier": "2925037",
-   "Weight": "0.0474830831",
-   "Market Value": "85785.81",
-   "Shares Held": "1551"
-  },
-  {
-   "Name": "ANHUI EXPRESSWAY CO LTD-H",
+   "Name": "COSCO SHIPPING PORTS LTD",
    "Ticker": "-",
-   "Identifier": "6045180",
-   "Weight": "0.0467073590",
-   "Market Value": "84384.34",
-   "Shares Held": "47375"
+   "Identifier": "6354251",
+   "Weight": "0.0643582989",
+   "Market Value": "116437.6",
+   "Shares Held": "141464",
+   "Exposure Value": "—"
   },
   {
    "Name": "BEIJING ENTERPRISES WATER GR",
    "Ticker": "-",
    "Identifier": "B01YCG0",
-   "Weight": "0.0458738432",
-   "Market Value": "82878.46",
-   "Shares Held": "461984"
+   "Weight": "0.0518106039",
+   "Market Value": "93736.2",
+   "Shares Held": "476609",
+   "Exposure Value": "—"
   },
   {
-   "Name": "FRIEDRICH VORWERK GROUP SE",
+   "Name": "EUTELSAT COMMUNICATIONS",
    "Ticker": "-",
-   "Identifier": "BNTJ0F3",
-   "Weight": "0.0316133055",
-   "Market Value": "57114.51",
-   "Shares Held": "639"
+   "Identifier": "B0M7KJ7",
+   "Weight": "0.0496566624",
+   "Market Value": "89839.27",
+   "Shares Held": "48966",
+   "Exposure Value": "—"
   },
   {
-   "Name": "RAI WAY SPA",
-   "Ticker": "-",
-   "Identifier": "BSM8WL2",
-   "Weight": "0.0281238729",
-   "Market Value": "50810.29",
-   "Shares Held": "10675"
+   "Name": "CORP AMERICA AIRPORTS SA",
+   "Ticker": "CAAP",
+   "Identifier": "BD45SN0",
+   "Weight": "0.0495511964",
+   "Market Value": "89648.46",
+   "Shares Held": "3762",
+   "Exposure Value": "—"
   },
   {
-   "Name": "SHENZHEN EXPRESSWAY CORP-H",
+   "Name": "ANHUI EXPRESSWAY CO LTD-H",
    "Ticker": "-",
-   "Identifier": "6848743",
-   "Weight": "0.0257389035",
-   "Market Value": "46501.46",
-   "Shares Held": "53755"
-  },
-  {
-   "Name": "CHINA WATER AFFAIRS GROUP",
-   "Ticker": "-",
-   "Identifier": "6671477",
-   "Weight": "0.0226875776",
-   "Market Value": "40988.75",
-   "Shares Held": "80556"
+   "Identifier": "6045180",
+   "Weight": "0.0478788410",
+   "Market Value": "86622.82",
+   "Shares Held": "48797",
+   "Exposure Value": "—"
   },
   {
    "Name": "WATERBRIDGE INFRASTRUC-CL A",
    "Ticker": "WBI",
    "Identifier": "BMVFC45",
-   "Weight": "0.0212872038",
-   "Market Value": "38458.75",
-   "Shares Held": "1375"
+   "Weight": "0.0476935003",
+   "Market Value": "86287.5",
+   "Shares Held": "3250",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "UNITIL CORP",
+   "Ticker": "UTL",
+   "Identifier": "2925037",
+   "Weight": "0.0475568992",
+   "Market Value": "86040.36",
+   "Shares Held": "1596",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "FRIEDRICH VORWERK GROUP SE",
+   "Ticker": "-",
+   "Identifier": "BNTJ0F3",
+   "Weight": "0.0320309355",
+   "Market Value": "57950.65",
+   "Shares Held": "657",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RAI WAY SPA",
+   "Ticker": "-",
+   "Identifier": "BSM8WL2",
+   "Weight": "0.0281361777",
+   "Market Value": "50904.22",
+   "Shares Held": "11017",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SHENZHEN EXPRESSWAY CORP-H",
+   "Ticker": "-",
+   "Identifier": "6848743",
+   "Weight": "0.0261893211",
+   "Market Value": "47381.95",
+   "Shares Held": "55375",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CHINA WATER AFFAIRS GROUP",
+   "Ticker": "-",
+   "Identifier": "6671477",
+   "Weight": "0.0233118368",
+   "Market Value": "42175.98",
+   "Shares Held": "82977",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "WATERBRIDGE INFRASTRUC-CL A",
+   "Ticker": "WBI",
+   "Identifier": "BMVFC45",
+   "Weight": "0.0221591340",
+   "Market Value": "40090.5",
+   "Shares Held": "1510",
+   "Exposure Value": "—"
   },
   {
    "Name": "BEIJING CAPITAL INTL AIRPO-H",
    "Ticker": "-",
    "Identifier": "6208422",
-   "Weight": "0.0206868364",
-   "Market Value": "37374.09",
-   "Shares Held": "198445"
+   "Weight": "0.0208493957",
+   "Market Value": "37720.91",
+   "Shares Held": "205114",
+   "Exposure Value": "—"
   },
   {
    "Name": "TOWNGAS SMART ENERGY CO LTD",
    "Ticker": "-",
    "Identifier": "6345460",
-   "Weight": "0.0193024645",
-   "Market Value": "34873",
-   "Shares Held": "95831"
+   "Weight": "0.0201041915",
+   "Market Value": "36372.68",
+   "Shares Held": "98720",
+   "Exposure Value": "—"
   },
   {
    "Name": "CONSOLIDATED WATER CO-ORD SH",
    "Ticker": "CWCO",
    "Identifier": "2099095",
-   "Weight": "0.0179098398",
-   "Market Value": "32357",
-   "Shares Held": "1300"
+   "Weight": "0.0184389553",
+   "Market Value": "33359.92",
+   "Shares Held": "1336",
+   "Exposure Value": "—"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "1051025.82",
-   "Shares Held": "1051025.82"
+   "Market Value": "1154140.99",
+   "Shares Held": "1154140.99",
+   "Exposure Value": "—"
   }
  ]
 }
