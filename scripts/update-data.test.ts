@@ -102,6 +102,7 @@ import {
   type HoldingsRow,
   type NavRow,
   type UpdaterConfig,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // ---------------------------------------------------------------------------
@@ -341,6 +342,7 @@ describe('controls', () => {
     const overridden = await runtimeControls({ TICKERS: 'NOBL', REQUEST_SLEEP: '0' });
     expect([overridden.TICKERS, overridden.REQUEST_SLEEP, overridden.CONCURRENCY]).toEqual(['NOBL', '0', '3']);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
