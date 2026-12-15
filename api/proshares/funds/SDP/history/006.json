@@ -2,7 +2,7 @@
  "ticker": "SDP",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5001,
+ "totalRows": 5002,
  "headers": [
   "Date",
   "NAV",
@@ -15,6 +15,12 @@
    "NAV": "25.1233",
    "Shares Outstanding": "93410",
    "Total Net Assets": "2346842.8229"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "24.7068",
+   "Shares Outstanding": "93410",
+   "Total Net Assets": "2307936.3084"
   }
  ]
 }

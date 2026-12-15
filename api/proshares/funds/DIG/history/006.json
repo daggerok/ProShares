@@ -2,7 +2,7 @@
  "ticker": "DIG",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5001,
+ "totalRows": 5002,
  "headers": [
   "Date",
   "NAV",
@@ -15,6 +15,12 @@
    "NAV": "57.5278",
    "Shares Outstanding": "1152940",
    "Total Net Assets": "66326331.8432"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "56.4609",
+   "Shares Outstanding": "1152940",
+   "Total Net Assets": "65096255.8896"
   }
  ]
 }

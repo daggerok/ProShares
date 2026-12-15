@@ -2,7 +2,7 @@
  "ticker": "UYM",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5001,
+ "totalRows": 5002,
  "headers": [
   "Date",
   "NAV",
@@ -15,6 +15,12 @@
    "NAV": "27.5358",
    "Shares Outstanding": "1215000",
    "Total Net Assets": "33455997"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "26.6785",
+   "Shares Outstanding": "1215000",
+   "Total Net Assets": "32414377.5"
   }
  ]
 }

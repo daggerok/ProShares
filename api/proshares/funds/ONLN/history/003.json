@@ -2,7 +2,7 @@
  "ticker": "ONLN",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2116,
+ "totalRows": 2117,
  "headers": [
   "Date",
   "NAV",
@@ -705,6 +705,12 @@
    "NAV": "55.912",
    "Shares Outstanding": "930000",
    "Total Net Assets": "51998215.912"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "55.304",
+   "Shares Outstanding": "930000",
+   "Total Net Assets": "51432775.304"
   }
  ]
 }

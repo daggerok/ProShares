@@ -2,7 +2,7 @@
  "ticker": "TOLZ",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3200,
+ "totalRows": 3201,
  "headers": [
   "Date",
   "NAV",
@@ -1209,6 +1209,12 @@
    "NAV": "58.3642",
    "Shares Outstanding": "3100000",
    "Total Net Assets": "180929078.3642"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "NAV": "58.4525",
+   "Shares Outstanding": "3100000",
+   "Total Net Assets": "181202808.4525"
   }
  ]
 }
