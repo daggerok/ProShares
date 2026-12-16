@@ -2,7 +2,7 @@
  "ticker": "NVDB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 320,
+ "totalRows": 321,
  "headers": [
   "Date",
   "NAV",
@@ -1929,6 +1929,12 @@
    "NAV": "8.4231",
    "Shares Outstanding": "690000",
    "Total Net Assets": "5811947.4231"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "7.821",
+   "Shares Outstanding": "750000",
+   "Total Net Assets": "5865757.821"
   }
  ]
 }

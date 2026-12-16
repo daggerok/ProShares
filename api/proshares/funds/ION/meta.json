@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=ION&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/ION-psdlyhld.csv, as of Dec 14 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/ION-psdlyhld.csv, as of Dec 15 2026)",
   "historySource": "official ProShares NAV history file (ByFund/ION-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-15T06:14:59Z",
+  "catalogReadAt": "2026-12-16T06:41:22Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$33.66",
-  "value": 33.66,
-  "asOfDate": "Dec 14 2026"
+  "display": "$33.42",
+  "value": 33.42,
+  "asOfDate": "Dec 15 2026"
  },
  "marketPrice": {
-  "display": "$33.15",
-  "value": 33.15,
-  "asOfDate": "Dec 14 2026"
+  "display": "$33.01",
+  "value": 33.01,
+  "asOfDate": "Dec 15 2026"
  },
  "premiumDiscount": {
-  "display": "-1.52%",
-  "value": -1.5152,
+  "display": "-1.23%",
+  "value": -1.2268,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$7.57 M",
-  "value": 7573713.6608,
-  "asOfDate": "Dec 14 2026",
+  "display": "$7.52 M",
+  "value": 7518790.9167,
+  "asOfDate": "Dec 15 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 2.17,
   "yield12MText": "2.17%",
-  "indicatedYield": 3.3049,
-  "indicatedYieldText": "3.30%",
+  "indicatedYield": 3.3286,
+  "indicatedYieldText": "3.33%",
   "secYield": 2.22,
   "secYieldText": "2.22%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -312,8 +312,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 53,
-  "asOfDate": "Dec 14 2026",
-  "asOf": "2026-12-14",
+  "asOfDate": "Dec 15 2026",
+  "asOf": "2026-12-15",
   "headers": [
    "Name",
    "Ticker",
@@ -322,7 +322,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/ION-psdlyhld.csv, as of Dec 14 2026)",
+  "source": "official ProShares daily holdings download (ByFund/ION-psdlyhld.csv, as of Dec 15 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -330,9 +330,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 1015,
-  "asOf": "Dec 14 2026",
-  "asOfDate": "Dec 14 2026",
+  "totalRows": 1016,
+  "asOf": "Dec 15 2026",
+  "asOfDate": "Dec 15 2026",
   "headers": [
    "Date",
    "NAV",
@@ -371,43 +371,43 @@
     "rows": [
      {
       "Company": "PACIFIC METALS CO LTD",
-      "Weight": 4.359992
-     },
-     {
-      "Company": "AFRICAN RAINBOW MINERALS LTD",
-      "Weight": 3.72368
+      "Weight": 4.438311000000001
      },
      {
       "Company": "VALE INDONESIA TBK",
-      "Weight": 3.690251
+      "Weight": 3.695089
+     },
+     {
+      "Company": "AFRICAN RAINBOW MINERALS LTD",
+      "Weight": 3.6619270000000004
      },
      {
       "Company": "QINGHAI SALT LAKE INDUSTRY-A",
-      "Weight": 3.543529
+      "Weight": 3.565704
      },
      {
       "Company": "TIBET MINERAL DEVELOPMENT-A",
-      "Weight": 3.525346
+      "Weight": 3.545934
      },
      {
       "Company": "IGO LTD",
-      "Weight": 3.331515
+      "Weight": 3.397048
      },
      {
       "Company": "YOUNGY CO LTD-A",
-      "Weight": 3.296041
+      "Weight": 3.333734
      },
      {
       "Company": "TIANQI LITHIUM CORP-A",
-      "Weight": 3.170419
-     },
-     {
-      "Company": "ALBEMARLE CORP",
-      "Weight": 3.118488
+      "Weight": 3.179165
      },
      {
       "Company": "QUIMICA Y MINERA CHIL-SP ADR",
-      "Weight": 3.1175870000000003
+      "Weight": 3.162201
+     },
+     {
+      "Company": "ALBEMARLE CORP",
+      "Weight": 3.084619
      }
     ]
    },
@@ -416,63 +416,63 @@
     "rows": [
      {
       "Country": "China",
-      "Weight": 35.631637
+      "Weight": 35.683511
      },
      {
       "Country": "Australia",
-      "Weight": 14.676578000000001
+      "Weight": 14.716873
      },
      {
       "Country": "South Africa",
-      "Weight": 10.295164
+      "Weight": 10.305035
      },
      {
       "Country": "Indonesia",
-      "Weight": 8.080625
+      "Weight": 8.050575
      },
      {
       "Country": "Canada",
-      "Weight": 6.467443
+      "Weight": 6.357148
      },
      {
       "Country": "Japan",
-      "Weight": 5.537984
+      "Weight": 5.609966
      },
      {
       "Country": "United Kingdom",
-      "Weight": 3.617898
-     },
-     {
-      "Country": "United States",
-      "Weight": 3.1277909999999998
+      "Weight": 3.606128
      },
      {
       "Country": "Chile",
-      "Weight": 3.1268860000000003
+      "Weight": 3.1716559999999996
+     },
+     {
+      "Country": "United States",
+      "Weight": 3.093842
      },
      {
       "Country": "Hong Kong",
-      "Weight": 2.1751240000000003
-     },
-     {
-      "Country": "Netherlands",
-      "Weight": 1.88371
+      "Weight": 2.132142
      },
      {
       "Country": "France",
-      "Weight": 1.8629449999999999
+      "Weight": 1.892473
+     },
+     {
+      "Country": "Netherlands",
+      "Weight": 1.884995
      },
      {
       "Country": "Brazil",
-      "Weight": 1.757334
+      "Weight": 1.759088
      },
      {
       "Country": "Sweden",
-      "Weight": 1.209374
+      "Weight": 1.194375
      },
      {
       "Country": "South Korea",
-      "Weight": 0.549506
+      "Weight": 0.542193
      }
     ]
    },
@@ -481,47 +481,47 @@
     "rows": [
      {
       "Currency": "CNY",
-      "Weight": 28.646917325847877
+      "Weight": 28.71716413561706
      },
      {
       "Currency": "AUD",
-      "Weight": 14.676577719981786
+      "Weight": 14.71687319282902
      },
      {
       "Currency": "USD",
-      "Weight": 10.478352599509746
+      "Weight": 10.359348947204262
      },
      {
       "Currency": "ZAR",
-      "Weight": 10.295164477160581
+      "Weight": 10.305035260141382
      },
      {
       "Currency": "HKD",
-      "Weight": 9.159843671131043
+      "Weight": 9.098489122914748
      },
      {
       "Currency": "IDR",
-      "Weight": 8.08062455616659
+      "Weight": 8.050574692446608
      },
      {
       "Currency": "JPY",
-      "Weight": 5.537983742319833
+      "Weight": 5.609966128092655
      },
      {
       "Currency": "CAD",
-      "Weight": 4.550607725963864
+      "Weight": 4.5645785609112846
      },
      {
       "Currency": "EUR",
-      "Weight": 3.746655427593811
+      "Weight": 3.777467317083749
      },
      {
       "Currency": "GBP",
-      "Weight": 3.6178983729496488
+      "Weight": 3.6061277904772453
      },
      {
       "Currency": "SEK",
-      "Weight": 1.2093743813752218
+      "Weight": 1.1943748522819828
      }
     ]
    },
@@ -530,27 +530,27 @@
     "rows": [
      {
       "Sector": "Metals & Mining",
-      "Weight": 71.35271180721165
+      "Weight": 71.30426372928073
      },
      {
       "Sector": "Chemicals",
-      "Weight": 23.10112250846497
+      "Weight": 23.14277160828728
      },
      {
       "Sector": "Electrical Equipment",
-      "Weight": 2.5491002683411463
+      "Weight": 2.547739373924725
      },
      {
       "Sector": "Trading Companies & Distributors",
-      "Weight": 1.161521361526904
+      "Weight": 1.1549314729543043
      },
      {
       "Sector": "Construction & Engineering",
-      "Weight": 0.9066999451510374
+      "Weight": 0.9096297898669173
      },
      {
       "Sector": "Broadline Retail",
-      "Weight": 0.6314360656886822
+      "Weight": 0.6425546914332431
      }
     ]
    }

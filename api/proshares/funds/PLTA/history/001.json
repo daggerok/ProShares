@@ -2,7 +2,7 @@
  "ticker": "PLTA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 320,
+ "totalRows": 321,
  "headers": [
   "Date",
   "NAV",
@@ -1929,6 +1929,12 @@
    "NAV": "17.1215",
    "Shares Outstanding": "250000",
    "Total Net Assets": "4280392.1215"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "NAV": "17.5209",
+   "Shares Outstanding": "250000",
+   "Total Net Assets": "4380242.5209"
   }
  ]
 }
