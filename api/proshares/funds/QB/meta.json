@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/QB-psdlyhld.csv, as of Dec 15 2026)",
   "historySource": "official ProShares NAV history file (ByFund/QB-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-16T06:41:22Z",
+  "catalogReadAt": "2026-12-16T14:44:00Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -47,13 +47,13 @@
   "asOfDate": "Dec 15 2026"
  },
  "marketPrice": {
-  "display": "$45.40",
-  "value": 45.4,
+  "display": "$45.41",
+  "value": 45.41,
   "asOfDate": "Dec 15 2026"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.0441,
+  "display": "0.07%",
+  "value": 0.0661,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
