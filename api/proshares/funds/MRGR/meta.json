@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/MRGR-psdlyhld.csv, as of Dec 16 2026)",
   "historySource": "official ProShares NAV history file (ByFund/MRGR-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-17T06:32:55Z",
+  "catalogReadAt": "2026-12-17T18:31:55Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -527,6 +527,19 @@
     ]
    },
    {
+    "label": "Index Mkt Cap Weightings (Short)",
+    "rows": [
+     {
+      "Mkt Cap": "Over $10b",
+      "Weight": 60.512955000000005
+     },
+     {
+      "Mkt Cap": "$1b–$5b",
+      "Weight": 39.487044999999995
+     }
+    ]
+   },
+   {
     "label": "Index Mkt Cap Weightings (Long)",
     "rows": [
      {
@@ -544,19 +557,6 @@
      {
       "Mkt Cap": "$500m–$1b",
       "Weight": 7.959525000000001
-     }
-    ]
-   },
-   {
-    "label": "Index Mkt Cap Weightings (Short)",
-    "rows": [
-     {
-      "Mkt Cap": "Over $10b",
-      "Weight": 60.512955000000005
-     },
-     {
-      "Mkt Cap": "$1b–$5b",
-      "Weight": 39.487044999999995
      }
     ]
    },
