@@ -2,7 +2,7 @@
  "ticker": "SIJ",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5003,
+ "totalRows": 5004,
  "headers": [
   "Date",
   "NAV",
@@ -27,6 +27,12 @@
    "NAV": "20.5679",
    "Shares Outstanding": "108760",
    "Total Net Assets": "2237005.9398"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "20.32",
+   "Shares Outstanding": "108760",
+   "Total Net Assets": "2210043.84"
   }
  ]
 }

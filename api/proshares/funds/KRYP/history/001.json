@@ -2,7 +2,7 @@
  "ticker": "KRYP",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 220,
+ "totalRows": 221,
  "headers": [
   "Date",
   "NAV",
@@ -1329,6 +1329,12 @@
    "NAV": "12.3915",
    "Shares Outstanding": "150000",
    "Total Net Assets": "1858737.3915"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "11.969",
+   "Shares Outstanding": "150000",
+   "Total Net Assets": "1795361.969"
   }
  ]
 }

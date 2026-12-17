@@ -2,7 +2,7 @@
  "ticker": "UVXY",
  "page": 1,
  "pageSize": 250,
- "totalRows": 3,
+ "totalRows": 4,
  "headers": [
   "Name",
   "Ticker",
@@ -17,10 +17,10 @@
    "Name": "CBOE VIX FUTURE Jan27",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "150.0206657552",
+   "Weight": "143.4648687159",
    "Market Value": "—",
-   "Shares Held": "10775",
-   "Exposure Value": "255894397.5"
+   "Shares Held": "10025",
+   "Exposure Value": "228804585"
   },
   {
    "Name": "PROSHARES GENIUS MNY MKT ETF",
@@ -29,15 +29,24 @@
    "Weight": "—",
    "Market Value": "—",
    "Shares Held": "530000",
-   "Exposure Value": "53031800"
+   "Exposure Value": "53037100"
+  },
+  {
+   "Name": "CBOE VIX FUTURE Feb27",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "6.5331980648",
+   "Market Value": "—",
+   "Shares Held": "455",
+   "Exposure Value": "10419454.5"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "170572764.9",
-   "Shares Held": "170572764.9",
+   "Market Value": "159484748.46",
+   "Shares Held": "159484748.46",
    "Exposure Value": "—"
   }
  ]

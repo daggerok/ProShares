@@ -2,7 +2,7 @@
  "ticker": "VIXM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 5,
+ "totalRows": 6,
  "headers": [
   "Name",
   "Ticker",
@@ -14,31 +14,31 @@
  ],
  "rows": [
   {
-   "Name": "CBOE VIX FUTURE Apr27",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "33.4797463565",
-   "Market Value": "—",
-   "Shares Held": "773",
-   "Exposure Value": "18204304.6"
-  },
-  {
    "Name": "CBOE VIX FUTURE MAY27",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "33.2692024785",
+   "Weight": "33.2843634732",
    "Market Value": "—",
    "Shares Held": "773",
-   "Exposure Value": "18089823.3"
+   "Exposure Value": "17869286.4"
   },
   {
    "Name": "CBOE VIX FUTURE JUN27",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "33.2295389120",
+   "Weight": "33.2822037216",
    "Market Value": "—",
    "Shares Held": "773",
-   "Exposure Value": "18068256.6"
+   "Exposure Value": "17868126.9"
+  },
+  {
+   "Name": "CBOE VIX FUTURE Apr27",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "31.9342050672",
+   "Market Value": "—",
+   "Shares Held": "739",
+   "Exposure Value": "17144430.5"
   },
   {
    "Name": "PROSHARES GENIUS MNY MKT ETF",
@@ -47,15 +47,24 @@
    "Weight": "—",
    "Market Value": "—",
    "Shares Held": "120000",
-   "Exposure Value": "12007200"
+   "Exposure Value": "12008400"
+  },
+  {
+   "Name": "CBOE VIX FUTURE JUL27",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "1.4792389065",
+   "Market Value": "—",
+   "Shares Held": "34",
+   "Exposure Value": "794155"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "54374081.59",
-   "Shares Held": "54374081.59",
+   "Market Value": "53686730.15",
+   "Shares Held": "53686730.15",
    "Exposure Value": "—"
   }
  ]

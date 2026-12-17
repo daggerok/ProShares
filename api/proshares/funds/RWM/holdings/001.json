@@ -2,7 +2,7 @@
  "ticker": "RWM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 11,
+ "totalRows": 10,
  "headers": [
   "Name",
   "Ticker",
@@ -10,131 +10,98 @@
   "Weight",
   "Market Value",
   "Shares Held",
-  "Exposure Value",
-  "Coupon",
-  "Maturity Date"
+  "Exposure Value"
  ],
  "rows": [
   {
    "Name": "Russell 2000 Index SWAP BNP Paribas",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-17.1860940992",
+   "Weight": "-17.7633726835",
    "Market Value": "—",
    "Shares Held": "-12352",
-   "Exposure Value": "-31936713.6",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "-32198823.04"
   },
   {
    "Name": "Russell 2000 Index SWAP Barclays Capital",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-16.8535587616",
+   "Weight": "-14.1479971227",
    "Market Value": "—",
-   "Shares Held": "-12113",
-   "Exposure Value": "-31318767.15",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Shares Held": "-9838",
+   "Exposure Value": "-25645403.26"
   },
   {
    "Name": "Russell 2000 Index SWAP Goldman Sachs International",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-13.4216716393",
+   "Weight": "-13.8725037767",
    "Market Value": "—",
    "Shares Held": "-9646.43",
-   "Exposure Value": "-24941332.26",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "-25146029.54"
   },
   {
    "Name": "Russell 2000 Index SWAP UBS AG",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-12.3868174942",
+   "Weight": "-12.8028890207",
    "Market Value": "—",
    "Shares Held": "-8902.66",
-   "Exposure Value": "-23018275.15",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "-23207189.61"
   },
   {
    "Name": "Russell 2000 Index SWAP Bank of America NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-12.2759802653",
+   "Weight": "-12.6883287878",
    "Market Value": "—",
    "Shares Held": "-8823",
-   "Exposure Value": "-22812307.65",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "-22999531.71"
   },
   {
    "Name": "E-MINI RUSS 2000 EQUITY INDEX 19/MAR/2027 RTYH7 INDEX",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-10.8729240358",
+   "Weight": "-11.2249034394",
    "Market Value": "—",
    "Shares Held": "-155",
-   "Exposure Value": "-20205025",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "-20346850"
   },
   {
    "Name": "Russell 2000 Index SWAP Societe Generale",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-9.4181242679",
+   "Weight": "-9.7344777926",
    "Market Value": "—",
    "Shares Held": "-6769",
-   "Exposure Value": "-17501587.95",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "-17645226.13"
   },
   {
    "Name": "Russell 2000 Index SWAP Citibank NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-7.5091766397",
+   "Weight": "-7.7614088709",
    "Market Value": "—",
    "Shares Held": "-5397",
-   "Exposure Value": "-13954213.35",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "-14068737.69"
   },
   {
    "Name": "PROSHARES GENIUS MNY MKT ETF",
    "Ticker": "IQMM",
    "Identifier": "BTGTPK8",
    "Weight": "—",
-   "Market Value": "138082800",
+   "Market Value": "138096600",
    "Shares Held": "1380000",
-   "Exposure Value": "—",
-   "Coupon": "—",
-   "Maturity Date": "—"
-  },
-  {
-   "Name": "TREASURY BILL",
-   "Ticker": "-",
-   "Identifier": "BWRXMP4",
-   "Weight": "—",
-   "Market Value": "7999085.52",
-   "Shares Held": "8000000",
-   "Exposure Value": "—",
-   "Coupon": "0",
-   "Maturity Date": "2026-12-17"
+   "Exposure Value": "—"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "39746921.28",
-   "Shares Held": "39746921.28",
-   "Exposure Value": "—",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Market Value": "43168656.4",
+   "Shares Held": "43168656.4",
+   "Exposure Value": "—"
   }
  ]
 }

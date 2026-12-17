@@ -2,7 +2,7 @@
  "ticker": "BIB",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4200,
+ "totalRows": 4201,
  "headers": [
   "Date",
   "NAV",
@@ -1209,6 +1209,12 @@
    "NAV": "58.9457",
    "Shares Outstanding": "1710000",
    "Total Net Assets": "100797147"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "60.0919",
+   "Shares Outstanding": "1710000",
+   "Total Net Assets": "102757149"
   }
  ]
 }

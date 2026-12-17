@@ -2,7 +2,7 @@
  "ticker": "EFAD",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3100,
+ "totalRows": 3101,
  "headers": [
   "Date",
   "NAV",
@@ -609,6 +609,12 @@
    "NAV": "45.0862",
    "Shares Outstanding": "1430000",
    "Total Net Assets": "64473311.0862"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "44.4632",
+   "Shares Outstanding": "1430000",
+   "Total Net Assets": "63582420.4632"
   }
  ]
 }

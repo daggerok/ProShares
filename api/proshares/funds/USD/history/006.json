@@ -2,7 +2,7 @@
  "ticker": "USD",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5003,
+ "totalRows": 5004,
  "headers": [
   "Date",
   "NAV",
@@ -27,6 +27,12 @@
    "NAV": "35.1711",
    "Shares Outstanding": "34380000",
    "Total Net Assets": "1209182418"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "38.6851",
+   "Shares Outstanding": "34380000",
+   "Total Net Assets": "1329993738"
   }
  ]
 }

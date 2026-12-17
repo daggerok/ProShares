@@ -2,7 +2,7 @@
  "ticker": "ACSP",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 87,
+ "totalRows": 88,
  "headers": [
   "Date",
   "NAV",
@@ -531,6 +531,12 @@
    "NAV": "17.7906",
    "Shares Outstanding": "2725000",
    "Total Net Assets": "48479402.7906"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "18.0422",
+   "Shares Outstanding": "2725000",
+   "Total Net Assets": "49165013.0422"
   }
  ]
 }
