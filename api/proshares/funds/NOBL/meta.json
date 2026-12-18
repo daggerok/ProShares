@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/NOBL-psdlyhld.csv, as of Dec 17 2026)",
   "historySource": "official ProShares NAV history file (ByFund/NOBL-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-18T05:52:11Z",
+  "catalogReadAt": "2026-12-18T18:13:50Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -734,23 +734,23 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 92.589825
+      "Weight": 91.331812
      },
      {
       "Country": "Switzerland",
-      "Weight": 2.814046
-     },
-     {
-      "Country": "United Kingdom",
-      "Weight": 1.8436419999999998
-     },
-     {
-      "Country": "Ireland",
-      "Weight": 1.49615
+      "Weight": 2.775812
      },
      {
       "Country": "Other",
-      "Weight": 1.256337
+      "Weight": 2.597961
+     },
+     {
+      "Country": "United Kingdom",
+      "Weight": 1.818593
+     },
+     {
+      "Country": "Ireland",
+      "Weight": 1.475822
      }
     ]
    },
@@ -759,11 +759,11 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 98.7436633452606
+      "Weight": 97.40203861202862
      },
      {
       "Currency": "Other",
-      "Weight": 1.2563366547393997
+      "Weight": 2.5979613879713823
      }
     ]
    },
