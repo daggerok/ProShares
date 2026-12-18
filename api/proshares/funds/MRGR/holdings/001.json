@@ -2,7 +2,7 @@
  "ticker": "MRGR",
  "page": 1,
  "pageSize": 250,
- "totalRows": 49,
+ "totalRows": 50,
  "headers": [
   "Name",
   "Ticker",
@@ -17,89 +17,89 @@
    "Name": "S&P Merger Arbitrage Long Index SWAP Societe Generale",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "28.0983884857",
+   "Weight": "28.2460780230",
    "Market Value": "—",
    "Shares Held": "1495",
-   "Exposure Value": "4894854.25"
+   "Exposure Value": "4921704.45"
   },
   {
    "Name": "S&P Merger Arbitrage Short Sub-Index SWAP Societe Generale",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-23.2782619270",
+   "Weight": "-23.8632853182",
    "Market Value": "—",
    "Shares Held": "-1672",
-   "Exposure Value": "-4055168.48"
+   "Exposure Value": "-4158029.92"
   },
   {
    "Name": "UNITED KINGDOM POUND CURRENCY CONTRACT - USD",
    "Ticker": "-",
    "Identifier": "GBP/USD",
-   "Weight": "-8.7073702084",
+   "Weight": "-8.7323789515",
    "Market Value": "—",
    "Shares Held": "-1189000",
-   "Exposure Value": "-1516859.52"
+   "Exposure Value": "-1521563.04"
   },
   {
    "Name": "CANADA DOLLAR CURRENCY CONTRACT - USD",
    "Ticker": "-",
    "Identifier": "CAD/USD",
-   "Weight": "-4.4903808600",
+   "Weight": "-4.5015519259",
    "Market Value": "—",
    "Shares Held": "-1131000",
-   "Exposure Value": "-782242.72"
+   "Exposure Value": "-784367.59"
   },
   {
    "Name": "EUROPEAN EURO CURRENCY CONTRACT - USD",
    "Ticker": "-",
    "Identifier": "EUR/USD",
-   "Weight": "-4.4393535282",
+   "Weight": "-4.4632485869",
    "Market Value": "—",
    "Shares Held": "-724000",
-   "Exposure Value": "-773353.55"
+   "Exposure Value": "-777693.47"
   },
   {
    "Name": "AUSTRALIA DOLLAR CURRENCY CONTRACT - USD",
    "Ticker": "-",
    "Identifier": "AUD/USD",
-   "Weight": "-4.1673462551",
+   "Weight": "-4.2076326301",
    "Market Value": "—",
    "Shares Held": "-1137000",
-   "Exposure Value": "-725968.77"
+   "Exposure Value": "-733153.97"
   },
   {
    "Name": "NORWAY KRONE CURRENCY CONTRACT - USD",
    "Ticker": "-",
    "Identifier": "NOK/USD",
-   "Weight": "-2.1478768146",
+   "Weight": "-2.1761758697",
    "Market Value": "—",
    "Shares Held": "-3798000",
-   "Exposure Value": "-374168.93"
+   "Exposure Value": "-379185.19"
   },
   {
    "Name": "S&P Merger Arbitrage Long Sub-Index SWAP Citibank NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "0.0563847261",
+   "Weight": "0.0566810930",
    "Market Value": "—",
    "Shares Held": "3",
-   "Exposure Value": "9822.45"
+   "Exposure Value": "9876.33"
   },
   {
    "Name": "S&P Merger Arbitrage Short Sub-Index SWAP Citibank NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-0.0417672164",
+   "Weight": "-0.0428168995",
    "Market Value": "—",
    "Shares Held": "-3",
-   "Exposure Value": "-7276.02"
+   "Exposure Value": "-7460.58"
   },
   {
    "Name": "ZSCALER INC",
    "Ticker": "ZS",
    "Identifier": "BZ00V34",
-   "Weight": "2.5958560736",
-   "Market Value": "452208.75",
+   "Weight": "2.6621877206",
+   "Market Value": "463869.75",
    "Shares Held": "1725",
    "Exposure Value": "—"
   },
@@ -107,8 +107,8 @@
    "Name": "SURGERY PARTNERS INC",
    "Ticker": "SGRY",
    "Identifier": "BYTC1B2",
-   "Weight": "2.5065266564",
-   "Market Value": "436647.2",
+   "Weight": "2.5310533687",
+   "Market Value": "441020.4",
    "Shares Held": "16820",
    "Exposure Value": "—"
   },
@@ -116,8 +116,8 @@
    "Name": "SILICON LABORATORIES INC",
    "Ticker": "SLAB",
    "Identifier": "2568131",
-   "Weight": "2.4285121858",
-   "Market Value": "423056.76",
+   "Weight": "2.4332341158",
+   "Market Value": "423976",
    "Shares Held": "1876",
    "Exposure Value": "—"
   },
@@ -125,8 +125,8 @@
    "Name": "ALLFUNDS GROUP PLC",
    "Ticker": "-",
    "Identifier": "BNTJ354",
-   "Weight": "2.3918260212",
-   "Market Value": "416665.88",
+   "Weight": "2.3867256076",
+   "Market Value": "415872.18",
    "Shares Held": "39472",
    "Exposure Value": "—"
   },
@@ -134,62 +134,80 @@
    "Name": "MARKETAXESS HOLDINGS INC",
    "Ticker": "MKTX",
    "Identifier": "B03Q9D0",
-   "Weight": "2.3132006579",
-   "Market Value": "402969.02",
+   "Weight": "2.3153055698",
+   "Market Value": "403427.68",
    "Shares Held": "2414",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BRAZE INC-A",
-   "Ticker": "BRZE",
-   "Identifier": "BPLQR66",
-   "Weight": "2.3121762274",
-   "Market Value": "402790.56",
-   "Shares Held": "8651",
    "Exposure Value": "—"
   },
   {
    "Name": "VARONIS SYSTEMS INC",
    "Ticker": "VRNS",
    "Identifier": "BJZ2ZR5",
-   "Weight": "2.3082361936",
-   "Market Value": "402104.19",
+   "Weight": "2.3109595906",
+   "Market Value": "402670.42",
    "Shares Held": "8089",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BRAZE INC-A",
+   "Ticker": "BRZE",
+   "Identifier": "BPLQR66",
+   "Weight": "2.3106561078",
+   "Market Value": "402617.54",
+   "Shares Held": "8651",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LUMENTUM HOLDINGS INC",
+   "Ticker": "LITE",
+   "Identifier": "BYM9ZP2",
+   "Weight": "2.3080675511",
+   "Market Value": "402166.5",
+   "Shares Held": "575",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RXO INC",
+   "Ticker": "RXO",
+   "Identifier": "BN6QSL9",
+   "Weight": "2.3077863934",
+   "Market Value": "402117.51",
+   "Shares Held": "13553",
    "Exposure Value": "—"
   },
   {
    "Name": "IHS HOLDING LTD",
    "Ticker": "IHS",
    "Identifier": "BMCG0L0",
-   "Weight": "2.3048999344",
+   "Weight": "2.3043744502",
    "Market Value": "401523",
    "Shares Held": "47238",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PAYONEER GLOBAL INC",
-   "Ticker": "PAYO",
-   "Identifier": "BLSPX60",
-   "Weight": "2.3034243089",
-   "Market Value": "401265.94",
-   "Shares Held": "55577",
    "Exposure Value": "—"
   },
   {
    "Name": "CENTERSPACE",
    "Ticker": "CSR",
    "Identifier": "BN47P80",
-   "Weight": "2.2900024658",
-   "Market Value": "398927.8",
+   "Weight": "2.2938262423",
+   "Market Value": "399685.04",
    "Shares Held": "6884",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PAYONEER GLOBAL INC",
+   "Ticker": "PAYO",
+   "Identifier": "BLSPX60",
+   "Weight": "2.2933303280",
+   "Market Value": "399598.63",
+   "Shares Held": "55577",
    "Exposure Value": "—"
   },
   {
    "Name": "MODEXUS SOLUTIONS INC",
    "Ticker": "MOD",
    "Identifier": "2598354",
-   "Weight": "2.2882169164",
-   "Market Value": "398616.75",
+   "Weight": "2.2887799227",
+   "Market Value": "398805.75",
    "Shares Held": "1575",
    "Exposure Value": "—"
   },
@@ -197,16 +215,25 @@
    "Name": "LANTHEUS HOLDINGS INC",
    "Ticker": "LNTH",
    "Identifier": "BP8S8J5",
-   "Weight": "2.2841227531",
-   "Market Value": "397903.53",
+   "Weight": "2.2882938796",
+   "Market Value": "398721.06",
    "Shares Held": "3893",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "INSMED INC",
+   "Ticker": "INSM",
+   "Identifier": "2614487",
+   "Weight": "2.2821498452",
+   "Market Value": "397650.5",
+   "Shares Held": "2335",
    "Exposure Value": "—"
   },
   {
    "Name": "OPTION CARE HEALTH INC",
    "Ticker": "OPCH",
    "Identifier": "BKM5C62",
-   "Weight": "2.2823281340",
+   "Weight": "2.2818077958",
    "Market Value": "397590.9",
    "Shares Held": "12642",
    "Exposure Value": "—"
@@ -215,98 +242,80 @@
    "Name": "PTC INC",
    "Ticker": "PTC",
    "Identifier": "B95N910",
-   "Weight": "2.2784183521",
-   "Market Value": "396909.8",
+   "Weight": "2.2802174955",
+   "Market Value": "397313.8",
    "Shares Held": "2020",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "INSMED INC",
-   "Ticker": "INSM",
-   "Identifier": "2614487",
-   "Weight": "2.2773087341",
-   "Market Value": "396716.5",
-   "Shares Held": "2335",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "BUMBLE INC-A",
-   "Ticker": "BMBL",
-   "Identifier": "BMZ2WT7",
-   "Weight": "2.2717059380",
-   "Market Value": "395740.47",
-   "Shares Held": "65847",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LINDBLAD EXPEDITIONS HOLDING",
-   "Ticker": "LIND",
-   "Identifier": "BYMBW46",
-   "Weight": "2.2704862767",
-   "Market Value": "395528",
-   "Shares Held": "9800",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ADT INC",
-   "Ticker": "ADT",
-   "Identifier": "BFWCP81",
-   "Weight": "2.2681154942",
-   "Market Value": "395115",
-   "Shares Held": "39750",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SAFETY INSURANCE GROUP INC",
-   "Ticker": "SAFT",
-   "Identifier": "2958538",
-   "Weight": "2.2648036317",
-   "Market Value": "394538.06",
-   "Shares Held": "3794",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "ASHLAND INC",
-   "Ticker": "ASH",
-   "Identifier": "BYND5N1",
-   "Weight": "2.2629132628",
-   "Market Value": "394208.75",
-   "Shares Held": "5525",
    "Exposure Value": "—"
   },
   {
    "Name": "CAESARS ENTERTAINMENT INC",
    "Ticker": "CZR",
    "Identifier": "BMWWGB0",
-   "Weight": "2.2612736343",
-   "Market Value": "393923.12",
+   "Weight": "2.2738483168",
+   "Market Value": "396204.01",
    "Shares Held": "13417",
    "Exposure Value": "—"
   },
   {
-   "Name": "RXO INC",
-   "Ticker": "RXO",
-   "Identifier": "BN6QSL9",
-   "Weight": "2.2546309660",
-   "Market Value": "392765.94",
-   "Shares Held": "13553",
+   "Name": "ADT INC",
+   "Ticker": "ADT",
+   "Identifier": "BFWCP81",
+   "Weight": "2.2721609686",
+   "Market Value": "395910",
+   "Shares Held": "39750",
    "Exposure Value": "—"
   },
   {
-   "Name": "MAPLEBEAR INC",
-   "Ticker": "CART",
-   "Identifier": "BN4L6W3",
-   "Weight": "2.2429965665",
-   "Market Value": "390739.18",
-   "Shares Held": "6878",
+   "Name": "LINDBLAD EXPEDITIONS HOLDING",
+   "Ticker": "LIND",
+   "Identifier": "BYMBW46",
+   "Weight": "2.2716559291",
+   "Market Value": "395822",
+   "Shares Held": "9800",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "BUMBLE INC-A",
+   "Ticker": "BMBL",
+   "Identifier": "BMZ2WT7",
+   "Weight": "2.2711880216",
+   "Market Value": "395740.47",
+   "Shares Held": "65847",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SAFETY INSURANCE GROUP INC",
+   "Ticker": "SAFT",
+   "Identifier": "2958538",
+   "Weight": "2.2695130697",
+   "Market Value": "395448.62",
+   "Shares Held": "3794",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "RHYTHM PHARMACEUTICALS INC",
+   "Ticker": "RYTM",
+   "Identifier": "BF2YWG4",
+   "Weight": "2.2667306467",
+   "Market Value": "394963.8",
+   "Shares Held": "3090",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "ASHLAND INC",
+   "Ticker": "ASH",
+   "Identifier": "BYND5N1",
+   "Weight": "2.2652511107",
+   "Market Value": "394706",
+   "Shares Held": "5525",
    "Exposure Value": "—"
   },
   {
    "Name": "ADVANTAGE ENERGY LTD",
    "Ticker": "-",
    "Identifier": "BNW0WP7",
-   "Weight": "2.2429703329",
-   "Market Value": "390734.61",
+   "Weight": "2.2520122479",
+   "Market Value": "392399.21",
    "Shares Held": "42033",
    "Exposure Value": "—"
   },
@@ -314,26 +323,44 @@
    "Name": "CAPITAL POWER CORP",
    "Ticker": "-",
    "Identifier": "B61KF83",
-   "Weight": "2.2382122357",
-   "Market Value": "389905.73",
+   "Weight": "2.2409168757",
+   "Market Value": "390465.91",
    "Shares Held": "6825",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "MAPLEBEAR INC",
+   "Ticker": "CART",
+   "Identifier": "BN4L6W3",
+   "Weight": "2.2215642808",
+   "Market Value": "387093.84",
+   "Shares Held": "6878",
    "Exposure Value": "—"
   },
   {
    "Name": "DCC ENERGY PLC",
    "Ticker": "-",
    "Identifier": "0242493",
-   "Weight": "2.2071540100",
-   "Market Value": "384495.26",
+   "Weight": "2.2149332277",
+   "Market Value": "385938.42",
    "Shares Held": "4655",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "GREENFIRE RESOURCES LTD",
+   "Ticker": "GFR",
+   "Identifier": "BKPGD03",
+   "Weight": "2.1989532059",
+   "Market Value": "383154",
+   "Shares Held": "50415",
    "Exposure Value": "—"
   },
   {
    "Name": "EASYJET PLC",
    "Ticker": "-",
    "Identifier": "B7KR2P8",
-   "Weight": "2.1931085879",
-   "Market Value": "382048.49",
+   "Weight": "2.1985080251",
+   "Market Value": "383076.43",
    "Shares Held": "43043",
    "Exposure Value": "—"
   },
@@ -341,26 +368,17 @@
    "Name": "ROTORK PLC",
    "Ticker": "-",
    "Identifier": "BVFNZH2",
-   "Weight": "2.1816507629",
-   "Market Value": "380052.49",
+   "Weight": "2.1876507675",
+   "Market Value": "381184.62",
    "Shares Held": "59825",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GREENFIRE RESOURCES LTD",
-   "Ticker": "GFR",
-   "Identifier": "BKPGD03",
-   "Weight": "2.1705144574",
-   "Market Value": "378112.5",
-   "Shares Held": "50415",
    "Exposure Value": "—"
   },
   {
    "Name": "MITIE GROUP PLC",
    "Ticker": "-",
    "Identifier": "0465740",
-   "Weight": "2.1649002379",
-   "Market Value": "377134.48",
+   "Weight": "2.1688042451",
+   "Market Value": "377900.73",
    "Shares Held": "139585",
    "Exposure Value": "—"
   },
@@ -368,53 +386,44 @@
    "Name": "CLEANAWAY WASTE MANAGEMENT L",
    "Ticker": "-",
    "Identifier": "BYQ8KW7",
-   "Weight": "2.1003825800",
-   "Market Value": "365895.24",
+   "Weight": "2.1206134390",
+   "Market Value": "369503.78",
    "Shares Held": "189664",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "LUMENTUM HOLDINGS INC",
-   "Ticker": "LITE",
-   "Identifier": "BYM9ZP2",
-   "Weight": "2.0809097883",
-   "Market Value": "362503",
-   "Shares Held": "575",
    "Exposure Value": "—"
   },
   {
    "Name": "STEADFAST GROUP LTD",
    "Ticker": "-",
    "Identifier": "BCT5FD7",
-   "Weight": "2.0761871094",
-   "Market Value": "361680.29",
+   "Weight": "2.0997867029",
+   "Market Value": "365874.85",
    "Shares Held": "97283",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "DELIVERY HERO SE",
-   "Ticker": "-",
-   "Identifier": "BZCNB42",
-   "Weight": "2.0398739555",
-   "Market Value": "355354.39",
-   "Shares Held": "8789",
    "Exposure Value": "—"
   },
   {
    "Name": "BLUENORD ASA",
    "Ticker": "-",
    "Identifier": "B23D2M5",
-   "Weight": "2.0241436131",
-   "Market Value": "352614.1",
+   "Weight": "2.0742061109",
+   "Market Value": "361417.59",
    "Shares Held": "7403",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "DELIVERY HERO SE",
+   "Ticker": "-",
+   "Identifier": "BZCNB42",
+   "Weight": "2.0591879596",
+   "Market Value": "358800.77",
+   "Shares Held": "8789",
    "Exposure Value": "—"
   },
   {
    "Name": "LCI INDUSTRIES",
    "Ticker": "LCII",
    "Identifier": "BYQ44Y5",
-   "Weight": "1.9999619194",
-   "Market Value": "348401.55",
+   "Weight": "2.0009903709",
+   "Market Value": "348660.2",
    "Shares Held": "3695",
    "Exposure Value": "—"
   },
@@ -422,8 +431,8 @@
    "Name": "RANGE RESOURCES CORP",
    "Ticker": "RRC",
    "Identifier": "2523334",
-   "Weight": "1.8770913842",
-   "Market Value": "326997",
+   "Weight": "1.8914071424",
+   "Market Value": "329566",
    "Shares Held": "7340",
    "Exposure Value": "—"
   },
@@ -431,8 +440,8 @@
    "Name": "TRUSTMARK CORP",
    "Ticker": "TRMK",
    "Identifier": "2340210",
-   "Weight": "1.7629785653",
-   "Market Value": "307118.08",
+   "Weight": "1.7672780894",
+   "Market Value": "307937.28",
    "Shares Held": "8192",
    "Exposure Value": "—"
   },
@@ -440,7 +449,7 @@
    "Name": "VERVE THERAPEUTICS INC COMMON STOCK USD",
    "Ticker": "-",
    "Identifier": "ODF5653",
-   "Weight": "0.0956550436",
+   "Weight": "0.0956332356",
    "Market Value": "16663.5",
    "Shares Held": "26450",
    "Exposure Value": "—"
@@ -450,8 +459,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "2662243.38",
-   "Shares Held": "2662243.38",
+   "Market Value": "2167323.01",
+   "Shares Held": "2167323.01",
    "Exposure Value": "—"
   }
  ]

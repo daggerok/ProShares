@@ -2,7 +2,7 @@
  "ticker": "UXI",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5004,
+ "totalRows": 5005,
  "headers": [
   "Date",
   "NAV",
@@ -33,6 +33,12 @@
    "NAV": "45.555",
    "Shares Outstanding": "500000",
    "Total Net Assets": "22777500"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "47.5033",
+   "Shares Outstanding": "500000",
+   "Total Net Assets": "23751650"
   }
  ]
 }
