@@ -2,7 +2,7 @@
  "ticker": "BITU",
  "page": 1,
  "pageSize": 250,
- "totalRows": 9,
+ "totalRows": 10,
  "headers": [
   "Name",
   "Ticker",
@@ -14,84 +14,93 @@
  ],
  "rows": [
   {
-   "Name": "CME BITCOIN FUT DEC26",
-   "Ticker": "-",
-   "Identifier": "Field Not Applicable",
-   "Weight": "62.4276999807",
-   "Market Value": "—",
-   "Shares Held": "576",
-   "Exposure Value": "132768000"
-  },
-  {
    "Name": "BITCOIN TRUST (IBIT) SWAP BARCLAYS CAPITAL",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "44.9833502929",
+   "Weight": "44.7275361028",
    "Market Value": "—",
    "Shares Held": "3672486",
-   "Exposure Value": "95668260.3"
+   "Exposure Value": "94823588.52"
   },
   {
    "Name": "BITCOIN TRUST (IBIT) SWAP JPMORGAN",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "33.3445055616",
+   "Weight": "33.1548798973",
    "Market Value": "—",
    "Shares Held": "2722279",
-   "Exposure Value": "70915367.95"
+   "Exposure Value": "70289243.78"
+  },
+  {
+   "Name": "CME BITCOIN FUT DEC26",
+   "Ticker": "-",
+   "Identifier": "Field Not Applicable",
+   "Weight": "31.8894037230",
+   "Market Value": "—",
+   "Shares Held": "296",
+   "Exposure Value": "67606400"
+  },
+  {
+   "Name": "CME BITCOIN FUT DIGITAL ASSETS 29/JAN/2027 BTCF7 CURNCY",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "30.9267273483",
+   "Market Value": "—",
+   "Shares Held": "286",
+   "Exposure Value": "65565500"
   },
   {
    "Name": "BITCOIN TRUST (IBIT) SWAP GOLDMAN",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "16.8452112067",
+   "Weight": "16.7494147835",
    "Market Value": "—",
    "Shares Held": "1375260",
-   "Exposure Value": "35825523"
+   "Exposure Value": "35509213.2"
   },
   {
    "Name": "BITCOIN TRUST SWAP (FBTC) CITIBANK NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "12.6048632227",
+   "Weight": "12.5311063135",
    "Market Value": "—",
    "Shares Held": "669682",
-   "Exposure Value": "26807370.46"
+   "Exposure Value": "26566284.94"
   },
   {
    "Name": "BITCOIN TRUST (FBTC) SWAP Cantor Fitzgerald",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "10.4797846444",
+   "Weight": "10.4184625570",
    "Market Value": "—",
    "Shares Held": "556779",
-   "Exposure Value": "22287863.37"
+   "Exposure Value": "22087422.93"
   },
   {
    "Name": "BITCOIN TRUST (IBIT) SWAP Nomura",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "10.2431613034",
+   "Weight": "10.1849098394",
    "Market Value": "—",
    "Shares Held": "836262",
-   "Exposure Value": "21784625.1"
+   "Exposure Value": "21592284.84"
   },
   {
    "Name": "BITCOIN TRUST (IBIT) SWAP MAREX",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "9.2765024729",
+   "Weight": "9.2237482661",
    "Market Value": "—",
    "Shares Held": "757343",
-   "Exposure Value": "19728785.15"
+   "Exposure Value": "19554596.26"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "212674822.3",
-   "Shares Held": "212674822.3",
+   "Market Value": "212002709.7",
+   "Shares Held": "212002709.7",
    "Exposure Value": "—"
   }
  ]

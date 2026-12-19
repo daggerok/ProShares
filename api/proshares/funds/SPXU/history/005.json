@@ -2,7 +2,7 @@
  "ticker": "SPXU",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4400,
+ "totalRows": 4401,
  "headers": [
   "Date",
   "NAV",
@@ -2409,6 +2409,12 @@
    "NAV": "40.0865",
    "Shares Outstanding": "8934220",
    "Total Net Assets": "358141409.5975"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "38.384",
+   "Shares Outstanding": "8734220",
+   "Total Net Assets": "335254108.56"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "QQUP",
  "page": 1,
  "pageSize": 250,
- "totalRows": 13,
+ "totalRows": 16,
  "headers": [
   "Name",
   "Ticker",
@@ -17,108 +17,135 @@
    "Name": "NASDAQ 100 MEGA INDEX SWAP BNP PARIBAS",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "40.4954242996",
+   "Weight": "39.6135919761",
    "Market Value": "—",
    "Shares Held": "5208",
-   "Exposure Value": "7414681.68"
+   "Exposure Value": "7589201.76"
   },
   {
    "Name": "NASDAQ 100 MEGA INDEX SWAP BARCLAYS CAPITAL",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "35.8533796938",
+   "Weight": "35.0726329880",
    "Market Value": "—",
    "Shares Held": "4611",
-   "Exposure Value": "6564726.81"
+   "Exposure Value": "6719241.42"
   },
   {
    "Name": "NASDAQ 100 MEGA INDEX SWAP BANK OF AMERICA NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "32.8986444339",
+   "Weight": "32.1822403323",
    "Market Value": "—",
    "Shares Held": "4231",
-   "Exposure Value": "6023717.01"
+   "Exposure Value": "6165497.82"
   },
   {
    "Name": "NASDAQ 100 MEGA INDEX SWAP GOLDMAN SACHS INTERNATIONAL",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "22.5026416903",
+   "Weight": "26.5916124325",
    "Market Value": "—",
-   "Shares Held": "2894",
-   "Exposure Value": "4120216.74"
+   "Shares Held": "3496",
+   "Exposure Value": "5094441.12"
   },
   {
    "Name": "APPLE INC",
    "Ticker": "AAPL",
    "Identifier": "2046251",
-   "Weight": "15.4150048807",
-   "Market Value": "2822475.78",
-   "Shares Held": "8586",
+   "Weight": "11.0682166780",
+   "Market Value": "2120457.28",
+   "Shares Held": "6278",
    "Exposure Value": "—"
   },
   {
    "Name": "NVIDIA CORP",
    "Ticker": "NVDA",
    "Identifier": "2379504",
-   "Weight": "10.6687540570",
-   "Market Value": "1953440.83",
-   "Shares Held": "14179",
+   "Weight": "7.6750019029",
+   "Market Value": "1470382.64",
+   "Shares Held": "10412",
    "Exposure Value": "—"
   },
   {
    "Name": "MICROSOFT CORP",
    "Ticker": "MSFT",
    "Identifier": "2588173",
-   "Weight": "10.4823151140",
-   "Market Value": "1919304",
-   "Shares Held": "4370",
+   "Weight": "7.5712052546",
+   "Market Value": "1450497.2",
+   "Shares Held": "3208",
    "Exposure Value": "—"
   },
   {
    "Name": "AMAZON.COM INC",
    "Ticker": "AMZN",
    "Identifier": "2000019",
-   "Weight": "8.9915322459",
-   "Market Value": "1646342.78",
-   "Shares Held": "6346",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "TESLA INC",
-   "Ticker": "TSLA",
-   "Identifier": "B616C79",
-   "Weight": "6.3479711227",
-   "Market Value": "1162308.73",
-   "Shares Held": "3091",
+   "Weight": "6.4473249211",
+   "Market Value": "1235183.36",
+   "Shares Held": "4672",
    "Exposure Value": "—"
   },
   {
    "Name": "BROADCOM INC",
    "Ticker": "AVGO",
    "Identifier": "BDZ78H9",
-   "Weight": "5.9473262191",
-   "Market Value": "1088950.95",
-   "Shares Held": "2799",
+   "Weight": "6.2793210920",
+   "Market Value": "1202997.06",
+   "Shares Held": "3082",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "META PLATFORMS INC-CLASS A",
+   "Ticker": "META",
+   "Identifier": "B7TL820",
+   "Weight": "5.3179548922",
+   "Market Value": "1018817.8",
+   "Shares Held": "1430",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "SPACE EXPLORATION TECHN-CL A",
+   "Ticker": "SPCX",
+   "Identifier": "BXCVG25",
+   "Weight": "5.2788079533",
+   "Market Value": "1011318",
+   "Shares Held": "6567",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "TESLA INC",
+   "Ticker": "TSLA",
+   "Identifier": "B616C79",
+   "Weight": "5.2394520165",
+   "Market Value": "1003778.16",
+   "Shares Held": "2552",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "WALMART INC",
+   "Ticker": "WMT",
+   "Identifier": "2936921",
+   "Weight": "4.4273638606",
+   "Market Value": "848197.7",
+   "Shares Held": "6965",
    "Exposure Value": "—"
   },
   {
    "Name": "ALPHABET INC-CL A",
    "Ticker": "GOOGL",
    "Identifier": "BYVY8G0",
-   "Weight": "5.2773774767",
-   "Market Value": "966283.84",
-   "Shares Held": "3452",
+   "Weight": "3.7511835120",
+   "Market Value": "718654.56",
+   "Shares Held": "2544",
    "Exposure Value": "—"
   },
   {
    "Name": "ALPHABET INC-CL C",
    "Ticker": "GOOG",
    "Identifier": "BYY88Y7",
-   "Weight": "4.8893870217",
-   "Market Value": "895243.08",
-   "Shares Held": "3252",
+   "Weight": "3.5047889271",
+   "Market Value": "671450.1",
+   "Shares Held": "2410",
    "Exposure Value": "—"
   },
   {
@@ -126,8 +153,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "5855574.67",
-   "Shares Held": "5855574.67",
+   "Market Value": "6406341.39",
+   "Shares Held": "6406341.39",
    "Exposure Value": "—"
   }
  ]

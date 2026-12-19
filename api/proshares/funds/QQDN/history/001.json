@@ -2,7 +2,7 @@
  "ticker": "QQDN",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 384,
+ "totalRows": 385,
  "headers": [
   "Date",
   "NAV",
@@ -2313,6 +2313,12 @@
    "NAV": "25.0545",
    "Shares Outstanding": "50000",
    "Total Net Assets": "1252750.0545"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "23.8949",
+   "Shares Outstanding": "50000",
+   "Total Net Assets": "1194768.8949"
   }
  ]
 }

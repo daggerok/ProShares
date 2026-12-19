@@ -2,7 +2,7 @@
  "ticker": "DIG",
  "page": 1,
  "pageSize": 250,
- "totalRows": 29,
+ "totalRows": 30,
  "headers": [
   "Name",
   "Ticker",
@@ -14,65 +14,65 @@
  ],
  "rows": [
   {
-   "Name": "ENERGY SELECT SECTOR INDEX SWAP BNP PARIBAS",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "29.1185530005",
-   "Market Value": "—",
-   "Shares Held": "15618",
-   "Exposure Value": "19189992.78"
-  },
-  {
    "Name": "ENERGY SELECT SECTOR INDEX SWAP BANK OF AMERICA NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "28.9060088180",
+   "Weight": "32.8856195788",
    "Market Value": "—",
-   "Shares Held": "15504",
-   "Exposure Value": "19049919.84"
+   "Shares Held": "18030",
+   "Exposure Value": "22671643.2"
+  },
+  {
+   "Name": "ENERGY SELECT SECTOR INDEX SWAP BNP PARIBAS",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "28.4862787899",
+   "Market Value": "—",
+   "Shares Held": "15618",
+   "Exposure Value": "19638697.92"
   },
   {
    "Name": "ENERGY SELECT SECTOR INDEX SWAP UBS AG",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "24.6234299832",
+   "Weight": "24.0887619399",
    "Market Value": "—",
    "Shares Held": "13207",
-   "Exposure Value": "16227572.97"
+   "Exposure Value": "16607010.08"
   },
   {
    "Name": "ENERGY SELECT SECTOR INDEX SWAP SOCIETE GENERALE",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "23.0591793770",
+   "Weight": "22.5584771465",
    "Market Value": "—",
    "Shares Held": "12368",
-   "Exposure Value": "15196685.28"
+   "Exposure Value": "15552017.92"
   },
   {
    "Name": "ENERGY SELECT SECTOR INDEX SWAP GOLDMAN SACHS INTERNATIONAL",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "18.4167669701",
+   "Weight": "18.0168691181",
    "Market Value": "—",
    "Shares Held": "9878",
-   "Exposure Value": "12137197.38"
+   "Exposure Value": "12420992.32"
   },
   {
    "Name": "ENERGY SELECT SECTOR INDEX SWAP CITIBANK NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "6.9468388065",
+   "Weight": "6.7959965918",
    "Market Value": "—",
    "Shares Held": "3726",
-   "Exposure Value": "4578173.46"
+   "Exposure Value": "4685221.44"
   },
   {
    "Name": "PROSHARES GENIUS MNY MKT ETF",
    "Ticker": "IQMM",
    "Identifier": "BTGTPK8",
    "Weight": "—",
-   "Market Value": "16009600",
+   "Market Value": "16017600",
    "Shares Held": "160000",
    "Exposure Value": "—"
   },
@@ -80,189 +80,198 @@
    "Name": "EXXONMOBIL HOLDINGS CORP",
    "Ticker": "XOM",
    "Identifier": "BVSRPD7",
-   "Weight": "16.0896101097",
-   "Market Value": "10603531.77",
-   "Shares Held": "70629",
+   "Weight": "15.2530772787",
+   "Market Value": "10515609.26",
+   "Shares Held": "68146",
    "Exposure Value": "—"
   },
   {
    "Name": "CHEVRON CORP",
    "Ticker": "CVX",
    "Identifier": "2838555",
-   "Weight": "12.6233312945",
-   "Market Value": "8319150.9",
-   "Shares Held": "42285",
+   "Weight": "11.9275618160",
+   "Market Value": "8222968.86",
+   "Shares Held": "40998",
    "Exposure Value": "—"
   },
   {
    "Name": "CONOCOPHILLIPS",
    "Ticker": "COP",
    "Identifier": "2685717",
-   "Weight": "4.9574344058",
-   "Market Value": "3267096.77",
-   "Shares Held": "25711",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "WILLIAMS COS INC",
-   "Ticker": "WMB",
-   "Identifier": "2967181",
-   "Weight": "3.2245943702",
-   "Market Value": "2125103.63",
-   "Shares Held": "30199",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "PHILLIPS 66",
-   "Ticker": "PSX",
-   "Identifier": "B78C4Y8",
-   "Weight": "3.1884028175",
-   "Market Value": "2101252.32",
-   "Shares Held": "8703",
+   "Weight": "4.6434616546",
+   "Market Value": "3201244.41",
+   "Shares Held": "24661",
    "Exposure Value": "—"
   },
   {
    "Name": "VALERO ENERGY CORP",
    "Ticker": "VLO",
    "Identifier": "2041364",
-   "Weight": "3.0766503970",
-   "Market Value": "2027604.15",
-   "Shares Held": "5835",
+   "Weight": "3.2475066212",
+   "Market Value": "2238860.4",
+   "Shares Held": "6265",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "PHILLIPS 66",
+   "Ticker": "PSX",
+   "Identifier": "B78C4Y8",
+   "Weight": "3.1178368233",
+   "Market Value": "2149464.87",
+   "Shares Held": "8721",
    "Exposure Value": "—"
   },
   {
    "Name": "MARATHON PETROLEUM CORP",
    "Ticker": "MPC",
    "Identifier": "B3K3L40",
-   "Weight": "3.0434832298",
-   "Market Value": "2005746",
-   "Shares Held": "5682",
+   "Weight": "3.1058909978",
+   "Market Value": "2141229.31",
+   "Shares Held": "5951",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "WILLIAMS COS INC",
+   "Ticker": "WMB",
+   "Identifier": "2967181",
+   "Weight": "3.1053753097",
+   "Market Value": "2140873.79",
+   "Shares Held": "29689",
    "Exposure Value": "—"
   },
   {
    "Name": "EOG RESOURCES INC",
    "Ticker": "EOG",
    "Identifier": "2318024",
-   "Weight": "2.8135160707",
-   "Market Value": "1854190.8",
-   "Shares Held": "13378",
+   "Weight": "2.5431785131",
+   "Market Value": "1753290.24",
+   "Shares Held": "12396",
    "Exposure Value": "—"
   },
   {
    "Name": "SLB LTD",
    "Ticker": "SLB",
    "Identifier": "2779201",
-   "Weight": "2.4932945948",
-   "Market Value": "1643155.32",
-   "Shares Held": "37852",
+   "Weight": "2.2942806430",
+   "Market Value": "1581697.8",
+   "Shares Held": "35290",
    "Exposure Value": "—"
   },
   {
    "Name": "TARGA RESOURCES CORP",
    "Ticker": "TRGP",
    "Identifier": "B55PZY3",
-   "Weight": "2.4806064879",
-   "Market Value": "1634793.48",
-   "Shares Held": "5469",
+   "Weight": "2.2744636703",
+   "Market Value": "1568035.8",
+   "Shares Held": "5130",
    "Exposure Value": "—"
   },
   {
    "Name": "KINDER MORGAN INC",
    "Ticker": "KMI",
    "Identifier": "B3NQ4P8",
-   "Weight": "2.4108177419",
-   "Market Value": "1588800.62",
-   "Shares Held": "49978",
+   "Weight": "2.2115769109",
+   "Market Value": "1524681.1",
+   "Shares Held": "46870",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "CHENIERE ENERGY INC",
+   "Ticker": "LNG",
+   "Identifier": "2654364",
+   "Weight": "2.1713780759",
+   "Market Value": "1496967.66",
+   "Shares Held": "4882",
    "Exposure Value": "—"
   },
   {
    "Name": "ONEOK INC",
    "Ticker": "OKE",
    "Identifier": "BWJJFW8",
-   "Weight": "2.1601731096",
-   "Market Value": "1423618.35",
-   "Shares Held": "16077",
+   "Weight": "1.9620442362",
+   "Market Value": "1352651.02",
+   "Shares Held": "15073",
    "Exposure Value": "—"
   },
   {
    "Name": "BAKER HUGHES CO",
    "Ticker": "BKR",
    "Identifier": "BDHLTQ5",
-   "Weight": "1.7571973275",
-   "Market Value": "1158045.32",
-   "Shares Held": "25318",
+   "Weight": "1.6255510822",
+   "Market Value": "1120669.6",
+   "Shares Held": "23743",
    "Exposure Value": "—"
   },
   {
    "Name": "DEVON ENERGY CORP",
    "Ticker": "DVN",
    "Identifier": "2480677",
-   "Weight": "1.6976978590",
-   "Market Value": "1118833.4",
-   "Shares Held": "28055",
+   "Weight": "1.6177646597",
+   "Market Value": "1115301.57",
+   "Shares Held": "27249",
    "Exposure Value": "—"
   },
   {
    "Name": "OCCIDENTAL PETROLEUM CORP",
    "Ticker": "OXY",
    "Identifier": "2655408",
-   "Weight": "1.3905375841",
-   "Market Value": "916405.64",
-   "Shares Held": "18611",
+   "Weight": "1.2691930304",
+   "Market Value": "874993.14",
+   "Shares Held": "17451",
    "Exposure Value": "—"
   },
   {
    "Name": "DIAMONDBACK ENERGY INC",
    "Ticker": "FANG",
    "Identifier": "B7Y8YR3",
-   "Weight": "1.3172073895",
-   "Market Value": "868078.86",
-   "Shares Held": "5214",
+   "Weight": "1.2003167353",
+   "Market Value": "827509.2",
+   "Shares Held": "4872",
    "Exposure Value": "—"
   },
   {
    "Name": "EQT CORP",
    "Ticker": "EQT",
    "Identifier": "2319414",
-   "Weight": "1.1072189338",
-   "Market Value": "729690.22",
-   "Shares Held": "15953",
+   "Weight": "1.0180967266",
+   "Market Value": "701885.08",
+   "Shares Held": "14956",
    "Exposure Value": "—"
   },
   {
    "Name": "HALLIBURTON CO",
    "Ticker": "HAL",
    "Identifier": "2405302",
-   "Weight": "0.9240367033",
-   "Market Value": "608967.68",
-   "Shares Held": "21248",
+   "Weight": "0.8433092286",
+   "Market Value": "581385",
+   "Shares Held": "19775",
    "Exposure Value": "—"
   },
   {
    "Name": "EXPAND ENERGY CORP",
    "Ticker": "EXE",
    "Identifier": "BMZ5LZ5",
-   "Weight": "0.7285153335",
-   "Market Value": "480113.28",
-   "Shares Held": "5904",
+   "Weight": "0.6648099719",
+   "Market Value": "458326",
+   "Shares Held": "5522",
    "Exposure Value": "—"
   },
   {
    "Name": "TEXAS PACIFIC LAND CORP",
    "Ticker": "TPL",
    "Identifier": "BM99VY2",
-   "Weight": "0.6228809828",
-   "Market Value": "410497.1",
-   "Shares Held": "1495",
+   "Weight": "0.5551391722",
+   "Market Value": "382717.96",
+   "Shares Held": "1402",
    "Exposure Value": "—"
   },
   {
    "Name": "APA CORP",
    "Ticker": "APA",
    "Identifier": "BNNF1C1",
-   "Weight": "0.5307120636",
-   "Market Value": "349755.04",
-   "Shares Held": "8936",
+   "Weight": "0.4689923462",
+   "Market Value": "323327.56",
+   "Shares Held": "8027",
    "Exposure Value": "—"
   },
   {
@@ -270,8 +279,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "4658944.61",
-   "Shares Held": "4658944.61",
+   "Market Value": "6649613.69",
+   "Shares Held": "6649613.69",
    "Exposure Value": "—"
   }
  ]
