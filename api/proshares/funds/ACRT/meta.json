@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/ACRT-psdlyhld.csv, as of Dec 21 2026)",
   "historySource": "official ProShares NAV history file (ByFund/ACRT-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-22T07:00:19Z",
+  "catalogReadAt": "2026-12-22T19:57:56Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -252,9 +252,11 @@
   },
   "characteristicsAsOf": "Nov 30 2026",
   "index": {
+   "Total # of Autocallables": "65",
+   "Autocallables Near Maturity w/ Principal at Risk (%)": "0%",
    "": "2026"
   },
-  "indexAsOf": "—",
+  "indexAsOf": "Dec 21 2026",
   "geared": {
    "strategy": "",
    "dailyObjective": "",
