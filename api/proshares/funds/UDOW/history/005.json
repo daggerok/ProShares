@@ -2,7 +2,7 @@
  "ticker": "UDOW",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4242,
+ "totalRows": 4243,
  "headers": [
   "Date",
   "NAV",
@@ -1461,6 +1461,12 @@
    "NAV": "55.8513",
    "Shares Outstanding": "13300000",
    "Total Net Assets": "742822290"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "56.5869",
+   "Shares Outstanding": "13300000",
+   "Total Net Assets": "752605770"
   }
  ]
 }

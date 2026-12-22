@@ -2,7 +2,7 @@
  "ticker": "IGHG",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3300,
+ "totalRows": 3301,
  "headers": [
   "Date",
   "NAV",
@@ -1809,6 +1809,12 @@
    "NAV": "76.8502",
    "Shares Outstanding": "5325000",
    "Total Net Assets": "409227391.8502"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "76.9455",
+   "Shares Outstanding": "5325000",
+   "Total Net Assets": "409734864.4455"
   }
  ]
 }

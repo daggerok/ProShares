@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=NOBL&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/NOBL-psdlyhld.csv, as of Dec 18 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/NOBL-psdlyhld.csv, as of Dec 21 2026)",
   "historySource": "official ProShares NAV history file (ByFund/NOBL-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-21T21:45:20Z",
+  "catalogReadAt": "2026-12-22T07:00:19Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$58.29",
-  "value": 58.29,
-  "asOfDate": "Dec 18 2026"
+  "display": "$58.21",
+  "value": 58.21,
+  "asOfDate": "Dec 21 2026"
  },
  "marketPrice": {
-  "display": "$58.29",
-  "value": 58.29,
-  "asOfDate": "Dec 18 2026"
+  "display": "$58.19",
+  "value": 58.19,
+  "asOfDate": "Dec 21 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
+  "display": "-0.03%",
+  "value": -0.0344,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$11.99 B",
-  "value": 11986947881.5762,
-  "asOfDate": "Dec 18 2026",
+  "display": "$11.98 B",
+  "value": 11976028641.4134,
+  "asOfDate": "Dec 21 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,7 +76,7 @@
   "distributionYieldText": null,
   "yield12M": 1.94,
   "yield12MText": "1.94%",
-  "indicatedYield": 1.9388,
+  "indicatedYield": 1.9415,
   "indicatedYieldText": "1.94%",
   "secYield": 2.03,
   "secYieldText": "2.03%",
@@ -573,8 +573,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 69,
-  "asOfDate": "Dec 18 2026",
-  "asOf": "2026-12-18",
+  "asOfDate": "Dec 21 2026",
+  "asOf": "2026-12-21",
   "headers": [
    "Name",
    "Ticker",
@@ -583,7 +583,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/NOBL-psdlyhld.csv, as of Dec 18 2026)",
+  "source": "official ProShares daily holdings download (ByFund/NOBL-psdlyhld.csv, as of Dec 21 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -591,9 +591,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 3319,
-  "asOf": "Dec 18 2026",
-  "asOfDate": "Dec 18 2026",
+  "totalRows": 3320,
+  "asOf": "Dec 21 2026",
+  "asOfDate": "Dec 21 2026",
   "headers": [
    "Date",
    "NAV",
@@ -734,23 +734,23 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 91.338436
+      "Weight": 91.318882
      },
      {
       "Country": "Switzerland",
-      "Weight": 2.760183
+      "Weight": 2.768918
      },
      {
       "Country": "Other",
-      "Weight": 2.65879
+      "Weight": 2.647204
      },
      {
       "Country": "United Kingdom",
-      "Weight": 1.782899
+      "Weight": 1.8112940000000002
      },
      {
       "Country": "Ireland",
-      "Weight": 1.4596909999999998
+      "Weight": 1.453702
      }
     ]
    },
@@ -759,11 +759,11 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 97.34120973622971
+      "Weight": 97.35279566201615
      },
      {
       "Currency": "Other",
-      "Weight": 2.6587902637702787
+      "Weight": 2.647204337983855
      }
     ]
    },
@@ -772,43 +772,43 @@
     "rows": [
      {
       "Sector": "Industrials",
-      "Weight": 22.115788882520047
+      "Weight": 22.19233492972117
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 20.685501627778173
+      "Weight": 20.430408818879144
      },
      {
       "Sector": "Financials",
-      "Weight": 12.951126316525844
+      "Weight": 12.99161450136315
      },
      {
       "Sector": "Materials",
-      "Weight": 11.35130191500582
+      "Weight": 11.429541226869341
      },
      {
       "Sector": "Health Care",
-      "Weight": 10.31200399707768
+      "Weight": 10.349823259587001
      },
      {
       "Sector": "Utilities",
-      "Weight": 5.980560597623823
+      "Weight": 5.968871837941736
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 4.618293928531949
+      "Weight": 4.61851781515255
      },
      {
       "Sector": "Real Estate",
-      "Weight": 4.451233179750883
+      "Weight": 4.455408680288369
      },
      {
       "Sector": "Information Technology",
-      "Weight": 3.259935373664233
+      "Weight": 3.275303242433126
      },
      {
       "Sector": "Energy",
-      "Weight": 1.284115081547252
+      "Weight": 1.3097316651441637
      }
     ]
    }

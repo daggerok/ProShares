@@ -2,7 +2,7 @@
  "ticker": "BIS",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4203,
+ "totalRows": 4204,
  "headers": [
   "Date",
   "NAV",
@@ -1227,6 +1227,12 @@
    "NAV": "9.7082",
    "Shares Outstanding": "145520",
    "Total Net Assets": "1412727.5558"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "9.6996",
+   "Shares Outstanding": "145520",
+   "Total Net Assets": "1411476.0924"
   }
  ]
 }

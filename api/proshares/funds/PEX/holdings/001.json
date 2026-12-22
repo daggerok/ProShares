@@ -2,331 +2,263 @@
  "ticker": "PEX",
  "page": 1,
  "pageSize": 250,
- "totalRows": 35,
+ "totalRows": 31,
  "headers": [
   "Name",
   "Ticker",
   "Identifier",
   "Weight",
   "Market Value",
-  "Shares Held",
-  "Exposure Value"
+  "Shares Held"
  ],
  "rows": [
-  {
-   "Name": "UNITED KINGDOM POUND CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "GBP/USD",
-   "Weight": "0.0412121105",
-   "Market Value": "—",
-   "Shares Held": "3300",
-   "Exposure Value": "4212.61"
-  },
-  {
-   "Name": "EUROPEAN EURO CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "EUR/USD",
-   "Weight": "0.0208672134",
-   "Market Value": "—",
-   "Shares Held": "2000",
-   "Exposure Value": "2133"
-  },
-  {
-   "Name": "SWEDEN KRONA CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "SEK/USD",
-   "Weight": "0.0157663390",
-   "Market Value": "—",
-   "Shares Held": "17000",
-   "Exposure Value": "1611.6"
-  },
-  {
-   "Name": "SWITZERLAND FRANC CURRENCY CONTRACT - USD",
-   "Ticker": "-",
-   "Identifier": "CHF/USD",
-   "Weight": "0.0157527406",
-   "Market Value": "—",
-   "Shares Held": "1400",
-   "Exposure Value": "1610.21"
-  },
   {
    "Name": "3I GROUP PLC",
    "Ticker": "-",
    "Identifier": "B1YW440",
-   "Weight": "10.3795977876",
-   "Market Value": "1060979.33",
-   "Shares Held": "31638",
-   "Exposure Value": "—"
+   "Weight": "10.2934924275",
+   "Market Value": "1064389.8",
+   "Shares Held": "31638"
   },
   {
    "Name": "ARES CAPITAL CORP",
    "Ticker": "ARCC",
    "Identifier": "B032FN0",
-   "Weight": "9.4384466467",
-   "Market Value": "964776.96",
-   "Shares Held": "53838",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "SOFINA",
-   "Ticker": "-",
-   "Identifier": "4820301",
-   "Weight": "8.3295968744",
-   "Market Value": "851432.81",
-   "Shares Held": "2821",
-   "Exposure Value": "—"
+   "Weight": "9.4290820248",
+   "Market Value": "975006.18",
+   "Shares Held": "53838"
   },
   {
    "Name": "ONEX CORPORATION",
    "Ticker": "-",
    "Identifier": "2659518",
-   "Weight": "8.3073252085",
-   "Market Value": "849156.25",
-   "Shares Held": "10622",
-   "Exposure Value": "—"
+   "Weight": "8.3050330015",
+   "Market Value": "858774.85",
+   "Shares Held": "10622"
+  },
+  {
+   "Name": "SOFINA",
+   "Ticker": "-",
+   "Identifier": "4820301",
+   "Weight": "8.2182637538",
+   "Market Value": "849802.55",
+   "Shares Held": "2821"
   },
   {
    "Name": "MAIN STREET CAPITAL CORP",
    "Ticker": "MAIN",
    "Identifier": "B28BNR6",
-   "Weight": "7.9887705160",
-   "Market Value": "816594.3",
-   "Shares Held": "14214",
-   "Exposure Value": "—"
+   "Weight": "8.0277012798",
+   "Market Value": "830097.6",
+   "Shares Held": "14214"
   },
   {
    "Name": "FS KKR CAPITAL CORP",
    "Ticker": "FSK",
    "Identifier": "BLPJL16",
-   "Weight": "4.3459126912",
-   "Market Value": "444229.5",
-   "Shares Held": "42510",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "GOLUB CAPITAL BDC INC",
-   "Ticker": "GBDC",
-   "Identifier": "B60K6F8",
-   "Weight": "4.1424870033",
-   "Market Value": "423435.78",
-   "Shares Held": "37046",
-   "Exposure Value": "—"
+   "Weight": "4.3659390348",
+   "Market Value": "451456.2",
+   "Shares Held": "42510"
   },
   {
    "Name": "HERCULES CAPITAL INC",
    "Ticker": "HTGC",
    "Identifier": "B07LT08",
-   "Weight": "4.1193845621",
-   "Market Value": "421074.3",
-   "Shares Held": "27254",
-   "Exposure Value": "—"
+   "Weight": "4.1643707159",
+   "Market Value": "430613.2",
+   "Shares Held": "27254"
   },
   {
-   "Name": "WENDEL",
-   "Ticker": "-",
-   "Identifier": "7390113",
-   "Weight": "3.6464970159",
-   "Market Value": "372736.79",
-   "Shares Held": "4071",
-   "Exposure Value": "—"
+   "Name": "GOLUB CAPITAL BDC INC",
+   "Ticker": "GBDC",
+   "Identifier": "B60K6F8",
+   "Weight": "4.1630295704",
+   "Market Value": "430474.52",
+   "Shares Held": "37046"
   },
   {
    "Name": "EURAZEO SE",
    "Ticker": "-",
    "Identifier": "7042395",
-   "Weight": "3.6355798338",
-   "Market Value": "371620.86",
-   "Shares Held": "6766",
-   "Exposure Value": "—"
+   "Weight": "3.6748163637",
+   "Market Value": "379991.25",
+   "Shares Held": "6766"
   },
   {
-   "Name": "HGCAPITAL TRUST PLC",
+   "Name": "WENDEL",
    "Ticker": "-",
-   "Identifier": "BJ0LT19",
-   "Weight": "2.9234516917",
-   "Market Value": "298828.71",
-   "Shares Held": "63872",
-   "Exposure Value": "—"
+   "Identifier": "7390113",
+   "Weight": "3.6282794485",
+   "Market Value": "375179.14",
+   "Shares Held": "4071"
   },
   {
    "Name": "BROOKFIELD BUSINESS CORP COMMON STOCK CAD",
    "Ticker": "-",
    "Identifier": "BTZS142",
-   "Weight": "2.8821804916",
-   "Market Value": "294610.06",
-   "Shares Held": "10549",
-   "Exposure Value": "—"
+   "Weight": "2.9026106773",
+   "Market Value": "300141.98",
+   "Shares Held": "10549"
+  },
+  {
+   "Name": "HGCAPITAL TRUST PLC",
+   "Ticker": "-",
+   "Identifier": "BJ0LT19",
+   "Weight": "2.8993845011",
+   "Market Value": "299808.38",
+   "Shares Held": "63872"
   },
   {
    "Name": "KINNEVIK AB - B",
    "Ticker": "-",
    "Identifier": "BRDY8X6",
-   "Weight": "2.8154588242",
-   "Market Value": "287789.92",
-   "Shares Held": "39829",
-   "Exposure Value": "—"
+   "Weight": "2.8309159702",
+   "Market Value": "292728.45",
+   "Shares Held": "39829"
   },
   {
    "Name": "SIXTH STREET SPECIALTY LENDI",
    "Ticker": "TSLX",
    "Identifier": "BMGGJV9",
-   "Weight": "2.5820606566",
-   "Market Value": "263932.48",
-   "Shares Held": "16252",
-   "Exposure Value": "—"
-  },
-  {
-   "Name": "HBM HEALTHCARE IVST-A",
-   "Ticker": "-",
-   "Identifier": "B01TCC1",
-   "Weight": "2.3633660970",
-   "Market Value": "241578.01",
-   "Shares Held": "944",
-   "Exposure Value": "—"
+   "Weight": "2.5854417718",
+   "Market Value": "267345.4",
+   "Shares Held": "16252"
   },
   {
    "Name": "CAPITAL SOUTHWEST CORP",
    "Ticker": "CSWC",
    "Identifier": "2174583",
-   "Weight": "2.3521814467",
-   "Market Value": "240434.74",
-   "Shares Held": "10634",
-   "Exposure Value": "—"
+   "Weight": "2.3560461356",
+   "Market Value": "243624.94",
+   "Shares Held": "10634"
+  },
+  {
+   "Name": "HBM HEALTHCARE IVST-A",
+   "Ticker": "-",
+   "Identifier": "B01TCC1",
+   "Weight": "2.3551479124",
+   "Market Value": "243532.06",
+   "Shares Held": "944"
   },
   {
    "Name": "MOLTEN VENTURES PLC",
    "Ticker": "-",
    "Identifier": "BY7QYJ5",
-   "Weight": "2.2267260576",
-   "Market Value": "227610.97",
-   "Shares Held": "27305",
-   "Exposure Value": "—"
+   "Weight": "2.2563488764",
+   "Market Value": "233315.83",
+   "Shares Held": "27305"
   },
   {
    "Name": "GIMV NV",
    "Ticker": "-",
    "Identifier": "5249080",
-   "Weight": "2.1921090821",
-   "Market Value": "224072.5",
-   "Shares Held": "4056",
-   "Exposure Value": "—"
+   "Weight": "2.1777581210",
+   "Market Value": "225189.22",
+   "Shares Held": "4056"
   },
   {
    "Name": "RATOS AB-B SHS",
    "Ticker": "-",
    "Identifier": "B130WD0",
-   "Weight": "1.5250051079",
-   "Market Value": "155882.62",
-   "Shares Held": "35423",
-   "Exposure Value": "—"
+   "Weight": "1.5324311956",
+   "Market Value": "158459.74",
+   "Shares Held": "35423"
   },
   {
    "Name": "SYNCONA LTD",
    "Ticker": "-",
    "Identifier": "B8P59C0",
-   "Weight": "1.5163169903",
-   "Market Value": "154994.54",
-   "Shares Held": "93111",
-   "Exposure Value": "—"
+   "Weight": "1.5089427758",
+   "Market Value": "156030.94",
+   "Shares Held": "93111"
   },
   {
    "Name": "OAKTREE SPECIALTY LENDING CO",
    "Ticker": "OCSL",
    "Identifier": "BPVGJR1",
-   "Weight": "1.4743510969",
-   "Market Value": "150704.88",
-   "Shares Held": "13688",
-   "Exposure Value": "—"
+   "Weight": "1.4733204132",
+   "Market Value": "152347.44",
+   "Shares Held": "13688"
   },
   {
    "Name": "OAKLEY CAPITAL INVESTMENTS",
    "Ticker": "-",
    "Identifier": "B23DL39",
-   "Weight": "1.4667572118",
-   "Market Value": "149928.65",
-   "Shares Held": "23584",
-   "Exposure Value": "—"
+   "Weight": "1.4565500993",
+   "Market Value": "150613.32",
+   "Shares Held": "23584"
   },
   {
    "Name": "MIDCAP FINANCIAL INVESTMENT",
    "Ticker": "MFIC",
    "Identifier": "BGLP5H7",
-   "Weight": "1.2916185822",
-   "Market Value": "132026.37",
-   "Shares Held": "13569",
-   "Exposure Value": "—"
+   "Weight": "1.2833607197",
+   "Market Value": "132704.82",
+   "Shares Held": "13569"
   },
   {
    "Name": "GOLDMAN SACHS BDC INC",
    "Ticker": "GSBD",
    "Identifier": "BWC8Y36",
-   "Weight": "1.2710158042",
-   "Market Value": "129920.4",
-   "Shares Held": "18120",
-   "Exposure Value": "—"
+   "Weight": "1.2809660382",
+   "Market Value": "132457.2",
+   "Shares Held": "18120"
   },
   {
    "Name": "BARINGS BDC INC",
    "Ticker": "BBDC",
    "Identifier": "BFZ4N57",
-   "Weight": "1.2191031080",
-   "Market Value": "124614",
-   "Shares Held": "15480",
-   "Exposure Value": "—"
+   "Weight": "1.2260746224",
+   "Market Value": "126781.2",
+   "Shares Held": "15480"
   },
   {
    "Name": "NEUBERGER PVT EQTY PRTNR LTD",
    "Ticker": "-",
    "Identifier": "B28ZZX8",
-   "Weight": "1.1085012029",
-   "Market Value": "113308.52",
-   "Shares Held": "5809",
-   "Exposure Value": "—"
+   "Weight": "1.1092995182",
+   "Market Value": "114706.17",
+   "Shares Held": "5809"
   },
   {
    "Name": "PROSPECT CAPITAL CORP",
    "Ticker": "PSEC",
    "Identifier": "B020VX7",
-   "Weight": "0.8230181576",
-   "Market Value": "84127.08",
-   "Shares Held": "68396",
-   "Exposure Value": "—"
+   "Weight": "0.8400332371",
+   "Market Value": "86862.92",
+   "Shares Held": "68396"
   },
   {
    "Name": "NEW MOUNTAIN FINANCE CORP",
    "Ticker": "NMFC",
    "Identifier": "B61WWF5",
-   "Weight": "0.8083216913",
-   "Market Value": "82624.84",
-   "Shares Held": "13612",
-   "Exposure Value": "—"
+   "Weight": "0.8214262464",
+   "Market Value": "84938.88",
+   "Shares Held": "13612"
   },
   {
    "Name": "SLR INVESTMENT CORP",
    "Ticker": "SLRC",
    "Identifier": "B61FRC6",
-   "Weight": "0.7823749305",
-   "Market Value": "79972.62",
-   "Shares Held": "7566",
-   "Exposure Value": "—"
+   "Weight": "0.8019345715",
+   "Market Value": "82923.36",
+   "Shares Held": "7566"
   },
   {
    "Name": "PARTNERS GROUP PRIVATE EQUIT",
    "Ticker": "-",
    "Identifier": "B28C2R2",
-   "Weight": "0.6135754141",
-   "Market Value": "62718.31",
-   "Shares Held": "9305",
-   "Exposure Value": "—"
+   "Weight": "0.6160850613",
+   "Market Value": "63705.75",
+   "Shares Held": "9305"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "146059.81",
-   "Shares Held": "146059.81",
-   "Exposure Value": "—"
+   "Market Value": "146411.37",
+   "Shares Held": "146411.37"
   }
  ]
 }

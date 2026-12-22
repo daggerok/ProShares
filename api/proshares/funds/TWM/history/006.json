@@ -2,7 +2,7 @@
  "ticker": "TWM",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5010,
+ "totalRows": 5011,
  "headers": [
   "Date",
   "NAV",
@@ -69,6 +69,12 @@
    "NAV": "25.7806",
    "Shares Outstanding": "1652730",
    "Total Net Assets": "42608345.2574"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "25.6174",
+   "Shares Outstanding": "1602730",
+   "Total Net Assets": "41057749.8846"
   }
  ]
 }

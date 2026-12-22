@@ -2,7 +2,7 @@
  "ticker": "UXRP",
  "page": 1,
  "pageSize": 250,
- "totalRows": 3,
+ "totalRows": 4,
  "headers": [
   "Name",
   "Ticker",
@@ -14,30 +14,39 @@
  ],
  "rows": [
   {
-   "Name": "CME XRP FUTURES DIGITAL ASSETS 24/DEC/2026 XRLZ6 CURNCY",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "110.0862262843",
-   "Market Value": "—",
-   "Shares Held": "445",
-   "Exposure Value": "17121375"
-  },
-  {
    "Name": "XRP FUTURES DIGITAL ASSETS 29/JAN/2027 XMLF7 CURNCY",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "90.0191253606",
+   "Weight": "92.8508766785",
    "Market Value": "—",
    "Shares Held": "1800",
-   "Exposure Value": "14000400"
+   "Exposure Value": "13570200"
+  },
+  {
+   "Name": "CME XRP FUTURES DIGITAL ASSETS 29/JAN/2027 XRLF7 CURNCY",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "57.8470568244",
+   "Market Value": "—",
+   "Shares Held": "225",
+   "Exposure Value": "8454375"
+  },
+  {
+   "Name": "CME XRP FUTURES DIGITAL ASSETS 24/DEC/2026 XRLZ6 CURNCY",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "49.0672360641",
+   "Market Value": "—",
+   "Shares Held": "192",
+   "Exposure Value": "7171200"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "15552694.99",
-   "Shares Held": "15552694.99",
+   "Market Value": "14615047.79",
+   "Shares Held": "14615047.79",
    "Exposure Value": "—"
   }
  ]

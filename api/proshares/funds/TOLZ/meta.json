@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=TOLZ&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/TOLZ-psdlyhld.csv, as of Dec 18 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/TOLZ-psdlyhld.csv, as of Dec 21 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TOLZ-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-21T21:45:20Z",
+  "catalogReadAt": "2026-12-22T07:00:19Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$58.83",
-  "value": 58.83,
-  "asOfDate": "Dec 18 2026"
+  "display": "$59.10",
+  "value": 59.1,
+  "asOfDate": "Dec 21 2026"
  },
  "marketPrice": {
-  "display": "$58.89",
-  "value": 58.89,
-  "asOfDate": "Dec 18 2026"
+  "display": "$59.11",
+  "value": 59.11,
+  "asOfDate": "Dec 21 2026"
  },
  "premiumDiscount": {
-  "display": "0.10%",
-  "value": 0.102,
+  "display": "0.02%",
+  "value": 0.0169,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$182.36 M",
-  "value": 182360348.8259,
-  "asOfDate": "Dec 18 2026",
+  "display": "$183.22 M",
+  "value": 183219049.1029,
+  "asOfDate": "Dec 21 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 3.08,
   "yield12MText": "3.08%",
-  "indicatedYield": 2.9131,
-  "indicatedYieldText": "2.91%",
+  "indicatedYield": 2.8998,
+  "indicatedYieldText": "2.90%",
   "secYield": 3.36,
   "secYieldText": "3.36%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -572,19 +572,18 @@
  },
  "holdings": {
   "pageSize": 250,
-  "totalRows": 115,
-  "asOfDate": "Dec 18 2026",
-  "asOf": "2026-12-18",
+  "totalRows": 110,
+  "asOfDate": "Dec 21 2026",
+  "asOf": "2026-12-21",
   "headers": [
    "Name",
    "Ticker",
    "Identifier",
    "Weight",
    "Market Value",
-   "Shares Held",
-   "Exposure Value"
+   "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/TOLZ-psdlyhld.csv, as of Dec 18 2026)",
+  "source": "official ProShares daily holdings download (ByFund/TOLZ-psdlyhld.csv, as of Dec 21 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -592,9 +591,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 3205,
-  "asOf": "Dec 18 2026",
-  "asOfDate": "Dec 18 2026",
+  "totalRows": 3206,
+  "asOf": "Dec 21 2026",
+  "asOfDate": "Dec 21 2026",
   "headers": [
    "Date",
    "NAV",
@@ -637,43 +636,43 @@
     "rows": [
      {
       "Company": "NATIONAL GRID PLC",
-      "Weight": 5.398922
+      "Weight": 5.37857
      },
      {
       "Company": "ENBRIDGE INC",
-      "Weight": 5.262805999999999
+      "Weight": 5.321958
      },
      {
       "Company": "WILLIAMS COS INC",
-      "Weight": 4.48118
-     },
-     {
-      "Company": "VINCI SA",
-      "Weight": 4.162386
+      "Weight": 4.557156
      },
      {
       "Company": "AMERICAN TOWER CORP",
-      "Weight": 4.032030000000001
+      "Weight": 4.029413
+     },
+     {
+      "Company": "VINCI SA",
+      "Weight": 3.999646
      },
      {
       "Company": "TC ENERGY CORP",
-      "Weight": 3.4493089999999995
+      "Weight": 3.475825
      },
      {
       "Company": "TARGA RESOURCES CORP",
-      "Weight": 3.259729
+      "Weight": 3.27461
      },
      {
       "Company": "KINDER MORGAN INC",
-      "Weight": 3.169894
+      "Weight": 3.210229
      },
      {
       "Company": "CHENIERE ENERGY INC",
-      "Weight": 3.112346
+      "Weight": 3.185056
      },
      {
       "Company": "E.ON SE",
-      "Weight": 3.0097579999999997
+      "Weight": 2.99911
      }
     ]
    },
@@ -682,83 +681,83 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 50.322627
+      "Weight": 50.480492
      },
      {
       "Country": "Canada",
-      "Weight": 15.684087
+      "Weight": 15.810112000000002
      },
      {
       "Country": "United Kingdom",
-      "Weight": 8.005494
+      "Weight": 7.962315
      },
      {
       "Country": "Spain",
-      "Weight": 6.034046
+      "Weight": 6.014633
      },
      {
       "Country": "France",
-      "Weight": 5.030372000000001
+      "Weight": 4.863817
      },
      {
       "Country": "Germany",
-      "Weight": 3.167507
+      "Weight": 3.158299
      },
      {
       "Country": "Australia",
-      "Weight": 2.567196
+      "Weight": 2.5582219999999998
      },
      {
       "Country": "Italy",
-      "Weight": 2.163056
+      "Weight": 2.158421
      },
      {
       "Country": "Mexico",
-      "Weight": 1.270177
+      "Weight": 1.2656749999999999
      },
      {
       "Country": "China",
-      "Weight": 1.269894
+      "Weight": 1.252661
      },
      {
       "Country": "Japan",
-      "Weight": 1.03605
+      "Weight": 1.0270839999999999
      },
      {
       "Country": "Hong Kong",
-      "Weight": 0.786734
+      "Weight": 0.780227
      },
      {
       "Country": "Brazil",
-      "Weight": 0.768462
+      "Weight": 0.777521
      },
      {
       "Country": "Belgium",
-      "Weight": 0.5890839999999999
+      "Weight": 0.58439
      },
      {
       "Country": "New Zealand",
-      "Weight": 0.561781
+      "Weight": 0.559431
      },
      {
       "Country": "Switzerland",
-      "Weight": 0.296406
+      "Weight": 0.298136
      },
      {
       "Country": "Netherlands",
-      "Weight": 0.177978
+      "Weight": 0.180087
      },
      {
       "Country": "Luxembourg",
-      "Weight": 0.107885
+      "Weight": 0.10851299999999998
      },
      {
       "Country": "Portugal",
-      "Weight": 0.094206
+      "Weight": 0.093321
      },
      {
       "Country": "Singapore",
-      "Weight": 0.066958
+      "Weight": 0.06664400000000001
      }
     ]
    },
@@ -767,39 +766,39 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 53.805275900040805
+      "Weight": 53.97276633259237
      },
      {
       "Currency": "EUR",
-      "Weight": 17.364133548502394
+      "Weight": 17.161480768409792
      },
      {
       "Currency": "CAD",
-      "Weight": 14.307035411566499
+      "Weight": 14.427677472856779
      },
      {
       "Currency": "GBP",
-      "Weight": 8.005493943601202
+      "Weight": 7.9623152229867085
      },
      {
       "Currency": "AUD",
-      "Weight": 2.567196293001662
+      "Weight": 2.558221691716809
      },
      {
       "Currency": "HKD",
-      "Weight": 2.0566275579977
+      "Weight": 2.0328876990900326
      },
      {
       "Currency": "JPY",
-      "Weight": 1.036050291489608
+      "Weight": 1.0270836126320784
      },
      {
       "Currency": "NZD",
-      "Weight": 0.5617807166617909
+      "Weight": 0.5594310579537507
      },
      {
       "Currency": "CHF",
-      "Weight": 0.2964063371383356
+      "Weight": 0.29813614176167746
      }
     ]
    },
@@ -808,39 +807,39 @@
     "rows": [
      {
       "Sector": "Oil & Gas Storage & Transportation",
-      "Weight": 39.94412775691821
+      "Weight": 40.26376306393843
      },
      {
       "Sector": "Electricity Transmission & Distribution",
-      "Weight": 20.876658320455157
+      "Weight": 20.777682970614634
      },
      {
       "Sector": "Master Limited Partnerships",
-      "Weight": 9.674517235428473
+      "Weight": 9.717670414768376
      },
      {
       "Sector": "Communications",
-      "Weight": 8.47622178628841
+      "Weight": 8.455672102451748
      },
      {
       "Sector": "Diversified",
-      "Weight": 7.800321334323616
+      "Weight": 7.648082692886208
      },
      {
       "Sector": "Water",
-      "Weight": 5.129755083986709
+      "Weight": 5.0697817300015
      },
      {
       "Sector": "Airports",
-      "Weight": 4.3617781952110715
+      "Weight": 4.3554527345277485
      },
      {
       "Sector": "Toll Roads",
-      "Weight": 2.7643940999944037
+      "Weight": 2.7392906090030156
      },
      {
       "Sector": "Ports",
-      "Weight": 0.3887686509896605
+      "Weight": 0.3872960267796166
      }
     ]
    }

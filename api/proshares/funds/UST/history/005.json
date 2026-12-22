@@ -2,7 +2,7 @@
  "ticker": "UST",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4257,
+ "totalRows": 4258,
  "headers": [
   "Date",
   "NAV",
@@ -1551,6 +1551,12 @@
    "NAV": "39.8902",
    "Shares Outstanding": "1005000",
    "Total Net Assets": "40089651"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "39.6934",
+   "Shares Outstanding": "1005000",
+   "Total Net Assets": "39891867"
   }
  ]
 }
