@@ -2,7 +2,7 @@
  "ticker": "UPRO",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4402,
+ "totalRows": 4403,
  "headers": [
   "Date",
   "NAV",
@@ -2421,6 +2421,12 @@
    "NAV": "123.3113",
    "Shares Outstanding": "40100000",
    "Total Net Assets": "4944783130"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "121.7095",
+   "Shares Outstanding": "39950000",
+   "Total Net Assets": "4862294525"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "SLON",
  "page": 1,
  "pageSize": 250,
- "totalRows": 4,
+ "totalRows": 3,
  "headers": [
   "Name",
   "Ticker",
@@ -14,39 +14,30 @@
  ],
  "rows": [
   {
-   "Name": "SOLANA FUTURES DIGITAL ASSETS 29/JAN/2027 LSDF7 CURNCY",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "76.0444318436",
-   "Market Value": "—",
-   "Shares Held": "1200",
-   "Exposure Value": "6862800"
-  },
-  {
-   "Name": "SOL FUTURES DIGITAL ASSETS 24/DEC/2026 QSOZ6 CURNCY",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "64.6820343494",
-   "Market Value": "—",
-   "Shares Held": "205",
-   "Exposure Value": "5837375"
-  },
-  {
    "Name": "SOL FUTURES DIGITAL ASSETS 29/JAN/2027 QSOF7 CURNCY",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "59.0026362114",
+   "Weight": "127.5340223838",
    "Market Value": "—",
-   "Shares Held": "187",
-   "Exposure Value": "5324825"
+   "Shares Held": "423",
+   "Exposure Value": "12690000"
+  },
+  {
+   "Name": "SOLANA FUTURES DIGITAL ASSETS 29/JAN/2027 LSDF7 CURNCY",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "72.5285683798",
+   "Market Value": "—",
+   "Shares Held": "1200",
+   "Exposure Value": "7216800"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "9024723.88",
-   "Shares Held": "9024723.88",
+   "Market Value": "9950286.02",
+   "Shares Held": "9950286.02",
    "Exposure Value": "—"
   }
  ]

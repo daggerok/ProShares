@@ -2,7 +2,7 @@
  "ticker": "ION",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1020,
+ "totalRows": 1021,
  "headers": [
   "Date",
   "NAV",
@@ -129,6 +129,12 @@
    "NAV": "34.6164",
    "Shares Outstanding": "225000",
    "Total Net Assets": "7788724.6164"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "NAV": "34.5667",
+   "Shares Outstanding": "225000",
+   "Total Net Assets": "7777542.0667"
   }
  ]
 }
