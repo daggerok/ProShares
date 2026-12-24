@@ -159,7 +159,7 @@ const COLUMN_TOOLTIPS: Record<string, string> = {
   ETFs: 'Selected ETFs holding this security.',
   Type: 'Category — the asset-class part of the proshares.com classification (see the Category column). Same source as the category tabs.',
   Expense: 'Expense Ratio — Total annual fund operating expenses as a % of assets, as published in the ProShares fund page snapshot.',
-  'Dividend Yield': 'Dividend Yield — the official 12-Month Yield from the ProShares fund page where published; otherwise indicated yield, calculated from the latest official distribution × payments per year ÷ NAV (labelled in the feed). "—" when neither is available.',
+  'Dividend Yield': 'Dividend Yield — the official 12-Month Yield from the ProShares fund page where published; otherwise indicated yield, calculated from regular distributions of a year / last close (labelled in the feed). "—" when neither is available.',
   'SEC Yield': 'SEC Yield (30-Day) — the official 30-day SEC yield from the ProShares fund page distributions block, when published. "—" when that fund page omits it. Bond funds may also publish a separate Weighted Average Yield to Maturity in the Overview tab; it is not an SEC yield.',
   'YTD Return': 'YTD Return — Year-To-Date return from the official ProShares performance file (etf_performance.csv, NAV total return, month-end period), as of the date shown in the Return As Of column.',
   'TR 1Y': 'TR 1Y (1-Year Total Return) — from the official ProShares performance file (NAV total return).',

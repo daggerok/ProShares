@@ -97,7 +97,7 @@ Official NAV, price, yield and return figures are copied from ProShares sources 
 | Code | Meaning for ProShares |
 | --- | --- |
 | `official-trailing-12m` | The official ProShares 12-Month Yield from the fund page (sum of the last 12 months of dividends over the last month's NAV) |
-| `indicated` | No official yield: latest official distribution x payments per year (from the published frequency) / NAV, computed by the updater |
+| `indicated` | No official yield: regular distributions of a year / last close, computed by the updater |
 | `null` | No yield (no distributions, or no published frequency to annualize) |
 
 `official-distribution-rate`, `official-other` and `computed-trailing-12m` are not produced for new data; `official-other` appears only when an older row with unrecognized text is migrated.
