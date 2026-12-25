@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/EMDV-psdlyhld.csv, as of Dec 24 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EMDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-25T04:43:07Z",
+  "catalogReadAt": "2026-12-25T12:06:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -748,35 +748,35 @@
     "rows": [
      {
       "Country": "China",
-      "Weight": 44.373281999999996
+      "Weight": 44.464258
      },
      {
       "Country": "India",
-      "Weight": 26.967029999999998
+      "Weight": 26.53232
      },
      {
       "Country": "South Korea",
-      "Weight": 7.901014000000001
+      "Weight": 7.852651
      },
      {
       "Country": "Taiwan",
-      "Weight": 6.375666000000001
+      "Weight": 6.703979
      },
      {
       "Country": "South Africa",
-      "Weight": 4.9401019999999995
+      "Weight": 4.965271
      },
      {
       "Country": "Brazil",
-      "Weight": 4.806668
+      "Weight": 4.81905
      },
      {
       "Country": "Thailand",
-      "Weight": 2.347988
+      "Weight": 2.373682
      },
      {
       "Country": "Mexico",
-      "Weight": 2.288249
+      "Weight": 2.288789
      },
      {
       "Country": "Russian Federation",
@@ -789,43 +789,43 @@
     "rows": [
      {
       "Currency": "CNY",
-      "Weight": 27.113276421176174
+      "Weight": 27.14440498661278
      },
      {
       "Currency": "INR",
-      "Weight": 24.63887693322367
+      "Weight": 24.2059690447113
      },
      {
       "Currency": "HKD",
-      "Weight": 17.260005942943994
+      "Weight": 17.319853033646247
      },
      {
       "Currency": "KRW",
-      "Weight": 7.9010136278508964
+      "Weight": 7.852651077321035
      },
      {
       "Currency": "TWD",
-      "Weight": 6.375666049669783
+      "Weight": 6.703978603649191
      },
      {
       "Currency": "ZAR",
-      "Weight": 4.940101984696427
+      "Weight": 4.965271050513148
      },
      {
       "Currency": "BRL",
-      "Weight": 4.806668025913406
+      "Weight": 4.819050366778171
      },
      {
       "Currency": "THB",
-      "Weight": 2.3479882295695687
+      "Weight": 2.3736816249589787
      },
      {
       "Currency": "USD",
-      "Weight": 2.3281534858537887
+      "Weight": 2.3263509822611885
      },
      {
       "Currency": "MXN",
-      "Weight": 2.2882492991022954
+      "Weight": 2.2887892295479597
      }
     ]
    },
@@ -834,39 +834,39 @@
     "rows": [
      {
       "Sector": "Information Technology",
-      "Weight": 21.49800389146077
+      "Weight": 21.587299454623295
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 20.00403072519001
+      "Weight": 20.00113188658607
      },
      {
       "Sector": "Financials",
-      "Weight": 19.303121353048773
+      "Weight": 19.314347983482094
      },
      {
       "Sector": "Industrials",
-      "Weight": 17.06970400383793
+      "Weight": 16.976016030862016
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 7.440699260359467
+      "Weight": 7.4607427322565885
      },
      {
       "Sector": "Utilities",
-      "Weight": 4.7500677549193595
+      "Weight": 4.785075984052285
      },
      {
       "Sector": "Communication Services",
-      "Weight": 4.738942231402612
+      "Weight": 4.7393257064961825
      },
      {
       "Sector": "Materials",
-      "Weight": 2.569375591889087
+      "Weight": 2.538502764975993
      },
      {
       "Sector": "Health Care",
-      "Weight": 2.284030235036203
+      "Weight": 2.247212391921222
      }
     ]
    }

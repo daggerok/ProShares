@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/TDV-psdlyhld.csv, as of Dec 24 2026)",
   "historySource": "official ProShares NAV history file (ByFund/TDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-25T04:43:07Z",
+  "catalogReadAt": "2026-12-25T12:06:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -610,15 +610,15 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 92.662864
+      "Weight": 92.680532
      },
      {
       "Country": "Ireland",
-      "Weight": 5.396548
+      "Weight": 5.419427000000001
      },
      {
       "Country": "Singapore",
-      "Weight": 1.940588
+      "Weight": 1.9000409999999999
      }
     ]
    },
@@ -636,15 +636,15 @@
     "rows": [
      {
       "Sector": "Information Technology",
-      "Weight": 79.94793605989435
+      "Weight": 79.81727552667532
      },
      {
       "Sector": "Financials",
-      "Weight": 11.143676784131355
+      "Weight": 11.25036691553672
      },
      {
       "Sector": "Industrials",
-      "Weight": 8.640429944947813
+      "Weight": 8.670464311495971
      }
     ]
    }

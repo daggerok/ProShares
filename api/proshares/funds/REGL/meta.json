@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/REGL-psdlyhld.csv, as of Dec 24 2026)",
   "historySource": "official ProShares NAV history file (ByFund/REGL-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-25T04:43:07Z",
+  "catalogReadAt": "2026-12-25T12:06:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -734,11 +734,11 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 98.528582
+      "Weight": 98.532156
      },
      {
       "Country": "Bermuda",
-      "Weight": 1.4714180000000001
+      "Weight": 1.467844
      }
     ]
    },
@@ -756,43 +756,43 @@
     "rows": [
      {
       "Sector": "Financials",
-      "Weight": 28.931809025369613
+      "Weight": 28.9089037137276
      },
      {
       "Sector": "Industrials",
-      "Weight": 16.148703986924016
+      "Weight": 16.06851742168953
      },
      {
       "Sector": "Utilities",
-      "Weight": 14.50373076444897
+      "Weight": 14.505014458850042
      },
      {
       "Sector": "Materials",
-      "Weight": 13.895783508820225
-     },
-     {
-      "Sector": "Real Estate",
-      "Weight": 8.315680106641786
+      "Weight": 13.899927981659438
      },
      {
       "Sector": "Consumer Discretionary",
-      "Weight": 8.268769196612245
+      "Weight": 8.36424264939769
+     },
+     {
+      "Sector": "Real Estate",
+      "Weight": 8.313798255175547
      },
      {
       "Sector": "Health Care",
-      "Weight": 3.3856536448491896
+      "Weight": 3.383554563671367
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 3.10186119927151
+      "Weight": 3.129106610773185
      },
      {
       "Sector": "Energy",
-      "Weight": 1.6137319643243946
+      "Weight": 1.6169434578066997
      },
      {
       "Sector": "Information Technology",
-      "Weight": 1.6089114569538019
+      "Weight": 1.5906540691526039
      }
     ]
    }

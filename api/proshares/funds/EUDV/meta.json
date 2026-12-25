@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/EUDV-psdlyhld.csv, as of Dec 24 2026)",
   "historySource": "official ProShares NAV history file (ByFund/EUDV-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-25T04:43:07Z",
+  "catalogReadAt": "2026-12-25T12:06:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -788,51 +788,51 @@
     "rows": [
      {
       "Country": "United Kingdom",
-      "Weight": 25.564624000000002
+      "Weight": 25.610773999999996
      },
      {
       "Country": "Switzerland",
-      "Weight": 22.053438
+      "Weight": 22.046642
      },
      {
       "Country": "Belgium",
-      "Weight": 9.410678
+      "Weight": 9.393466
      },
      {
       "Country": "Germany",
-      "Weight": 8.705087
+      "Weight": 8.690855
      },
      {
       "Country": "France",
-      "Weight": 6.886322
+      "Weight": 6.891583
      },
      {
       "Country": "Italy",
-      "Weight": 6.761522
+      "Weight": 6.750467
      },
      {
       "Country": "Netherlands",
-      "Weight": 4.709218
+      "Weight": 4.724913
      },
      {
       "Country": "Spain",
-      "Weight": 4.487128
+      "Weight": 4.496648
      },
      {
       "Country": "Denmark",
-      "Weight": 4.329866
+      "Weight": 4.323093
      },
      {
       "Country": "Sweden",
-      "Weight": 2.402479
+      "Weight": 2.399639
      },
      {
       "Country": "Ireland",
-      "Weight": 2.3836019999999998
+      "Weight": 2.366829
      },
      {
       "Country": "Norway",
-      "Weight": 2.306037
+      "Weight": 2.305091
      }
     ]
    },
@@ -841,27 +841,27 @@
     "rows": [
      {
       "Currency": "EUR",
-      "Weight": 43.3435566027002
+      "Weight": 43.3147611404425
      },
      {
       "Currency": "GBP",
-      "Weight": 25.564623711387373
+      "Weight": 25.610773516759743
      },
      {
       "Currency": "CHF",
-      "Weight": 22.05343802117484
+      "Weight": 22.046641732882648
      },
      {
       "Currency": "DKK",
-      "Weight": 4.3298664205267965
+      "Weight": 4.323092980519369
      },
      {
       "Currency": "SEK",
-      "Weight": 2.4024787351280565
+      "Weight": 2.399639418978217
      },
      {
       "Currency": "NOK",
-      "Weight": 2.306036509082737
+      "Weight": 2.3050912104175234
      }
     ]
    },
@@ -870,39 +870,39 @@
     "rows": [
      {
       "Sector": "Industrials",
-      "Weight": 20.92188691738261
+      "Weight": 20.934389522009976
      },
      {
       "Sector": "Health Care",
-      "Weight": 15.783272658272518
+      "Weight": 15.761583795469662
      },
      {
       "Sector": "Financials",
-      "Weight": 15.734800510399827
+      "Weight": 15.732841375119055
      },
      {
       "Sector": "Information Technology",
-      "Weight": 13.148184327009425
+      "Weight": 13.159040357185411
      },
      {
       "Sector": "Utilities",
-      "Weight": 11.002845942239189
+      "Weight": 11.023877493937443
      },
      {
       "Sector": "Consumer Staples",
-      "Weight": 9.119159220809474
+      "Weight": 9.101181201164025
      },
      {
       "Sector": "Materials",
-      "Weight": 8.85526450334904
+      "Weight": 8.860232626199053
      },
      {
       "Sector": "Real Estate",
-      "Weight": 2.329513778130448
+      "Weight": 2.329824830622072
      },
      {
       "Sector": "Communication Services",
-      "Weight": 2.2871755142304173
+      "Weight": 2.286405606473274
      }
     ]
    }

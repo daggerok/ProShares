@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/PEX-psdlyhld.csv, as of Dec 24 2026)",
   "historySource": "official ProShares NAV history file (ByFund/PEX-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-25T04:43:07Z",
+  "catalogReadAt": "2026-12-25T12:06:26Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -673,31 +673,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 45.428099
+      "Weight": 45.500788
      },
      {
       "Country": "United Kingdom",
-      "Weight": 20.973428
+      "Weight": 20.949341
      },
      {
       "Country": "Belgium",
-      "Weight": 10.990923
+      "Weight": 10.931318
      },
      {
       "Country": "Canada",
-      "Weight": 8.431396
+      "Weight": 8.405217
      },
      {
       "Country": "France",
-      "Weight": 7.227403000000001
+      "Weight": 7.307424
      },
      {
       "Country": "Sweden",
-      "Weight": 4.512803
+      "Weight": 4.483128
      },
      {
       "Country": "Switzerland",
-      "Weight": 2.435949
+      "Weight": 2.4227849999999997
      }
     ]
    },
@@ -706,27 +706,27 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 45.428099230355265
+      "Weight": 45.500788100395816
      },
      {
       "Currency": "GBP",
-      "Weight": 20.3222713208625
+      "Weight": 20.30232108455952
      },
      {
       "Currency": "EUR",
-      "Weight": 18.869482121196416
+      "Weight": 18.885761752867914
      },
      {
       "Currency": "CAD",
-      "Weight": 8.431395506565606
+      "Weight": 8.405216602002149
      },
      {
       "Currency": "SEK",
-      "Weight": 4.512803064522827
+      "Weight": 4.4831275622629105
      },
      {
       "Currency": "CHF",
-      "Weight": 2.4359487564973827
+      "Weight": 2.422784897911695
      }
     ]
    }
