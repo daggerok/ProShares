@@ -10,6 +10,8 @@
 
 /// <reference types="bun" />
 
+import { keptSheets, parseProSharesHoldingsUpload } from './upload';
+
 // =========================================================================
 // 1. Types, constants & column tooltips
 // =========================================================================
@@ -4786,101 +4788,7 @@ function restoreSearches(mirror: Record<string, string> = {}): void {
 
 const DROPZONE_LABEL = 'Upload / Drop holdings CSV';
 
-/** Splits one CSV line, honouring double quotes (same reader as the updater). */
-function parseCsvLine(line: string): string[] {
-  const cells: string[] = [];
-  let current = '';
-  let quoted = false;
-  const text = String(line ?? '');
-  for (let i = 0; i < text.length; i++) {
-    const char = text[i];
-    if (quoted) {
-      if (char === '"') {
-        if (text[i + 1] === '"') { current += '"'; i++; } else { quoted = false; }
-      } else {
-        current += char;
-      }
-      continue;
-    }
-    if (char === '"') { quoted = true; continue; }
-    if (char === ',') { cells.push(current); current = ''; continue; }
-    current += char;
-  }
-  cells.push(current);
-  return cells.map(cell => cell.trim());
-}
-
-/**
- * Parses the official ProShares daily holdings download in the browser, with no
- * network access: either one fund's own file (`NOBL-psdlyhld.csv`, linked from
- * every fund page) or the all-funds file (`psdlyhld.csv`). The normalization is
- * the same one the Bun updater performs, so uploaded holdings merge into the
- * Watchlist exactly like the static feed's holdings do.
- */
-function parseProSharesHoldingsUpload(text: string): { asOfDate: string; funds: Map<string, any> } {
-  const lines = String(text ?? '').split(/\r?\n/);
-  let headerIndex = -1;
-  let asOfDate = '';
-  for (let i = 0; i < lines.length; i++) {
-    const cells = parseCsvLine(lines[i]);
-    const first = String(cells[0] ?? '').trim();
-    if (!asOfDate && /^as of/i.test(first)) asOfDate = first.replace(/^as of\s*/i, '').trim();
-    if (first.toLowerCase() === 'fund ticker') { headerIndex = i; break; }
-  }
-  if (headerIndex < 0) throw new Error('no "Fund Ticker" header row found (is this a ProShares psdlyhld csv file?)');
-
-  const buckets = new Map();
-  for (let i = headerIndex + 1; i < lines.length; i++) {
-    const cells = parseCsvLine(lines[i]);
-    if (String(cells[0] ?? '').trim() === '') continue;
-    const ticker = sanitizeTicker(cells[0]);
-    if (!ticker) continue;
-    const bucket = buckets.get(ticker) || { name: String(cells[1] ?? '').trim(), rows: [] };
-    bucket.rows.push({
-      ticker: String(cells[2] ?? '').trim(),
-      identifier: String(cells[3] ?? '').trim(),
-      name: String(cells[4] ?? '').trim(),
-      coupon: String(cells[5] ?? '').trim(),
-      maturity: String(cells[6] ?? '').trim(),
-      shares: String(cells[7] ?? '').trim(),
-      exposure: String(cells[8] ?? '').trim(),
-      marketValue: String(cells[9] ?? '').trim(),
-    });
-    buckets.set(ticker, bucket);
-  }
-  if (!buckets.size) throw new Error('no holdings rows found in the file');
-
-  // Weight = position value / the fund's total position value (the official file
-  // carries no weight column), exactly like the updater does for the feed.
-  buckets.forEach(bucket => {
-    let total = 0;
-    bucket.rows.forEach((row: any) => { total += Math.abs(numberOrNull(row.marketValue || row.exposure) ?? 0); });
-    const headers = ['Name', 'Ticker', 'Identifier', 'Weight', 'Market Value', 'Shares Held'];
-    if (bucket.rows.some((row: any) => row.exposure !== '')) headers.push('Exposure Value');
-    if (bucket.rows.some((row: any) => row.coupon !== '')) headers.push('Coupon');
-    if (bucket.rows.some((row: any) => row.maturity !== '')) headers.push('Maturity Date');
-    bucket.headers = headers;
-    bucket.rows = bucket.rows.map((row: any) => {
-      const value = row.marketValue || row.exposure;
-      const parsed = numberOrNull(value);
-      const weight = total > 0 && parsed !== null ? (parsed / total) * 100 : null;
-      const cells: Record<string, string> = {
-        Name: row.name || '—',
-        Ticker: row.ticker || '-',
-        Identifier: row.identifier || '—',
-        Weight: weight === null ? '—' : weight.toFixed(10),
-        'Market Value': row.marketValue || '—',
-        'Shares Held': row.shares || '—',
-      };
-      if (headers.includes('Exposure Value')) cells['Exposure Value'] = row.exposure || '—';
-      if (headers.includes('Coupon')) cells['Coupon'] = row.coupon || '—';
-      if (headers.includes('Maturity Date')) cells['Maturity Date'] = row.maturity || '—';
-      return cells;
-    });
-  });
-
-  return { asOfDate, funds: buckets };
-}
+// The parser and the kept sheets are in ./upload (no DOM, tested against the updater)
 
 const uploadedFunds = new Map(); // ticker -> { headers, rows }
 
@@ -4924,9 +4832,8 @@ function mergeUploadedFund(ticker: string, bucket: any, asOfDate: string): void 
     name: row.name,
     category: row.category,
     source: { fundPage: row.fundPage, holdingsDownload: 'uploaded official ProShares psdlyhld file', provider: 'uploaded ProShares holdings file (session only)' },
-    distributions: { frequency: known && known.distributions ? known.distributions.frequency : '—', headers: ['Ex-Date', 'Amount'], rows: [] },
+    ...keptSheets(fundMetaCache.get(ticker), known && known.distributions ? known.distributions.frequency : '—'),
     holdings: { pages: [], pageSize: bucket.rows.length, totalRows: bucket.rows.length, asOfDate: asOfDate || 'uploaded', source: 'uploaded official ProShares holdings file (session only)' },
-    history: (known && fundMetaCache.get(ticker)) ? fundMetaCache.get(ticker).history : { pages: [], pageSize: 0, totalRows: 0, asOfDate: '—' },
     uploaded: true,
   });
 }
@@ -4938,9 +4845,11 @@ function handleUploadedFile(file: File): void {
     return;
   }
   const reader = new FileReader();
-  reader.onload = () => {
+  reader.onload = async () => {
     try {
       const parsed = parseProSharesHoldingsUpload(String(reader.result || ''));
+      // Load each known fund's meta first, else its distributions and history would be replaced by empty ones
+      await Promise.all(Array.from(parsed.funds.keys()).filter(ticker => state.funds.some(fund => fund.ticker === ticker)).map(loadFundMeta));
       let merged = 0;
       parsed.funds.forEach((bucket: any, ticker: string) => {
         mergeUploadedFund(ticker, bucket, parsed.asOfDate);
