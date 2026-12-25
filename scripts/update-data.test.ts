@@ -1116,6 +1116,7 @@ describe('pipeline 2', () => {
     await withRepo(async ({ mod, api, run }) => {
       const entry = { ticker: 'NOBL', closed: '2026-10-01', source: 'https://www.sec.gov/Archives/edgar/data/1/notice.htm' };
       expect(() => mod.closedFund([{ ...entry, closed: 'soon' }], 'NOBL')).toThrow('CLOSED_FUNDS');
+      expect(mod.closedFund(mod.CLOSED_FUNDS, 'UCYB')?.closed).toBe('2026-10-12');
       expect(mod.closedFund([entry], 'nobl')).toEqual(entry);
       mockFeed();
       await run();
