@@ -2,7 +2,7 @@
  "ticker": "UCOP",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 173,
+ "totalRows": 174,
  "headers": [
   "Date",
   "NAV",
@@ -1047,6 +1047,12 @@
    "NAV": "26.0975",
    "Shares Outstanding": "20000",
    "Total Net Assets": "521976.0975"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "NAV": "26.269",
+   "Shares Outstanding": "20000",
+   "Total Net Assets": "525406.269"
   }
  ]
 }

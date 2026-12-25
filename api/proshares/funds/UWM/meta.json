@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=UWM&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/UWM-psdlyhld.csv, as of Dec 23 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/UWM-psdlyhld.csv, as of Dec 24 2026)",
   "historySource": "official ProShares NAV history file (ByFund/UWM-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-24T06:52:43Z",
+  "catalogReadAt": "2026-12-25T04:43:07Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -42,9 +42,9 @@
   "note": "ProShares publishes a gross and a net expense ratio for this fund; the feed headline is the net ratio"
  },
  "nav": {
-  "display": "$51.09",
-  "value": 51.09,
-  "asOfDate": "Dec 23 2026"
+  "display": "$51.54",
+  "value": 51.54,
+  "asOfDate": "Dec 24 2026"
  },
  "marketPrice": {
   "display": "$51.61",
@@ -52,23 +52,23 @@
   "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
-  "display": "0.08%",
-  "value": 0.0783,
+  "display": "0.14%",
+  "value": 0.1358,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$189.03 M",
-  "value": 189029670,
-  "asOfDate": "Dec 23 2026",
+  "display": "$188.12 M",
+  "value": 188118810,
+  "asOfDate": "Dec 24 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
   "dividendYield": null,
   "dividendYieldText": "—",
   "dividendYieldKind": "official ProShares 12-Month Yield (sum of the last 12 months of dividends / the last month's NAV plus capital-gain distributions)",
-  "effectiveYield": 1.19,
-  "effectiveYieldText": "1.19%",
+  "effectiveYield": 1.18,
+  "effectiveYieldText": "1.18%",
   "effectiveYieldBasis": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "effectiveYieldBasisCode": "indicated",
   "effectiveYieldComputed": true,
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": null,
   "yield12MText": "—",
-  "indicatedYield": 1.19,
-  "indicatedYieldText": "1.19%",
+  "indicatedYield": 1.18,
+  "indicatedYieldText": "1.18%",
   "secYield": null,
   "secYieldText": "—",
   "secYieldKind": "not published on this fund page (data limitation)"
@@ -465,8 +465,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 1989,
-  "asOfDate": "Dec 23 2026",
-  "asOf": "2026-12-23",
+  "asOfDate": "Dec 24 2026",
+  "asOf": "2026-12-24",
   "headers": [
    "Name",
    "Ticker",
@@ -478,7 +478,7 @@
    "Coupon",
    "Maturity Date"
   ],
-  "source": "official ProShares daily holdings download (ByFund/UWM-psdlyhld.csv, as of Dec 23 2026)",
+  "source": "official ProShares daily holdings download (ByFund/UWM-psdlyhld.csv, as of Dec 24 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json",
@@ -493,9 +493,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 5013,
-  "asOf": "Dec 23 2026",
-  "asOfDate": "Dec 23 2026",
+  "totalRows": 5014,
+  "asOf": "Dec 24 2026",
+  "asOfDate": "Dec 24 2026",
   "headers": [
    "Date",
    "NAV",

@@ -2,7 +2,7 @@
  "ticker": "BUYB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 161,
+ "totalRows": 162,
  "headers": [
   "Date",
   "NAV",
@@ -975,6 +975,12 @@
    "NAV": "43.03",
    "Shares Outstanding": "1460000",
    "Total Net Assets": "62823843.03"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "NAV": "43.4128",
+   "Shares Outstanding": "1450000",
+   "Total Net Assets": "62948603.4128"
   }
  ]
 }

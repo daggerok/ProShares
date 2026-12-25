@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=BETH&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/BETH-psdlyhld.csv, as of Dec 23 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/BETH-psdlyhld.csv, as of Dec 24 2026)",
   "historySource": "official ProShares NAV history file (ByFund/BETH-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-24T06:52:43Z",
+  "catalogReadAt": "2026-12-25T04:43:07Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a gross and a net expense ratio for this fund; the feed headline is the net ratio"
  },
  "nav": {
-  "display": "$25.91",
-  "value": 25.91,
-  "asOfDate": "Dec 23 2026"
+  "display": "$27.14",
+  "value": 27.14,
+  "asOfDate": "Dec 24 2026"
  },
  "marketPrice": {
   "display": "$27.13",
-  "value": 27.1347,
+  "value": 27.13,
   "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
-  "display": "-0.12%",
-  "value": -0.1158,
+  "display": "-0.04%",
+  "value": -0.0368,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$6.22 M",
-  "value": 6218976,
-  "asOfDate": "Dec 23 2026",
+  "display": "$6.51 M",
+  "value": 6513840,
+  "asOfDate": "Dec 24 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 19.09,
   "yield12MText": "19.09%",
-  "indicatedYield": 2.03,
-  "indicatedYieldText": "2.03%",
+  "indicatedYield": 1.93,
+  "indicatedYieldText": "1.93%",
   "secYield": 2.07,
   "secYieldText": "2.07%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -537,8 +537,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 3,
-  "asOfDate": "Dec 23 2026",
-  "asOf": "2026-12-23",
+  "asOfDate": "Dec 24 2026",
+  "asOf": "2026-12-24",
   "headers": [
    "Name",
    "Ticker",
@@ -548,7 +548,7 @@
    "Shares Held",
    "Exposure Value"
   ],
-  "source": "official ProShares daily holdings download (ByFund/BETH-psdlyhld.csv, as of Dec 23 2026)",
+  "source": "official ProShares daily holdings download (ByFund/BETH-psdlyhld.csv, as of Dec 24 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -556,9 +556,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 813,
-  "asOf": "Dec 23 2026",
-  "asOfDate": "Dec 23 2026",
+  "totalRows": 814,
+  "asOf": "Dec 24 2026",
+  "asOfDate": "Dec 24 2026",
   "headers": [
    "Date",
    "NAV",

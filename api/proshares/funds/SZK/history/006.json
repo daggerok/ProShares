@@ -2,7 +2,7 @@
  "ticker": "SZK",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5009,
+ "totalRows": 5010,
  "headers": [
   "Date",
   "NAV",
@@ -63,6 +63,12 @@
    "NAV": "18.148",
    "Shares Outstanding": "75280",
    "Total Net Assets": "1366090.7"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "NAV": "17.9179",
+   "Shares Outstanding": "75280",
+   "Total Net Assets": "1348769.9225"
   }
  ]
 }
