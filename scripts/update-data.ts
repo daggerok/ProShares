@@ -1458,6 +1458,8 @@ export const CLOSED_FUNDS: ClosedFund[] = [
   { ticker: 'OND', closed: '2026-10-12', source: LIQUIDATION_2026_10_12 },
   { ticker: 'SUPL', closed: '2026-10-12', source: LIQUIDATION_2026_10_12 },
   { ticker: 'TINT', closed: '2026-10-12', source: LIQUIDATION_2026_10_12 },
+  // the issuer went on publishing its NAV until 2026-10-23, trading ended with the others
+  { ticker: 'UCYB', closed: '2026-10-12', source: LIQUIDATION_2026_10_12 },
   { ticker: 'VERS', closed: '2026-10-12', source: LIQUIDATION_2026_10_12 },
 ];
 

@@ -1,4 +1,5 @@
 name: Update ProShares ETF data
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Update ProShares ETF data [{0}]', join(inputs.*, ' ')) || 'Update ProShares ETF data' }}
 
 on:
   schedule:
