@@ -81,7 +81,8 @@ One searchable catalog of ProShares ETFs. Sort, filter and compare the funds by 
 
 **Export and tools**
 - `Copy Tickers` copies the tickers of the shown rows
-- `Export .csv` and `Export .txt` save the shown rows of the open tab, the TXT columns are separated by tabs
+- `Export .csv` saves the shown rows of the open tab with all their columns
+- `Export .txt` saves only the tickers of the shown rows, one per line in the shown order, each once. It is off on a table without a `Ticker` column
 - `Upload / Drop holdings CSV` reads the official ProShares holdings file in the browser, until the page is reloaded, see [Uploading the official holdings file](#holdings-upload)
 - `Blacklist` hides funds from the catalog and the selection
 - `Clear` resets the chosen parts of the saved state, the theme stays
@@ -173,7 +174,8 @@ ProShares® and the fund names/tickers referenced here are trademarks of ProShar
 
 **Экспорт и инструменты**
 - `Copy Tickers` копирует тикеры показанных строк
-- `Export .csv` и `Export .txt` сохраняют показанные строки открытой вкладки, в TXT колонки разделены табуляцией
+- `Export .csv` сохраняет показанные строки открытой вкладки со всеми колонками
+- `Export .txt` сохраняет только тикеры показанных строк, по одному в строке в показанном порядке, каждый один раз. Он выключен на таблице без колонки `Ticker`
 - `Upload / Drop holdings CSV` читает официальный файл позиций ProShares прямо в браузере, до перезагрузки страницы, подробнее в разделе [Загрузка официального файла с позициями](#holdings-upload)
 - `Blacklist` скрывает фонды из каталога и из выбранных
 - `Clear` сбрасывает выбранные части сохранённого состояния, тема остаётся
