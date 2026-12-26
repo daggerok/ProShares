@@ -1,6 +1,7 @@
 /// <reference types="bun" />
 
 import { describe, expect, test } from 'bun:test';
+import { listingSheet, type ListingSheet } from '../src/holding-ticker';
 import { keptSheets, parseProSharesHoldingsUpload } from '../src/upload';
 import { holdingsHeaders, holdingsRowsForCsv, parseHoldingsFile } from './update-data';
 
@@ -38,6 +39,26 @@ describe('uploaded holdings file', () => {
   test('a swap weight is its exposure over the net assets, not over the sum of magnitudes', () => {
     expect(uploaded.funds.get('TQQQ').rows[1].Weight).toBe(((2_500_000 / 850_000) * 100).toFixed(10));
     expect(uploaded.funds.get('SQQQ').rows[0].Weight).toBe(((-2_000_000 / 680_000) * 100).toFixed(10));
+  });
+
+  test('shows the tickers of the published feed', () => {
+    const file = [
+      FILE.split('\r\n').slice(0, 3).join('\r\n'),
+      'EFAD,MSCI EAFE Dividend Growers ETF,SAN,5671735,SANOFI,,,100,,"9,000.00"',
+      'EFAD,MSCI EAFE Dividend Growers ETF,SAP,4846288,SAP SE,,,100,,"24,000.00"',
+      'EFAD,MSCI EAFE Dividend Growers ETF,6702,6356945,FUJITSU LIMITED,,,100,,"2,000.00"',
+      'EFAD,MSCI EAFE Dividend Growers ETF,BF/B,2146838,BROWN-FORMAN CORP-CLASS B,,,100,,"3,000.00"',
+      'EFAD,MSCI EAFE Dividend Growers ETF,NQZ6,,NASDAQ 100 E-MINI DEC26,,,10,"400,000.00",',
+    ].join('\r\n');
+    const usListings = new Map([['SAN', 'Banco Santander, S.A.'], ['SAP', 'SAP SE ADS'], ['BF.B', 'Brown Forman Inc Class B']]);
+    const rows = parseHoldingsFile(file).funds.get('EFAD')!.rows;
+    const expected = holdingsRowsForCsv(rows, holdingsHeaders(rows), usListings, 'EFAD').map(row => row.Ticker);
+    expect(expected).toEqual(['-', '-', '-', 'BF/B', '-']);
+    const tickers = (sheet: ListingSheet | null) => parseProSharesHoldingsUpload(file, sheet).funds.get('EFAD').rows.map((row: any) => row.Ticker);
+    expect(tickers(listingSheet(rows, usListings))).toEqual(expected);
+    // no sheet, or a symbol that is not in it yet: the file's ticker, except the lines that never have one
+    expect(tickers(null)).toEqual(['SAN', '-', '6702', 'BF/B', '-']);
+    expect(tickers({ listed: {}, unlisted: ['SAN'] })).toEqual(['-', '-', '6702', 'BF/B', '-']);
   });
 
   test('keeps the published distributions and history', () => {

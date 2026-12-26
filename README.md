@@ -410,7 +410,7 @@ Manual workflow run with advanced overrides (blank inputs inherit `scripts/updat
 <a id="holdings-upload"></a>
 ## Uploading the official holdings file in the browser
 
-The dropzone in the toolbar accepts the official ProShares daily holdings download - either one fund's own file (`NOBL-psdlyhld.csv`, the "Download Holdings" link target of every fund page) or the all-funds `psdlyhld.csv`. It is parsed in the browser (no network call), merged into the catalog and overrides that fund's holdings for the session; the static feed is untouched and the upload disappears on reload. Holdings files for funds that are not in the catalog are added as `Uploaded` entries so a brand-new ETF can still be inspected.
+The dropzone in the toolbar accepts the official ProShares daily holdings download - either one fund's own file (`NOBL-psdlyhld.csv`, the "Download Holdings" link target of every fund page) or the all-funds `psdlyhld.csv`. It is parsed in the browser (the file is sent nowhere) and shows the same tickers as the published holdings: the updater writes `api/proshares/us-listings.json`, the part of the Nasdaq Trader symbol directory that the holdings file names, and the page reads it, so a local exchange code of a foreign line shows `-`. A symbol that file does not know yet, or all of them when it cannot be read, keeps the file's ticker, except swaps, futures and debt lines. The parsed rows are merged into the catalog and overrides that fund's holdings for the session; the static feed is untouched and the upload disappears on reload. Holdings files for funds that are not in the catalog are added as `Uploaded` entries so a brand-new ETF can still be inspected.
 
 [back to contents](#toc)
 

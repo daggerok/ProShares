@@ -4971,7 +4971,8 @@ function handleUploadedFile(file: File): void {
   const reader = new FileReader();
   reader.onload = async () => {
     try {
-      const parsed = parseProSharesHoldingsUpload(String(reader.result || ''));
+      const listings = await fetchJson('./api/proshares/us-listings.json').catch(() => null);
+      const parsed = parseProSharesHoldingsUpload(String(reader.result || ''), listings);
       // Load each known fund's meta first, else its distributions and history would be replaced by empty ones
       await Promise.all(Array.from(parsed.funds.keys()).filter(ticker => state.funds.some(fund => fund.ticker === ticker)).map(loadFundMeta));
       let merged = 0;
