@@ -943,6 +943,8 @@ async function withRepo<T>(fn: (repo: Repo) => Promise<T>): Promise<T> {
   try {
     mkdirSync(path.join(root, 'scripts'));
     for (const name of ['update-data.ts', 'update-data.config.json']) copyFileSync(new URL(`./${name}`, import.meta.url), path.join(root, 'scripts', name));
+    mkdirSync(path.join(root, 'src'));
+    copyFileSync(path.join(__dirname, '..', 'src', 'holding-ticker.ts'), path.join(root, 'src', 'holding-ticker.ts'));
     const mod = (await import(pathToFileURL(path.join(root, 'scripts', 'update-data.ts')).href)) as Updater;
     quiet();
     return await fn({ mod, api: path.join(root, 'api', 'proshares'), run: override => mod.main({ ...testConfig, ...override }) });
