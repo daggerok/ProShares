@@ -4,7 +4,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -331,12 +331,11 @@ function outputCounts(funds: number, holdings: number, history: number): string 
  */
 import { appendFile, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import * as path from 'node:path';
 import { holdingTicker, listingSheet, sameCompanyName, TICKER_EXCEPTIONS } from '../src/holding-ticker';
 export { holdingTicker, sameCompanyName, TICKER_EXCEPTIONS };
 
-const REPO_ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const REPO_ROOT = path.join(__dirname, '..');
 const API_ROOT = path.join(REPO_ROOT, 'api', 'proshares');
 
 export const PROSHARES_SITE = 'https://www.proshares.com';
@@ -838,7 +837,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap(prefix => ['YTD', '1Y', '3Y', '5Y', '10Y'].map(period => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 // Legacy environment aliases that keep working; the canonical name wins when both are set.
 const CONTROL_ALIASES: Record<string, string[]> = {
@@ -956,7 +955,7 @@ export function recordRawSample(name: string, content: string): void {
 }
 
 export function rawSampleNames(): string[] {
-  return [...rawSamples.keys()].sort();
+  return Array.from(rawSamples.keys()).sort();
 }
 
 export function errorMessage(error: unknown): string {
@@ -1044,7 +1043,7 @@ function finderRows(html: string): { rowHtml: string; href: string; ticker: stri
 export function parseFinderCatalogPage(html: string, kind: 'strategic' | 'geared'): CatalogFund[] {
   const funds: CatalogFund[] = [];
   for (const { rowHtml, href, ticker } of finderRows(html)) {
-    const cells = [...rowHtml.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(cell => stripTags(cell[1]));
+    const cells = Array.from(rowHtml.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)).map(cell => stripTags(cell[1]));
     const hidden = /<td[^>]*class="[^"]*td_category[^"]*"[^>]*>([\s\S]*?)<\/td>/i.exec(rowHtml);
     const marketingCategory = hidden ? stripTags(hidden[1]) : '';
     const slug = href.split('/').pop() || ticker.toLowerCase();
@@ -1168,15 +1167,15 @@ const RETURN_TENOR_KEYS: Record<string, string> = {
 const RETURN_TENOR_KEYS_BY_INDEX = [...Object.values(RETURN_TENOR_KEYS), 'inceptionDate'];
 
 function parseReturnTables(html: string): FundPageData['returns'] {
-  const labels = [...html.matchAll(/(Month-End|Quarter-End) Total Returns as of (\d{1,2}\/\d{1,2}\/\d{4})/gi)].map(match => ({
+  const labels = Array.from(html.matchAll(/(Month-End|Quarter-End) Total Returns as of (\d{1,2}\/\d{1,2}\/\d{4})/gi)).map(match => ({
     period: match[1].toLowerCase().startsWith('month') ? 'monthEnd' : 'quarterEnd',
     asOf: formatUsDate(match[2]),
   }));
-  const tables = [...html.matchAll(/<table[^>]*id="total-return-table"[^>]*>([\s\S]*?)<\/table>/gi)].map(match => match[1]);
+  const tables = Array.from(html.matchAll(/<table[^>]*id="total-return-table"[^>]*>([\s\S]*?)<\/table>/gi)).map(match => match[1]);
   const result: FundPageData['returns'] = { monthEnd: {}, quarterEnd: {} };
   tables.forEach((table, index) => {
     const label = labels[index] || (index === 0 ? { period: 'monthEnd', asOf: '' } : { period: 'quarterEnd', asOf: '' });
-    const headers = [...table.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)].map(cell => cleanText(stripTags(cell[1])));
+    const headers = Array.from(table.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)).map(cell => cleanText(stripTags(cell[1])));
     // The site prints Fund + Index, 1m … Inception Date. Map by header label so
     // a changed column set cannot silently shift the tenors.
     let tenorColumns = headers
@@ -1192,7 +1191,7 @@ function parseReturnTables(html: string): FundPageData['returns'] {
     const target: Record<string, number | null | string> = result[label.period as 'monthEnd' | 'quarterEnd'];
     target.asOfDate = label.asOf;
     while ((rowMatch = rowPattern.exec(table))) {
-      const cells = [...rowMatch[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(cell => cleanText(stripTags(cell[1])));
+      const cells = Array.from(rowMatch[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)).map(cell => cleanText(stripTags(cell[1])));
       if (cells.length < 3) continue;
       const rowLabel = cells[0].toLowerCase();
       if (!/(nav|market price)\s*$/.test(rowLabel)) continue;
@@ -1755,7 +1754,7 @@ export function parseSplitsFile(text: string): Map<string, SplitRow[]> {
     });
     map.set(symbol, list);
   }
-  for (const list of map.values()) list.sort((a, b) => compareDisplayDates(b.date, a.date));
+  for (const list of Array.from(map.values())) list.sort((a, b) => compareDisplayDates(b.date, a.date));
   return map;
 }
 
@@ -1880,7 +1879,7 @@ export function readPublishedDistributions(rows: unknown): DistributionRow[] | n
 export function distributionRefreshDue(ticker: string, refreshedAt: unknown, now: Date): boolean {
   const refreshed = typeof refreshedAt === 'string' ? Date.parse(`${refreshedAt.slice(0, 10)}T00:00:00Z`) : NaN;
   if (Number.isNaN(refreshed)) return false; // unknown stamp on a published feed: backfilled by the caller, not a reason for a full walk
-  const stagger = [...ticker].reduce((sum, char) => (sum * 31 + char.charCodeAt(0)) % DISTRIBUTION_REFRESH_STAGGER_DAYS, 0);
+  const stagger = Array.from(ticker).reduce((sum, char) => (sum * 31 + char.charCodeAt(0)) % DISTRIBUTION_REFRESH_STAGGER_DAYS, 0);
   return now.getTime() - refreshed >= (DISTRIBUTION_REFRESH_DAYS + stagger) * 86_400_000;
 }
 
@@ -2736,7 +2735,7 @@ export const SOFT_DEADLINE_MS = 25 * 60_000;
 
 async function writeRawSamples(config: UpdaterConfig): Promise<void> {
   if (!config.storeRawDownloads) return;
-  for (const [name, content] of rawSamples) {
+  for (const [name, content] of Array.from(rawSamples)) {
     await writeIfChanged(path.join(API_ROOT, 'raw', name), content);
   }
 }
@@ -2777,7 +2776,7 @@ async function loadCatalogs(config: UpdaterConfig, stats: Stats): Promise<{ fund
   }
   const unique = new Map<string, CatalogFund>();
   for (const fund of funds) if (!unique.has(fund.ticker)) unique.set(fund.ticker, fund);
-  return { funds: [...unique.values()].sort((a, b) => a.ticker.localeCompare(b.ticker)), catalogReadAt };
+  return { funds: Array.from(unique.values()).sort((a, b) => a.ticker.localeCompare(b.ticker)), catalogReadAt };
 }
 
 // --- TLS trust store (identical in every ETF repo) ---
@@ -2907,8 +2906,8 @@ export async function main(config?: UpdaterConfig): Promise<void> {
         fetchText(NASDAQ_OTHER_LISTED_URL, browserHeaders(), config, 'otherlisted symbol directory', 'nasdaq-otherlisted.txt').catch(() => ''),
       ]);
       const merged = new Map<string, string>();
-      for (const [ticker, exchange] of parseSymbolDirectory(other, EXCHANGE_CODES)) merged.set(ticker, exchange);
-      for (const [ticker, exchange] of parseSymbolDirectory(listed, { ...EXCHANGE_CODES, Q: 'Nasdaq' })) merged.set(ticker, exchange);
+      for (const [ticker, exchange] of Array.from(parseSymbolDirectory(other, EXCHANGE_CODES))) merged.set(ticker, exchange);
+      for (const [ticker, exchange] of Array.from(parseSymbolDirectory(listed, { ...EXCHANGE_CODES, Q: 'Nasdaq' }))) merged.set(ticker, exchange);
       if (merged.size) {
         exchanges = merged;
         // both files answered: their names tell a U.S. listing from a local exchange code (holdingTicker)
@@ -3267,7 +3266,7 @@ export async function main(config?: UpdaterConfig): Promise<void> {
   if (candidates.length > 0 && fundFailures === completed.length) process.exitCode = 1;
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   const args = process.argv.slice(2);
   if (args.includes('-h') || args.includes('--help')) {
     console.log(USAGE.trim());

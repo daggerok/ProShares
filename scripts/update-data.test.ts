@@ -8,8 +8,8 @@
  */
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
-import os from 'node:os';
-import path from 'node:path';
+import * as os from 'node:os';
+import * as path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 import {
@@ -300,7 +300,7 @@ afterEach(() => {
   }
 });
 
-const readText = (relative: string): string => readFileSync(new URL(`./${relative}`, import.meta.url), 'utf8');
+const readText = (relative: string): string => readFileSync(new URL(`./${relative}`, pathToFileURL(__filename).href), 'utf8');
 const configFile = (): Record<string, unknown> => JSON.parse(readText('update-data.config.json'));
 const quiet = (): void => { console.log = console.warn = console.error = () => {}; };
 
@@ -500,7 +500,7 @@ describe('parsing 2', () => {
     const file = parseHoldingsFile(HOLDINGS_CSV);
     expect(file.asOf).toBe('Sep 18 2026');
     expect(file.asOfIso).toBe('2026-09-18');
-    expect([...file.funds.keys()].sort()).toEqual(['ANEW', 'IGHG', 'NOBL']);
+    expect(Array.from(file.funds.keys()).sort()).toEqual(['ANEW', 'IGHG', 'NOBL']);
     const nobl = file.funds.get('NOBL')?.rows || [];
     const ighg = file.funds.get('IGHG')?.rows || [];
     expect(nobl).toHaveLength(3);
@@ -942,7 +942,7 @@ async function withRepo<T>(fn: (repo: Repo) => Promise<T>): Promise<T> {
   const root = mkdtempSync(path.join(os.tmpdir(), 'proshares-test-'));
   try {
     mkdirSync(path.join(root, 'scripts'));
-    for (const name of ['update-data.ts', 'update-data.config.json']) copyFileSync(new URL(`./${name}`, import.meta.url), path.join(root, 'scripts', name));
+    for (const name of ['update-data.ts', 'update-data.config.json']) copyFileSync(new URL(`./${name}`, pathToFileURL(__filename).href), path.join(root, 'scripts', name));
     mkdirSync(path.join(root, 'src'));
     copyFileSync(path.join(__dirname, '..', 'src', 'holding-ticker.ts'), path.join(root, 'src', 'holding-ticker.ts'));
     const mod = (await import(pathToFileURL(path.join(root, 'scripts', 'update-data.ts')).href)) as Updater;
