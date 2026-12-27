@@ -1463,6 +1463,10 @@ export const CLOSED_FUNDS: ClosedFund[] = [
   { ticker: 'UCYB', closed: '2026-10-12', source: LIQUIDATION_2026_10_12 },
   { ticker: 'VERS', closed: '2026-10-12', source: LIQUIDATION_2026_10_12 },
 ];
+/** Funds of CLOSED_FUNDS that leave the feed for good: no index row, no files (owner 2026-12-27). A closed fund that is not here keeps its row. */
+export const REMOVED_FUNDS: string[] = ['ANEW', 'CLIX', 'CTEX', 'DAT', 'MAKX', 'OND', 'SUPL', 'TINT', 'UCYB', 'VERS'];
+/** Funds the ProShares catalog lists before their launch (prospectus not effective yet): no row until the first data is published. */
+export const UNLAUNCHED_FUNDS: string[] = ['NSCD', 'NSCU', 'SBEA', 'SBED'];
 
 /** True for a leveraged or inverse daily objective from the geared finder page (+2x, -1x, -3x); +1x and blank are not geared. */
 export function isGearedObjective(dailyObjective: string): boolean {
@@ -3197,7 +3201,7 @@ export async function main(config?: UpdaterConfig): Promise<void> {
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const dividendCharts = dividendsTap(rangeRows.fetchChart);
   const benchRows = benchmarkTap(dividendCharts.fetchChart, benchmarks);
-  const funds = await withBenchmark(API_ROOT, await withDividends(API_ROOT, await withSwing(API_ROOT, await withRange52w(API_ROOT, markClosedFunds(withoutStalePlaceholders(Object.values(previousFunds), live).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker))), CLOSED_FUNDS)), {
+  const funds = await withBenchmark(API_ROOT, await withDividends(API_ROOT, await withSwing(API_ROOT, await withRange52w(API_ROOT, markClosedFunds(withoutRemovedFunds(withoutStalePlaceholders(Object.values(previousFunds), live).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker))), previousRows, { full: !config.tickers.length, removed: REMOVED_FUNDS, unlaunched: UNLAUNCHED_FUNDS }), CLOSED_FUNDS)), {
     fetchChart: benchRows.fetchChart,
     tickers: deadlineHit ? [] : freshTickers, previous: previousRows, concurrency: config.concurrency,
     onError: (ticker, error) => outputNote(`[ swing     ] ${ticker}: ${errorMessage(error)}; published swing metrics kept`),
@@ -3242,6 +3246,7 @@ export async function main(config?: UpdaterConfig): Promise<void> {
   if (usListings && holdingsFile) await writeJsonIfChanged(path.join(API_ROOT, 'us-listings.json'), listingSheet(Array.from(holdingsFile.funds.values()).flatMap(fund => fund.rows), usListings));
   await writePriceRanges(API_ROOT, funds, { rows: deadlineHit ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges    ] ${ticker}: ${errorMessage(error)}; published price ranges kept`) });
   await writeCandles(API_ROOT, funds, { rows: deadlineHit ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles   ] ${ticker}: ${errorMessage(error)}; published candles kept`) });
+  await deleteRemovedFunds(API_ROOT, funds, REMOVED_FUNDS); // removed-funds block
   await reportStaleNav(funds); // stale-nav block: a brand whose newest NAV date stands still is a warning in the run
   // Q28: a fund is announced on its first successful publish (a catalog-only row is not published), new catalog-only rows as pending
   const newFunds = newFundsLines(newFundsReport(previousRows, funds));
@@ -5802,3 +5807,35 @@ export async function reportStaleNav(rows: ReadonlyArray<StaleNavRow>, now?: Dat
   }
 }
 // </stale-nav>
+
+// <removed-funds> shared block of .claude/tools/etfs/etf-std/removed-funds.block.ts, applied by apply-block.ts: never edit it in one repo
+/**
+ * The index rows without the `removed` funds and without the `unlaunched` ones that have no data yet (such a fund appears by itself
+ * once its first data is published). A run with TICKERS keeps what is published. Both lists are proven by hand, so no cap is needed.
+ */
+export function withoutRemovedFunds<T extends object>(rows: ReadonlyArray<T>, previous: ReadonlyArray<object>, options: { full: boolean; removed: ReadonlyArray<string>; unlaunched?: ReadonlyArray<string> }): T[] {
+  const tickerOf = (row: object): string => String((row as { ticker?: unknown }).ticker);
+  const published = previous.map(tickerOf);
+  const out: string[] = [];
+  const kept = rows.filter((row) => {
+    const ticker = tickerOf(row);
+    const gone = options.removed.indexOf(ticker) >= 0 || ((options.unlaunched ?? []).indexOf(ticker) >= 0 && !(row as { dataFile?: unknown }).dataFile);
+    if (!gone || (!options.full && published.indexOf(ticker) >= 0)) return true;
+    if (published.indexOf(ticker) >= 0) out.push(ticker);
+    return false;
+  });
+  if (out.length) console.log(`REMOVED FUNDS: ${out.sort().join(', ')}`);
+  return kept;
+}
+
+/** Deletes funds/<T>/ of the removed funds that have no index row any more. */
+export async function deleteRemovedFunds(feedRoot: URL | string, rows: ReadonlyArray<object>, removed: ReadonlyArray<string>): Promise<void> {
+  const fs = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const root = feedRoot instanceof URL ? new URL(feedRoot.href.replace(/\/?$/, '/')) : new URL(pathToFileURL(String(feedRoot).replace(/\/?$/, '/')).href);
+  const listed = rows.map((row) => String((row as { ticker?: unknown }).ticker));
+  for (const ticker of removed) {
+    if (listed.indexOf(ticker) < 0 && /^[A-Z0-9][A-Z0-9.-]*$/.test(ticker)) await fs.rm(new URL(`funds/${ticker}/`, root), { recursive: true, force: true });
+  }
+}
+// </removed-funds>

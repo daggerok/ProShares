@@ -1146,7 +1146,21 @@ describe('pipeline 2', () => {
         globalThis.fetch = (async (input: unknown, init?: RequestInit) => (String(input) === STRATEGIC_FINDER_URL ? new Response(catalogRow('IGHG', 'strategic')) : inner(String(input), init))) as unknown as typeof fetch;
         await run({ tickers: ['NOBL'] });
         expect(snapshot(api)).toEqual(closed);
+        // on the REMOVED_FUNDS list: a run with TICKERS keeps it, a full run drops its row and files, and the next one does not bring it back
+        mod.REMOVED_FUNDS.push('NOBL');
+        await run({ tickers: ['NOBL'] });
+        expect(readIndex(api).funds.map(row => row.ticker)).toEqual(TICKERS);
+        mockFeed(); // the catalog lists it again
+        for (let i = 0; i < 2; i++) {
+          await run();
+          expect(readIndex(api).funds.map(row => row.ticker)).toEqual(TICKERS.filter(ticker => ticker !== 'NOBL'));
+          expect(Object.keys(snapshot(api)).filter(file => file.includes('NOBL'))).toEqual([]);
+        }
+        // a fund that is not launched yet has no row until it has data
+        const rows0 = [{ ticker: 'NSCU', dataFile: null }, { ticker: 'SBEA', dataFile: './funds/SBEA/meta.json' }, { ticker: 'SSO', dataFile: null }];
+        expect(mod.withoutRemovedFunds(rows0, rows0, { full: true, removed: mod.REMOVED_FUNDS, unlaunched: mod.UNLAUNCHED_FUNDS }).map((row: any) => row.ticker)).toEqual(['SBEA', 'SSO']);
       } finally {
+        if (mod.REMOVED_FUNDS.includes('NOBL')) mod.REMOVED_FUNDS.splice(mod.REMOVED_FUNDS.indexOf('NOBL'), 1);
         mod.CLOSED_FUNDS.splice(mod.CLOSED_FUNDS.indexOf(entry), 1);
       }
     });
