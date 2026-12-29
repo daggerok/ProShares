@@ -2,7 +2,7 @@
  "ticker": "UBT",
  "page": 1,
  "pageSize": 250,
- "totalRows": 9,
+ "totalRows": 8,
  "headers": [
   "Name",
   "Ticker",
@@ -10,109 +10,80 @@
   "Weight",
   "Market Value",
   "Shares Held",
-  "Exposure Value",
-  "Coupon",
-  "Maturity Date"
+  "Exposure Value"
  ],
  "rows": [
+  {
+   "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP GOLDMAN SACHS INTERNATIONAL",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "44.7319349488",
+   "Market Value": "—",
+   "Shares Held": "335245",
+   "Exposure Value": "30688327.3"
+  },
   {
    "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP BANK OF AMERICA NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "43.9781396485",
+   "Weight": "43.0850012940",
    "Market Value": "—",
    "Shares Held": "322902",
-   "Exposure Value": "29539074.96",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "29558449.08"
   },
   {
    "Name": "ICE 20+ Year U.S. Treasury Index SWAP Barclays Capital",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "43.7965896422",
+   "Weight": "42.9071383303",
    "Market Value": "—",
    "Shares Held": "321569",
-   "Exposure Value": "29417132.12",
-   "Coupon": "—",
-   "Maturity Date": "—"
-  },
-  {
-   "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP GOLDMAN SACHS INTERNATIONAL",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "41.5665072686",
-   "Market Value": "—",
-   "Shares Held": "305195",
-   "Exposure Value": "27919238.6",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "29436426.26"
   },
   {
    "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP CITIBANK NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "39.5874351438",
+   "Weight": "38.7834662409",
    "Market Value": "—",
    "Shares Held": "290664",
-   "Exposure Value": "26589942.72",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "26607382.56"
   },
   {
    "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP SOCIETE GENERALE",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "28.9175247179",
+   "Weight": "28.3302477060",
    "Market Value": "—",
    "Shares Held": "212322",
-   "Exposure Value": "19423216.56",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "19435955.88"
   },
   {
    "Name": "US LONG BOND(CBT) BOND 19/MAR/2027 USH7 COMDTY",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "2.6765124047",
+   "Weight": "2.6196628910",
    "Market Value": "—",
    "Shares Held": "17",
-   "Exposure Value": "1797750",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Exposure Value": "1797218.75"
   },
   {
    "Name": "PROSHARES GENIUS MNY MKT ETF",
    "Ticker": "IQMM",
    "Identifier": "BTGTPK8",
    "Weight": "—",
-   "Market Value": "58594383",
+   "Market Value": "58606089",
    "Shares Held": "585300",
-   "Exposure Value": "—",
-   "Coupon": "—",
-   "Maturity Date": "—"
-  },
-  {
-   "Name": "TREASURY BILL",
-   "Ticker": "-",
-   "Identifier": "BV8CZK9",
-   "Weight": "—",
-   "Market Value": "599931.58",
-   "Shares Held": "600000",
-   "Exposure Value": "—",
-   "Coupon": "0",
-   "Maturity Date": "2026-12-29"
+   "Exposure Value": "—"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "7973317.33",
-   "Shares Held": "7973317.33",
-   "Exposure Value": "—",
-   "Coupon": "—",
-   "Maturity Date": "—"
+   "Market Value": "9998873.73",
+   "Shares Held": "9998873.73",
+   "Exposure Value": "—"
   }
  ]
 }
