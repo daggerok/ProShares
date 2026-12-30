@@ -17,7 +17,7 @@
   "holdingsSource": "official ProShares daily holdings download (ByFund/SKF-psdlyhld.csv, as of Dec 29 2026)",
   "historySource": "official ProShares NAV history file (ByFund/SKF-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-30T07:11:22Z",
+  "catalogReadAt": "2026-12-30T23:36:31Z",
   "secYield": "not published on this fund page (data limitation)"
  },
  "identifiers": {
@@ -42,18 +42,18 @@
   "note": "ProShares publishes a gross and a net expense ratio for this fund; the feed headline is the net ratio"
  },
  "nav": {
-  "display": "$23.49",
-  "value": 23.49,
-  "asOfDate": "Dec 29 2026"
+  "display": "$23.91",
+  "value": 23.91,
+  "asOfDate": "Dec 30 2026"
  },
  "marketPrice": {
-  "display": "$23.50",
-  "value": 23.5,
-  "asOfDate": "Dec 29 2026"
+  "display": "$23.95",
+  "value": 23.95,
+  "asOfDate": "Dec 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.0426,
+  "display": "0.17%",
+  "value": 0.1673,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
