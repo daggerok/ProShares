@@ -1,0 +1,41 @@
+{
+ "ticker": "HYHG",
+ "page": 2,
+ "pageSize": 250,
+ "totalRows": 252,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "Exposure Value",
+  "Coupon",
+  "Maturity Date"
+ ],
+ "rows": [
+  {
+   "Name": "SUNOCO LP",
+   "Ticker": "-",
+   "Identifier": "BTWSX61",
+   "Weight": "0.0037201041",
+   "Market Value": "8758.39",
+   "Shares Held": "9000",
+   "Exposure Value": "—",
+   "Coupon": "5.625",
+   "Maturity Date": "2031-03-15"
+  },
+  {
+   "Name": "Net Other Assets (Liabilities)",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "—",
+   "Market Value": "11801540.52",
+   "Shares Held": "11801540.52",
+   "Exposure Value": "—",
+   "Coupon": "—",
+   "Maturity Date": "—"
+  }
+ ]
+}

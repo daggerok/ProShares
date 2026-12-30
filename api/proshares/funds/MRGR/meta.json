@@ -14,10 +14,10 @@
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
   "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=MRGR&year=2026",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/MRGR-psdlyhld.csv, as of Dec 28 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/MRGR-psdlyhld.csv, as of Dec 29 2026)",
   "historySource": "official ProShares NAV history file (ByFund/MRGR-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-29T20:52:57Z",
+  "catalogReadAt": "2026-12-30T07:11:22Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a gross and a net expense ratio for this fund; the feed headline is the net ratio"
  },
  "nav": {
-  "display": "$46.33",
-  "value": 46.33,
-  "asOfDate": "Dec 28 2026"
+  "display": "$46.38",
+  "value": 46.38,
+  "asOfDate": "Dec 29 2026"
  },
  "marketPrice": {
-  "display": "$46.23",
-  "value": 46.23,
-  "asOfDate": "Dec 28 2026"
+  "display": "$46.25",
+  "value": 46.25,
+  "asOfDate": "Dec 29 2026"
  },
  "premiumDiscount": {
-  "display": "-0.22%",
-  "value": -0.2158,
+  "display": "-0.28%",
+  "value": -0.2803,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$17.37 M",
-  "value": 17372333.8261,
-  "asOfDate": "Dec 28 2026",
+  "display": "$17.39 M",
+  "value": 17392433.8797,
+  "asOfDate": "Dec 29 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -465,8 +465,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 49,
-  "asOfDate": "Dec 28 2026",
-  "asOf": "2026-12-28",
+  "asOfDate": "Dec 29 2026",
+  "asOf": "2026-12-29",
   "headers": [
    "Name",
    "Ticker",
@@ -476,7 +476,7 @@
    "Shares Held",
    "Exposure Value"
   ],
-  "source": "official ProShares daily holdings download (ByFund/MRGR-psdlyhld.csv, as of Dec 28 2026)",
+  "source": "official ProShares daily holdings download (ByFund/MRGR-psdlyhld.csv, as of Dec 29 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -484,9 +484,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 3532,
-  "asOf": "Dec 28 2026",
-  "asOfDate": "Dec 28 2026",
+  "totalRows": 3533,
+  "asOf": "Dec 29 2026",
+  "asOfDate": "Dec 29 2026",
   "headers": [
    "Date",
    "NAV",
@@ -694,31 +694,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 52.950816999999994
+      "Weight": 53.049292
      },
      {
       "Country": "Other",
-      "Weight": 18.708795000000002
+      "Weight": 18.598442000000002
      },
      {
       "Country": "United Kingdom",
-      "Weight": 15.680707
+      "Weight": 15.665494999999998
      },
      {
       "Country": "Canada",
-      "Weight": 5.197163
+      "Weight": 5.178326
      },
      {
       "Country": "Norway",
-      "Weight": 2.539111
+      "Weight": 2.584517
      },
      {
       "Country": "Australia",
-      "Weight": 2.5001539999999998
+      "Weight": 2.496324
      },
      {
       "Country": "Germany",
-      "Weight": 2.423253
+      "Weight": 2.427603
      }
     ]
    },
@@ -727,31 +727,31 @@
     "rows": [
      {
       "Currency": "USD",
-      "Weight": 58.18456356508427
+      "Weight": 58.269268818633044
      },
      {
       "Currency": "Other",
-      "Weight": 18.70879457197461
+      "Weight": 18.59844213915976
      },
      {
       "Currency": "GBP",
-      "Weight": 10.166968152489362
+      "Weight": 10.144565188046746
      },
      {
       "Currency": "EUR",
-      "Weight": 5.272292528909865
+      "Weight": 5.279033779534515
      },
      {
       "Currency": "CAD",
-      "Weight": 2.62811618553701
+      "Weight": 2.627848591802009
      },
      {
       "Currency": "NOK",
-      "Weight": 2.539110860607411
+      "Weight": 2.584517253417987
      },
      {
       "Currency": "AUD",
-      "Weight": 2.5001541353974694
+      "Weight": 2.496324229405937
      }
     ]
    }

@@ -2,7 +2,7 @@
  "ticker": "TBT",
  "page": 1,
  "pageSize": 250,
- "totalRows": 9,
+ "totalRows": 10,
  "headers": [
   "Name",
   "Ticker",
@@ -10,89 +10,120 @@
   "Weight",
   "Market Value",
   "Shares Held",
-  "Exposure Value"
+  "Exposure Value",
+  "Coupon",
+  "Maturity Date"
  ],
  "rows": [
   {
    "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP MORGAN STANLEY & CO. INTERNATIONAL PLC",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-40.1337570548",
+   "Weight": "-38.7183705126",
    "Market Value": "—",
    "Shares Held": "-1045501",
-   "Exposure Value": "-95705161.54"
+   "Exposure Value": "-95401966.25",
+   "Coupon": "—",
+   "Maturity Date": "—"
   },
   {
    "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP CITIBANK NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-38.7604583601",
+   "Weight": "-37.3935035779",
    "Market Value": "—",
    "Shares Held": "-1009726",
-   "Exposure Value": "-92430318.04"
+   "Exposure Value": "-92137497.5",
+   "Coupon": "—",
+   "Maturity Date": "—"
   },
   {
    "Name": "ICE 20+ Year U.S. Treasury Index SWAP Barclays Capital",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-37.1663570353",
+   "Weight": "-35.8556210008",
    "Market Value": "—",
    "Shares Held": "-968199",
-   "Exposure Value": "-88628936.46"
-  },
-  {
-   "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP GOLDMAN SACHS INTERNATIONAL",
-   "Ticker": "-",
-   "Identifier": "—",
-   "Weight": "-34.0000350357",
-   "Market Value": "—",
-   "Shares Held": "-885715",
-   "Exposure Value": "-81078351.1"
+   "Exposure Value": "-88348158.75",
+   "Coupon": "—",
+   "Maturity Date": "—"
   },
   {
    "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP BANK OF AMERICA NA",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-26.8168479427",
+   "Weight": "-33.2639553733",
    "Market Value": "—",
-   "Shares Held": "-698590",
-   "Exposure Value": "-63948928.6"
+   "Shares Held": "-898217",
+   "Exposure Value": "-81962301.25",
+   "Coupon": "—",
+   "Maturity Date": "—"
+  },
+  {
+   "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP GOLDMAN SACHS INTERNATIONAL",
+   "Ticker": "-",
+   "Identifier": "—",
+   "Weight": "-32.8009648375",
+   "Market Value": "—",
+   "Shares Held": "-885715",
+   "Exposure Value": "-80821493.75",
+   "Coupon": "—",
+   "Maturity Date": "—"
   },
   {
    "Name": "ICE 20+ YEAR U.S. TREASURY INDEX SWAP SOCIETE GENERALE",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-19.9970331892",
+   "Weight": "-19.2918031351",
    "Market Value": "—",
    "Shares Held": "-520931",
-   "Exposure Value": "-47686023.74"
+   "Exposure Value": "-47534953.75",
+   "Coupon": "—",
+   "Maturity Date": "—"
   },
   {
    "Name": "US LONG BOND(CBT) BOND 19/MAR/2027 USH7 COMDTY",
    "Ticker": "-",
    "Identifier": "—",
-   "Weight": "-4.1229628801",
+   "Weight": "-3.9772261112",
    "Market Value": "—",
    "Shares Held": "-93",
-   "Exposure Value": "-9831843.75"
+   "Exposure Value": "-9799875",
+   "Coupon": "—",
+   "Maturity Date": "—"
   },
   {
    "Name": "PROSHARES GENIUS MNY MKT ETF",
    "Ticker": "IQMM",
    "Identifier": "BTGTPK8",
    "Weight": "—",
-   "Market Value": "203263900",
+   "Market Value": "203142100",
    "Shares Held": "2030000",
-   "Exposure Value": "—"
+   "Exposure Value": "—",
+   "Coupon": "—",
+   "Maturity Date": "—"
+  },
+  {
+   "Name": "TREASURY BILL",
+   "Ticker": "-",
+   "Identifier": "BX8LS34",
+   "Weight": "—",
+   "Market Value": "16274884.07",
+   "Shares Held": "16500000",
+   "Exposure Value": "—",
+   "Coupon": "0",
+   "Maturity Date": "2027-04-22"
   },
   {
    "Name": "Net Other Assets (Liabilities)",
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "35201592.8",
-   "Shares Held": "35201592.8",
-   "Exposure Value": "—"
+   "Market Value": "26982761.03",
+   "Shares Held": "26982761.03",
+   "Exposure Value": "—",
+   "Coupon": "—",
+   "Maturity Date": "—"
   }
  ]
 }
