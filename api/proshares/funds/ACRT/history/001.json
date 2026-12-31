@@ -2,7 +2,7 @@
  "ticker": "ACRT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 96,
+ "totalRows": 97,
  "headers": [
   "Date",
   "NAV",
@@ -585,6 +585,12 @@
    "NAV": "20.4143",
    "Shares Outstanding": "65000",
    "Total Net Assets": "1326949.9143"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "20.0563",
+   "Shares Outstanding": "65000",
+   "Total Net Assets": "1303679.5563"
   }
  ]
 }
