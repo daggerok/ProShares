@@ -2,7 +2,7 @@
  "ticker": "HYHG",
  "page": 2,
  "pageSize": 250,
- "totalRows": 252,
+ "totalRows": 253,
  "headers": [
   "Name",
   "Ticker",
@@ -16,11 +16,22 @@
  ],
  "rows": [
   {
+   "Name": "NISSAN MOTOR CO",
+   "Ticker": "-",
+   "Identifier": "BVN2G67",
+   "Weight": "0.0133432601",
+   "Market Value": "30811.1",
+   "Shares Held": "32000",
+   "Exposure Value": "—",
+   "Coupon": "8.125",
+   "Maturity Date": "2035-07-17"
+  },
+  {
    "Name": "SUNOCO LP",
    "Ticker": "-",
    "Identifier": "BTWSX61",
-   "Weight": "0.0038247805",
-   "Market Value": "8748.43",
+   "Weight": "0.0037846345",
+   "Market Value": "8739.15",
    "Shares Held": "9000",
    "Exposure Value": "—",
    "Coupon": "5.625",
@@ -31,8 +42,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "11439317.77",
-   "Shares Held": "11439317.77",
+   "Market Value": "10984955.83",
+   "Shares Held": "10984955.83",
    "Exposure Value": "—",
    "Coupon": "—",
    "Maturity Date": "—"

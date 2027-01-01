@@ -12,12 +12,12 @@
   "historyAll": "https://accounts.profunds.com/etfdata/historical_nav.csv",
   "performanceFile": "https://accounts.profunds.com/etfdata/etf_performance.csv",
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
-  "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=HYHG&year=2026",
+  "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=HYHG&year=2027",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/HYHG-psdlyhld.csv, as of Dec 30 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/HYHG-psdlyhld.csv, as of Dec 31 2026)",
   "historySource": "official ProShares NAV history file (ByFund/HYHG-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-31T07:15:18Z",
+  "catalogReadAt": "2027-01-01T07:35:07Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$62.24",
-  "value": 62.24,
-  "asOfDate": "Dec 30 2026"
+  "display": "$62.36",
+  "value": 62.36,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$62.52",
-  "value": 62.52,
-  "asOfDate": "Dec 30 2026"
+  "display": "$62.31",
+  "value": 62.31,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.45%",
-  "value": 0.4499,
+  "display": "-0.08%",
+  "value": -0.0802,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$228.73 M",
-  "value": 228732797.2402,
-  "asOfDate": "Dec 30 2026",
+  "display": "$230.74 M",
+  "value": 230735022.3608,
+  "asOfDate": "Dec 31 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 6.94,
   "yield12MText": "6.94%",
-  "indicatedYield": 7.05,
-  "indicatedYieldText": "7.05%",
+  "indicatedYield": 7.03,
+  "indicatedYieldText": "7.03%",
   "secYield": 7.79,
   "secYieldText": "7.79%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -178,114 +178,6 @@
    "Return of Capital"
   ],
   "rows": [
-   {
-    "Ex-Date": "01-Feb-2016",
-    "Record Date": "03-Feb-2016",
-    "Payable Date": "09-Feb-2016",
-    "Dividend": "0.350196",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "01-Mar-2016",
-    "Record Date": "03-Mar-2016",
-    "Payable Date": "09-Mar-2016",
-    "Dividend": "0.313677",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "01-Apr-2016",
-    "Record Date": "05-Apr-2016",
-    "Payable Date": "11-Apr-2016",
-    "Dividend": "0.287685",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "02-May-2016",
-    "Record Date": "04-May-2016",
-    "Payable Date": "10-May-2016",
-    "Dividend": "0.310621",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "01-Jun-2016",
-    "Record Date": "03-Jun-2016",
-    "Payable Date": "09-Jun-2016",
-    "Dividend": "0.314868",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "01-Jul-2016",
-    "Record Date": "06-Jul-2016",
-    "Payable Date": "12-Jul-2016",
-    "Dividend": "0.309427",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "01-Aug-2016",
-    "Record Date": "03-Aug-2016",
-    "Payable Date": "09-Aug-2016",
-    "Dividend": "0.313912",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "01-Sep-2016",
-    "Record Date": "06-Sep-2016",
-    "Payable Date": "12-Sep-2016",
-    "Dividend": "0.306360",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "03-Oct-2016",
-    "Record Date": "05-Oct-2016",
-    "Payable Date": "11-Oct-2016",
-    "Dividend": "0.298236",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "01-Nov-2016",
-    "Record Date": "03-Nov-2016",
-    "Payable Date": "09-Nov-2016",
-    "Dividend": "0.309441",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "01-Dec-2016",
-    "Record Date": "05-Dec-2016",
-    "Payable Date": "09-Dec-2016",
-    "Dividend": "0.300415",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
-   {
-    "Ex-Date": "21-Dec-2016",
-    "Record Date": "23-Dec-2016",
-    "Payable Date": "30-Dec-2016",
-    "Dividend": "0.262515",
-    "ST Cap Gains": "—",
-    "LT Cap Gains": "—",
-    "Return of Capital": "—"
-   },
    {
     "Ex-Date": "01-Feb-2017",
     "Record Date": "03-Feb-2017",
@@ -1373,9 +1265,9 @@
  },
  "holdings": {
   "pageSize": 250,
-  "totalRows": 252,
-  "asOfDate": "Dec 30 2026",
-  "asOf": "2026-12-30",
+  "totalRows": 253,
+  "asOfDate": "Dec 31 2026",
+  "asOf": "2026-12-31",
   "headers": [
    "Name",
    "Ticker",
@@ -1387,7 +1279,7 @@
    "Coupon",
    "Maturity Date"
   ],
-  "source": "official ProShares daily holdings download (ByFund/HYHG-psdlyhld.csv, as of Dec 30 2026)",
+  "source": "official ProShares daily holdings download (ByFund/HYHG-psdlyhld.csv, as of Dec 31 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json",
@@ -1396,9 +1288,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 3424,
-  "asOf": "Dec 30 2026",
-  "asOfDate": "Dec 30 2026",
+  "totalRows": 3425,
+  "asOf": "Dec 31 2026",
+  "asOfDate": "Dec 31 2026",
   "headers": [
    "Date",
    "NAV",
@@ -1425,7 +1317,7 @@
    "Net Effective Duration": "0.00",
    "Long Portfolio Yield": "7.53",
    "Net Index Yield": "7.17",
-   "": "2017"
+   "": "2018"
   },
   "indexAsOf": "Sep 30 2026",
   "geared": {

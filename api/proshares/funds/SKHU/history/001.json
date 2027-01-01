@@ -2,7 +2,7 @@
  "ticker": "SKHU",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 120,
+ "totalRows": 121,
  "headers": [
   "Date",
   "NAV",
@@ -729,6 +729,12 @@
    "NAV": "6.5954",
    "Shares Outstanding": "2095000",
    "Total Net Assets": "13817369.5954"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "6.4786",
+   "Shares Outstanding": "2095000",
+   "Total Net Assets": "13572673.4786"
   }
  ]
 }

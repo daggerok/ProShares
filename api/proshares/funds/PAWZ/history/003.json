@@ -2,7 +2,7 @@
  "ticker": "PAWZ",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2048,
+ "totalRows": 2049,
  "headers": [
   "Date",
   "NAV",
@@ -297,6 +297,12 @@
    "NAV": "55.3958",
    "Shares Outstanding": "625000",
    "Total Net Assets": "34622430.3958"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "55.2364",
+   "Shares Outstanding": "625000",
+   "Total Net Assets": "34522805.2364"
   }
  ]
 }

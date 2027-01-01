@@ -2,7 +2,7 @@
  "ticker": "FB",
  "page": 3,
  "pageSize": 250,
- "totalRows": 505,
+ "totalRows": 506,
  "headers": [
   "Name",
   "Ticker",
@@ -14,11 +14,20 @@
  ],
  "rows": [
   {
+   "Name": "HORMEL FOODS CORP",
+   "Ticker": "HRL",
+   "Identifier": "2437264",
+   "Weight": "0.0070361962",
+   "Market Value": "279.6",
+   "Shares Held": "15",
+   "Exposure Value": "—"
+  },
+  {
    "Name": "ERIE INDEMNITY COMPANY-CL A",
    "Ticker": "ERIE",
    "Identifier": "2311711",
-   "Weight": "0.0063522942",
-   "Market Value": "252.87",
+   "Weight": "0.0063262853",
+   "Market Value": "251.39",
    "Shares Held": "1",
    "Exposure Value": "—"
   },
@@ -26,7 +35,7 @@
    "Name": "BROWN-FORMAN CORP-CLASS B",
    "Ticker": "BF/B",
    "Identifier": "2146838",
-   "Weight": "0.0060998303",
+   "Weight": "0.0061106193",
    "Market Value": "242.82",
    "Shares Held": "9",
    "Exposure Value": "—"
@@ -35,17 +44,17 @@
    "Name": "SKYDANCE CORP",
    "Ticker": "SKYD",
    "Identifier": "BSNMNQ5",
-   "Weight": "0.0057184967",
-   "Market Value": "227.64",
-   "Shares Held": "28",
+   "Weight": "0.0058602254",
+   "Market Value": "232.87",
+   "Shares Held": "29",
    "Exposure Value": "—"
   },
   {
    "Name": "NEWS CORP - CLASS B",
    "Ticker": "NWS",
    "Identifier": "BBGVT51",
-   "Weight": "0.0045232495",
-   "Market Value": "180.06",
+   "Weight": "0.0044708534",
+   "Market Value": "177.66",
    "Shares Held": "6",
    "Exposure Value": "—"
   },
@@ -54,8 +63,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "741091.96",
-   "Shares Held": "741091.96",
+   "Market Value": "727254.7",
+   "Shares Held": "727254.7",
    "Exposure Value": "—"
   }
  ]

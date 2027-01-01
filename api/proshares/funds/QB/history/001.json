@@ -2,7 +2,7 @@
  "ticker": "QB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 384,
+ "totalRows": 385,
  "headers": [
   "Date",
   "NAV",
@@ -2313,6 +2313,12 @@
    "NAV": "45.3868",
    "Shares Outstanding": "30000",
    "Total Net Assets": "1361649.3868"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "45.2494",
+   "Shares Outstanding": "30000",
+   "Total Net Assets": "1357527.2494"
   }
  ]
 }
