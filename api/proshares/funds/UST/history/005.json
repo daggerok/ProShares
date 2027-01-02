@@ -2,7 +2,7 @@
  "ticker": "UST",
  "page": 5,
  "pageSize": 1000,
- "totalRows": 4261,
+ "totalRows": 4265,
  "headers": [
   "Date",
   "NAV",
@@ -1575,6 +1575,30 @@
    "NAV": "39.4318",
    "Shares Outstanding": "905000",
    "Total Net Assets": "35685779"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "NAV": "39.4432",
+   "Shares Outstanding": "485000",
+   "Total Net Assets": "19129952"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "NAV": "39.2764",
+   "Shares Outstanding": "485000",
+   "Total Net Assets": "19049054"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "NAV": "39.2898",
+   "Shares Outstanding": "485000",
+   "Total Net Assets": "19055553"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "NAV": "38.5276",
+   "Shares Outstanding": "485000",
+   "Total Net Assets": "18685886"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "URSP",
  "page": 3,
  "pageSize": 250,
- "totalRows": 508,
+ "totalRows": 509,
  "headers": [
   "Name",
   "Ticker",
@@ -14,29 +14,29 @@
  ],
  "rows": [
   {
-   "Name": "LENNAR CORP-A",
-   "Ticker": "LEN",
-   "Identifier": "2511920",
-   "Weight": "0.0916533532",
-   "Market Value": "39285.52",
-   "Shares Held": "622",
-   "Exposure Value": "—"
-  },
-  {
    "Name": "FOX CORP - CLASS A",
    "Ticker": "FOXA",
    "Identifier": "BJJMGL2",
-   "Weight": "0.0890670527",
-   "Market Value": "38176.95",
+   "Weight": "0.0921696378",
+   "Market Value": "37878.25",
    "Shares Held": "515",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "LENNAR CORP-A",
+   "Ticker": "LEN",
+   "Identifier": "2511920",
+   "Weight": "0.0916285420",
+   "Market Value": "37655.88",
+   "Shares Held": "622",
    "Exposure Value": "—"
   },
   {
    "Name": "NEWS CORP - CLASS A",
    "Ticker": "NWSA",
    "Identifier": "BBGVT40",
-   "Weight": "0.0836256196",
-   "Market Value": "35844.58",
+   "Weight": "0.0847865525",
+   "Market Value": "34844.08",
    "Shares Held": "1334",
    "Exposure Value": "—"
   },
@@ -44,8 +44,8 @@
    "Name": "ALPHABET INC-CL A",
    "Ticker": "GOOGL",
    "Identifier": "BYVY8G0",
-   "Weight": "0.0662859959",
-   "Market Value": "28412.27",
+   "Weight": "0.0663838200",
+   "Market Value": "27281.25",
    "Shares Held": "97",
    "Exposure Value": "—"
   },
@@ -53,27 +53,36 @@
    "Name": "ALPHABET INC-CL C",
    "Ticker": "GOOG",
    "Identifier": "BYY88Y7",
-   "Weight": "0.0533017211",
-   "Market Value": "22846.8",
+   "Weight": "0.0533789058",
+   "Market Value": "21936.72",
    "Shares Held": "79",
    "Exposure Value": "—"
   },
   {
-   "Name": "NEWS CORP - CLASS B",
-   "Ticker": "NWS",
-   "Identifier": "BBGVT51",
-   "Weight": "0.0312268185",
-   "Market Value": "13384.8",
-   "Shares Held": "440",
+   "Name": "FLEX LTD",
+   "Ticker": "FLEX",
+   "Identifier": "2353058",
+   "Weight": "0.0514205755",
+   "Market Value": "21131.92",
+   "Shares Held": "688",
    "Exposure Value": "—"
   },
   {
    "Name": "FOX CORP - CLASS B",
    "Ticker": "FOX",
    "Identifier": "BJJMGY5",
-   "Weight": "0.0307206262",
-   "Market Value": "13167.83",
+   "Weight": "0.0317460719",
+   "Market Value": "13046.44",
    "Shares Held": "199",
+   "Exposure Value": "—"
+  },
+  {
+   "Name": "NEWS CORP - CLASS B",
+   "Ticker": "NWS",
+   "Identifier": "BBGVT51",
+   "Weight": "0.0317021750",
+   "Market Value": "13028.4",
+   "Shares Held": "440",
    "Exposure Value": "—"
   },
   {
@@ -81,8 +90,8 @@
    "Ticker": "-",
    "Identifier": "—",
    "Weight": "—",
-   "Market Value": "18146640.19",
-   "Shares Held": "18146640.19",
+   "Market Value": "16886255.83",
+   "Shares Held": "16886255.83",
    "Exposure Value": "—"
   }
  ]

@@ -12,12 +12,12 @@
   "historyAll": "https://accounts.profunds.com/etfdata/historical_nav.csv",
   "performanceFile": "https://accounts.profunds.com/etfdata/etf_performance.csv",
   "splitsFile": "https://accounts.profunds.com/etfdata/etf_splits.csv",
-  "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=ONLN&year=2026",
+  "distributionsApi": "https://www.proshares.com/api/distributionsummary?fund=ONLN&year=2027",
   "exchangeSource": "Nasdaq Trader symbol directory (nasdaqlisted.txt + otherlisted.txt)",
-  "holdingsSource": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 24 2026)",
+  "holdingsSource": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 31 2026)",
   "historySource": "official ProShares NAV history file (ByFund/ONLN-historical_nav.csv)",
   "provider": "ProShares public fund pages and the official ProShares/ProFunds data host",
-  "catalogReadAt": "2026-12-25T12:06:26Z",
+  "catalogReadAt": "2027-01-01T07:35:07Z",
   "secYield": "official ProShares SEC 30-Day Yield (page distributions block)"
  },
  "identifiers": {
@@ -42,25 +42,25 @@
   "note": "ProShares publishes a single expense ratio for this fund"
  },
  "nav": {
-  "display": "$57.19",
-  "value": 57.19,
-  "asOfDate": "Dec 24 2026"
+  "display": "$55.55",
+  "value": 55.55,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$57.19",
-  "value": 57.1945,
-  "asOfDate": "Dec 24 2026"
+  "display": "$55.56",
+  "value": 55.56,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
+  "display": "0.02%",
+  "value": 0.018,
   "computed": true,
   "formula": "(market price − NAV) / NAV"
  },
  "aum": {
-  "display": "$52.05 M",
-  "value": 52045778.1931,
-  "asOfDate": "Dec 24 2026",
+  "display": "$50.00 M",
+  "value": 49995955.551,
+  "asOfDate": "Dec 31 2026",
   "source": "official ProShares NAV history file (Assets Under Management); display and value share this one source and date"
  },
  "yields": {
@@ -76,8 +76,8 @@
   "distributionYieldText": null,
   "yield12M": 0.3,
   "yield12MText": "0.30%",
-  "indicatedYield": 0.29,
-  "indicatedYieldText": "0.29%",
+  "indicatedYield": 0.3,
+  "indicatedYieldText": "0.30%",
   "secYield": -0.27,
   "secYieldText": "-0.27%",
   "secYieldKind": "official ProShares SEC 30-Day Yield (page distributions block)"
@@ -249,8 +249,8 @@
  "holdings": {
   "pageSize": 250,
   "totalRows": 23,
-  "asOfDate": "Dec 24 2026",
-  "asOf": "2026-12-24",
+  "asOfDate": "Dec 31 2026",
+  "asOf": "2026-12-31",
   "headers": [
    "Name",
    "Ticker",
@@ -259,7 +259,7 @@
    "Market Value",
    "Shares Held"
   ],
-  "source": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 24 2026)",
+  "source": "official ProShares daily holdings download (ByFund/ONLN-psdlyhld.csv, as of Dec 31 2026)",
   "weightNote": "Weight reproduces the fund page weight column: the position value (market value, or notional exposure for futures and swaps) divided by the fund total net assets in the same official file. The residual Net Other Assets line and its cash equivalents (Treasury bills, the ProShares money-market fund) carry no weight on the fund pages and stay blank.",
   "pages": [
    "./holdings/001.json"
@@ -267,9 +267,9 @@
  },
  "history": {
   "pageSize": 1000,
-  "totalRows": 2125,
-  "asOf": "Dec 24 2026",
-  "asOfDate": "Dec 24 2026",
+  "totalRows": 2129,
+  "asOf": "Dec 31 2026",
+  "asOfDate": "Dec 31 2026",
   "headers": [
    "Date",
    "NAV",
@@ -310,43 +310,43 @@
     "rows": [
      {
       "Company": "AMAZON.COM INC",
-      "Weight": 24.804171999999998
+      "Weight": 24.18883
      },
      {
       "Company": "ALIBABA GROUP HOLDING-SP ADR",
-      "Weight": 7.2388140000000005
+      "Weight": 7.337724
      },
      {
       "Company": "EBAY INC",
-      "Weight": 6.805637000000001
-     },
-     {
-      "Company": "CARVANA CO",
-      "Weight": 5.6563870000000005
+      "Weight": 7.331519999999999
      },
      {
       "Company": "PDD HOLDINGS INC",
-      "Weight": 5.20578
+      "Weight": 5.216921
      },
      {
-      "Company": "CHEWY INC - CLASS A",
-      "Weight": 4.128108
-     },
-     {
-      "Company": "COUPANG INC",
-      "Weight": 4.058554
+      "Company": "CARVANA CO",
+      "Weight": 5.17694
      },
      {
       "Company": "MERCADOLIBRE INC",
-      "Weight": 3.9859899999999997
+      "Weight": 3.990544
      },
      {
-      "Company": "SEA LTD-ADR",
-      "Weight": 3.417468
+      "Company": "COUPANG INC",
+      "Weight": 3.912533
      },
      {
-      "Company": "FIGS INC-CLASS A",
-      "Weight": 3.250674
+      "Company": "WILLIAMS-SONOMA INC",
+      "Weight": 3.477027
+     },
+     {
+      "Company": "CHEWY INC - CLASS A",
+      "Weight": 3.249652
+     },
+     {
+      "Company": "WAYFAIR INC- CLASS A",
+      "Weight": 3.2362179999999996
      }
     ]
    },
@@ -355,31 +355,31 @@
     "rows": [
      {
       "Country": "United States",
-      "Weight": 60.631891
+      "Weight": 59.526504
      },
      {
       "Country": "Other",
-      "Weight": 14.417253999999998
+      "Weight": 15.479607000000001
      },
      {
       "Country": "China",
-      "Weight": 10.199342
+      "Weight": 10.355511
      },
      {
       "Country": "Ireland",
-      "Weight": 5.206256
+      "Weight": 5.218771
      },
      {
       "Country": "Uruguay",
-      "Weight": 3.9863549999999996
+      "Weight": 3.9919599999999997
      },
      {
       "Country": "Singapore",
-      "Weight": 3.417781
+      "Weight": 3.2237929999999997
      },
      {
       "Country": "Israel",
-      "Weight": 2.141122
+      "Weight": 2.2038539999999998
      },
      {
       "Country": "Russian Federation",
@@ -392,15 +392,15 @@
     "rows": [
      {
       "Sector": "Consumer Discretionary Distrib",
-      "Weight": 78.90677186693506
+      "Weight": 78.28729886966069
      },
      {
       "Sector": "Media & Entertainment",
-      "Weight": 3.4174678217637915
+      "Weight": 3.22264992319801
      },
      {
       "Sector": "Consumer Durables & Apparel",
-      "Weight": 3.2506736499069446
+      "Weight": 2.9804753345943182
      }
     ]
    }
